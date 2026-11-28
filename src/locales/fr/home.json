@@ -8,7 +8,7 @@
     "ctaDownload": "Télécharger",
     "scrollHint": "Défilez pour explorer",
     "stats": {
-      "questions": "520+ questions",
+      "questions": "Plus de 800 questions",
       "categories": "7 catégories",
       "languages": "3 langues"
     }
@@ -195,7 +195,7 @@
     "q5": "Comment rejoindre une salle ?",
     "a5": "L'hôte crée une salle et reçoit un code PIN à 3 caractères. Entrez simplement ce PIN sur l'écran de connexion et c'est parti ! Pas besoin de compte pour rejoindre en tant qu'invité.",
     "q6": "QELP est-il disponible dans ma langue ?",
-    "a6": "QELP est actuellement disponible en anglais, français et allemand — avec plus de 520 questions entièrement traduites. D'autres langues arrivent bientôt selon les demandes de la communauté !",
+    "a6": "QELP est actuellement disponible en anglais, français et allemand — avec plus de 800 questions entièrement traduites. D'autres langues arrivent bientôt selon les demandes de la communauté !",
     "q7": "WITM et QELP, c'est la même app ?",
     "a7": "Oui ! WITM s'appelle désormais QELP, pour «\u00a0Qui Est Le Plus\u00a0». Même jeu, mêmes questions, même compte : si vous avez déjà WITM, il suffit de mettre l'app à jour, rien à refaire."
   },
@@ -229,32 +229,6 @@
         "role": "Infirmier principal"
       }
     }
-  },
-  "testimonials": {
-    "sectionTitle": "Ce qu'en disent les joueurs",
-    "sectionDescription": "Des vraies histoires de vraies soirées",
-    "reviews": [
-      {
-        "name": "Léa P.",
-        "context": "Soirée étudiante",
-        "quote": "On a joué pendant 3 heures sans s'arrêter, on pleurait de rire. Les questions sont trop bien trouvées et les défis étaient épiques."
-      },
-      {
-        "name": "Thomas B.",
-        "context": "Apéro entre potes",
-        "quote": "On a lancé ça pour rigoler et on a fini par jouer toute la soirée. Le mode anonyme c'est le meilleur truc pour mettre l'ambiance."
-      },
-      {
-        "name": "Julie M.",
-        "context": "Réunion de famille",
-        "quote": "Même mes parents ont adoré ! La catégorie Famille est parfaite — drôle sans être gênant. On y joue tous les dimanches maintenant."
-      },
-      {
-        "name": "Antoine L.",
-        "context": "Anniversaire",
-        "quote": "Les Questions Collaboratives c'est génial. Tout le monde rajoute ses private jokes et ça devient tellement personnel et drôle."
-      }
-    ]
   },
   "feedback": {
     "title": "Des idées ? On vous écoute !",

@@ -45,4 +45,4 @@ Wir haben unser DNS und unsere Sicherheit zu **Cloudflare** migriert:
 
 Wir verbessern weiterhin sowohl die App als auch die Website. Bleibt dran fuer neue Spielfunktionen, mehr Blog-Inhalte und spannende Updates!
 
-Wie immer freuen wir uns ueber euer Feedback — schreibt uns an quiestlepluss@gmail.com oder folgt uns auf [Instagram](https://www.instagram.com/witm_whoisthemost).
+Wie immer freuen wir uns ueber euer Feedback — schreibt uns an quiestlepluss@gmail.com oder folgt uns auf [Instagram](https://www.instagram.com/qelp.app).

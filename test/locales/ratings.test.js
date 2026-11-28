@@ -30,11 +30,9 @@ describe('ratings in the translations', () => {
     }
   });
 
-  it('give the testimonials no star rating', () => {
+  it('carry no testimonials: none of them had a source', () => {
     for (const language of LANGUAGES) {
-      for (const review of load(language, 'home').testimonials.reviews) {
-        assert.ok(!('stars' in review), `${language}: ${review.name}`);
-      }
+      assert.ok(!('testimonials' in load(language, 'home')), language);
     }
   });
 });

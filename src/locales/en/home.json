@@ -8,7 +8,7 @@
     "ctaDownload": "Get the App",
     "scrollHint": "Scroll to explore",
     "stats": {
-      "questions": "520+ Questions",
+      "questions": "Over 800 questions",
       "categories": "7 Categories",
       "languages": "3 Languages"
     }
@@ -195,7 +195,7 @@
     "q5": "How do I join a room?",
     "a5": "The host creates a room and gets a 3-character PIN code. Just enter this PIN on the join screen and you're in! No account needed to join as a guest.",
     "q6": "Is QELP available in my language?",
-    "a6": "QELP is currently available in English, French, and German — with all 520+ questions fully translated. More languages are coming soon based on community requests!",
+    "a6": "QELP is currently available in English, French, and German — with over 800 questions fully translated. More languages are coming soon based on community requests!",
     "q7": "Is QELP the same app as WITM?",
     "a7": "Yes! WITM is now called QELP, short for \"Qui Est Le Plus\", French for \"who is the most\". Same game, same questions, same account: if you already have WITM, just update it, there is nothing to set up again."
   },
@@ -229,32 +229,6 @@
         "role": "Head Nurse"
       }
     }
-  },
-  "testimonials": {
-    "sectionTitle": "What Players Say",
-    "sectionDescription": "Real stories from real game nights",
-    "reviews": [
-      {
-        "name": "Sarah M.",
-        "context": "Student game night",
-        "quote": "We played for 3 hours straight and couldn't stop laughing. The questions are spot-on and the dares made it legendary."
-      },
-      {
-        "name": "Lucas D.",
-        "context": "Work team building",
-        "quote": "Way better than boring icebreakers. Our team actually got to know each other. The anonymous mode is genius!"
-      },
-      {
-        "name": "Emma K.",
-        "context": "Family reunion",
-        "quote": "Even my parents got into it! The Family category is perfect — funny but never too awkward. We play every Sunday now."
-      },
-      {
-        "name": "Maxime R.",
-        "context": "Birthday party",
-        "quote": "The Collaborative Questions feature is a game-changer. Everyone adds their inside jokes and it becomes SO personal."
-      }
-    ]
   },
   "feedback": {
     "title": "Got ideas? We're all ears!",

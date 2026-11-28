@@ -13,7 +13,7 @@ const GENERATION_SYSTEM_PROMPT = 'You are a creative assistant for a party game.
 const TRANSLATION_SYSTEM_PROMPT = 'You are a translator. Always respond with valid JSON only.';
 
 function buildGenerationPrompt(category, count) {
-  return `Tu es un assistant créatif pour le jeu WITM ("Who Is The Most" / "Qui est le plus").
+  return `Tu es un assistant créatif pour le jeu QELP ("Qui est le plus" / "Who Is The Most").
 Ce jeu est un jeu de soirée où les joueurs votent pour la personne qui correspond le mieux à une question du type "Qui est le plus susceptible de...".
 
 Génère ${count} questions originales, amusantes et engageantes pour la catégorie "${category}".

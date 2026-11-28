@@ -8,7 +8,7 @@
     "ctaDownload": "App laden",
     "scrollHint": "Scrollen zum Entdecken",
     "stats": {
-      "questions": "520+ Fragen",
+      "questions": "Über 800 Fragen",
       "categories": "7 Kategorien",
       "languages": "3 Sprachen"
     }
@@ -195,7 +195,7 @@
     "q5": "Wie trete ich einem Raum bei?",
     "a5": "Der Gastgeber erstellt einen Raum und bekommt einen 3-Zeichen-PIN-Code. Gib diesen PIN einfach auf dem Beitrittsbildschirm ein und du bist dabei! Kein Konto nötig, um als Gast beizutreten.",
     "q6": "Gibt es QELP in meiner Sprache?",
-    "a6": "QELP ist derzeit auf Englisch, Französisch und Deutsch verfügbar — mit über 520 vollständig übersetzten Fragen. Weitere Sprachen folgen bald basierend auf den Wünschen der Community!",
+    "a6": "QELP ist derzeit auf Englisch, Französisch und Deutsch verfügbar — mit über 800 vollständig übersetzten Fragen. Weitere Sprachen folgen bald basierend auf den Wünschen der Community!",
     "q7": "Sind WITM und QELP dieselbe App?",
     "a7": "Ja! WITM heißt jetzt QELP, kurz für „Qui Est Le Plus“, französisch für „Wer ist am meisten“. Gleiches Spiel, gleiche Fragen, gleiches Konto: Wenn du WITM schon hast, reicht ein Update, du musst nichts neu einrichten."
   },
@@ -229,32 +229,6 @@
         "role": "Oberpfleger"
       }
     }
-  },
-  "testimonials": {
-    "sectionTitle": "Was Spieler Sagen",
-    "sectionDescription": "Echte Geschichten von echten Spieleabenden",
-    "reviews": [
-      {
-        "name": "Anna S.",
-        "context": "Spieleabend",
-        "quote": "Wir haben 3 Stunden am Stück gespielt und konnten nicht aufhören zu lachen. Die Fragen sind genial und die Mutproben waren legendär."
-      },
-      {
-        "name": "Lukas W.",
-        "context": "Teambuilding",
-        "quote": "Viel besser als langweilige Kennenlernspiele. Unser Team hat sich endlich richtig kennengelernt. Der anonyme Modus ist genial!"
-      },
-      {
-        "name": "Marie H.",
-        "context": "Familientreffen",
-        "quote": "Sogar meine Eltern waren begeistert! Die Familien-Kategorie ist perfekt — lustig, aber nie zu peinlich. Wir spielen jetzt jeden Sonntag."
-      },
-      {
-        "name": "Felix R.",
-        "context": "Geburtstagsparty",
-        "quote": "Die Kollaborativen Fragen sind der Hammer. Jeder fügt seine Insider-Witze hinzu und es wird SO persönlich."
-      }
-    ]
   },
   "feedback": {
     "title": "Ideen? Wir hören zu!",

@@ -1,7 +1,21 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
-import { buildJoinDeepLink, JOIN_INVITER_PARAM } from '../../src/constants/links.js';
+import {
+  buildJoinDeepLink,
+  FACEBOOK_URL,
+  INSTAGRAM_URL,
+  JOIN_INVITER_PARAM,
+  TIKTOK_URL,
+} from '../../src/constants/links.js';
+
+describe('social links', () => {
+  it('point to the @qelp.app accounts and the Qelp.app Facebook Page', () => {
+    assert.equal(INSTAGRAM_URL, 'https://www.instagram.com/qelp.app');
+    assert.equal(TIKTOK_URL, 'https://www.tiktok.com/@qelp.app');
+    assert.equal(FACEBOOK_URL, 'https://www.facebook.com/profile.php?id=61596395446548');
+  });
+});
 
 describe('buildJoinDeepLink', () => {
   it('opens the app on the stored 3-digit PIN, the form every app version accepts', () => {

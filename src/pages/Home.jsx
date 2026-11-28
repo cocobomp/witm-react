@@ -12,7 +12,6 @@ import WhyChoose from '../components/home/WhyChoose';
 import FAQ from '../components/home/FAQ';
 import Download from '../components/home/Download';
 import Team from '../components/home/Team';
-import Testimonials from '../components/home/Testimonials';
 import Feedback from '../components/home/Feedback';
 
 export default function Home() {
@@ -40,7 +39,6 @@ export default function Home() {
       <FAQ />
       <Download />
       <Team />
-      <Testimonials />
       <Feedback />
     </>
   );

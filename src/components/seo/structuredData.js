@@ -3,7 +3,7 @@ import {
   BRAND_NAME,
   storeNameFor,
 } from '../../constants/brand.js';
-import { INSTAGRAM_URL, TIKTOK_URL } from '../../constants/links.js';
+import { FACEBOOK_URL, INSTAGRAM_URL, TIKTOK_URL } from '../../constants/links.js';
 
 export const SITE_URL = 'https://whoisthemost.com';
 
@@ -32,7 +32,7 @@ export function buildStructuredData({ lang, siteName, description, canonical, ar
       alternateName: BRAND_ALTERNATE_NAMES,
       url: SITE_URL,
       logo: `${SITE_URL}/img/logo.png`,
-      sameAs: [INSTAGRAM_URL, TIKTOK_URL],
+      sameAs: [INSTAGRAM_URL, TIKTOK_URL, FACEBOOK_URL],
     },
     {
       '@type': 'WebSite',

@@ -45,4 +45,4 @@ We've moved our DNS and security to **Cloudflare**, bringing:
 
 We're continuing to improve both the app and the website. Stay tuned for new game features, more blog content, and exciting updates!
 
-As always, we'd love your feedback — reach out at quiestlepluss@gmail.com or follow us on [Instagram](https://www.instagram.com/witm_whoisthemost).
+As always, we'd love your feedback — reach out at quiestlepluss@gmail.com or follow us on [Instagram](https://www.instagram.com/qelp.app).

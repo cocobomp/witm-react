@@ -33,4 +33,4 @@ Telechargez WITM aujourd'hui et commencez a jouer avec vos amis :
 - [App Store](https://apps.apple.com/ch/app/witm-who-is-the-most/id6740246093)
 - [Google Play](https://play.google.com/store/apps/details?id=com.qelp.ch)
 
-Nous adorerions avoir vos retours ! Contactez-nous a quiestlepluss@gmail.com ou suivez-nous sur [Instagram](https://www.instagram.com/witm_whoisthemost).
+Nous adorerions avoir vos retours ! Contactez-nous a quiestlepluss@gmail.com ou suivez-nous sur [Instagram](https://www.instagram.com/qelp.app).
