@@ -32,6 +32,7 @@ const HOW_TO = [
 
 export const fr = {
   lang: 'fr',
+  prefix: '/fr',
   locale: 'fr_CH',
   home: { href: '/fr', label: 'Accueil' },
   ideasLabel: 'Idées de soirée',

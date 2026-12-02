@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 
-import { buildAll, LANGUAGES } from '../../scripts/seo/build-pages.js';
+import { buildAll, LANGUAGES, pagePath } from '../../scripts/seo/build-pages.js';
 
 const ROOT = join(import.meta.dirname, '..', '..');
 const QUESTIONS = JSON.parse(readFileSync(join(ROOT, 'scripts/seo/questions.json'), 'utf8'));
@@ -13,7 +13,7 @@ const pages = files.map((file) => ({ file, html: readFileSync(file, 'utf8') }));
 test('every listed question comes from the catalogue snapshot', () => {
   for (const copy of LANGUAGES) {
     for (const key of Object.keys(copy.pages)) {
-      const html = readFileSync(join(ROOT, 'public', copy.lang, `${copy.pages[key].slug}.html`), 'utf8');
+      const html = readFileSync(join(ROOT, 'public', `${pagePath(copy, key)}.html`), 'utf8');
       const listed = [...html.matchAll(/<li value="\d+">([^<]*)<\/li>/g)].length;
       assert.equal(listed, QUESTIONS[key].length, `${key}: listed questions`);
       const counted = copy.questionsTitle(QUESTIONS[key].length);
@@ -42,8 +42,8 @@ test('every page is in the sitemap and links to /download with its campaign', ()
   const sitemap = readFileSync(join(ROOT, 'public/sitemap.xml'), 'utf8');
   for (const copy of LANGUAGES) {
     for (const [key, page] of Object.entries(copy.pages)) {
-      assert.ok(sitemap.includes(`https://whoisthemost.com/${copy.lang}/${page.slug}<`), `${page.slug} in sitemap`);
-      const html = readFileSync(join(ROOT, 'public', copy.lang, `${page.slug}.html`), 'utf8');
+      assert.ok(sitemap.includes(`https://whoisthemost.com${pagePath(copy, key)}<`), `${page.slug} in sitemap`);
+      const html = readFileSync(join(ROOT, 'public', `${pagePath(copy, key)}.html`), 'utf8');
       assert.ok(html.includes(`/download?utm_source=seo&amp;utm_medium=organic&amp;utm_campaign=${key}`) ||
         html.includes(`/download?utm_source=seo&utm_medium=organic&utm_campaign=${key}`), key);
     }
