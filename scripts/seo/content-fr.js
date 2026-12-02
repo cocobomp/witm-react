@@ -1,7 +1,7 @@
 // French copy of the SEO situation pages. Every fact here must match the app:
 // numbers are the questions actually listed, never a price.
 
-const FREE_CATEGORIES = 'Amis, Famille, Boulot, Brise-glace et Classique';
+const FREE_CATEGORIES = 'Amis, Famille, Boulot, Brise-glace, Classique et Hot';
 
 const FAQ_PLAYERS = {
   q: 'Combien de joueurs faut-il ?',
