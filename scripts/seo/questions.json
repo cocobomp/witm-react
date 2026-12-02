@@ -1,0 +1,1687 @@
+{
+ "wedding": [
+  {
+   "id": "jh0GuSuhOSoLNsLiILV9",
+   "block": "wedding",
+   "fr": "Qui laisse des petits mots doux ?",
+   "de": "Wer hinterlässt kleine Liebeszettel?",
+   "en": "Who leaves little love notes?"
+  },
+  {
+   "id": "1uSFcxOBImPWPiJOjEPg",
+   "block": "wedding",
+   "fr": "Qui a la larme la plus facile ?",
+   "de": "Wer ist näher am Wasser gebaut?",
+   "en": "Who's quicker to tear up?"
+  },
+  {
+   "id": "2LBmn0LYbmntRy7gbNVa",
+   "block": "wedding",
+   "fr": "Qui est le chouchou de sa belle-famille ?",
+   "de": "Wer ist der Liebling der Schwiegereltern?",
+   "en": "Who's the in-laws' favorite?"
+  },
+  {
+   "id": "E0TOZJ2NRv4QTpWfbrd8",
+   "block": "wedding",
+   "fr": "Qui a dit « je t'aime » en premier ?",
+   "de": "Wer hat zuerst „Ich liebe dich“ gesagt?",
+   "en": "Who said “I love you” first?"
+  },
+  {
+   "id": "e5en4c85lfyEAodRZFc2",
+   "block": "wedding",
+   "fr": "Qui a le plus d'amis dans la salle ?",
+   "de": "Wer hat mehr Freunde hier im Saal?",
+   "en": "Who has more friends in the room?"
+  },
+  {
+   "id": "vFA1vlYsINtGvuy88P9i",
+   "block": "wedding",
+   "fr": "Qui a fait le premier pas ?",
+   "de": "Wer hat den ersten Schritt gemacht?",
+   "en": "Who made the first move?"
+  },
+  {
+   "id": "vwZETtbFcCi6Pw8azyQP",
+   "block": "wedding",
+   "fr": "Qui sera le dernier à quitter la piste ce soir ?",
+   "de": "Wer verlässt heute als Letzter die Tanzfläche?",
+   "en": "Who'll be the last one off the dance floor tonight?"
+  },
+  {
+   "id": "3zCIbZIBcWX77jnnhJbB",
+   "block": "wedding",
+   "fr": "Qui a vraiment choisi la déco du mariage ?",
+   "de": "Wer hat die Hochzeitsdeko wirklich ausgesucht?",
+   "en": "Who really picked the wedding decor?"
+  },
+  {
+   "id": "5iLUIklOClk5sf6y6nKs",
+   "block": "wedding",
+   "fr": "Qui serait le parent qui cède à tous les caprices ?",
+   "de": "Wer wäre das Elternteil, das bei jedem Wunsch nachgibt?",
+   "en": "Who'd be the parent who caves to every whim?"
+  },
+  {
+   "id": "90vqjw5fYgRahFRaApK4",
+   "block": "wedding",
+   "fr": "Qui mourrait de faim sans l'autre ?",
+   "de": "Wer würde ohne den anderen verhungern?",
+   "en": "Who would starve without the other?"
+  },
+  {
+   "id": "9nKuaUyZaclKGRtmE9ux",
+   "block": "wedding",
+   "fr": "Qui ronfle mais jure le contraire ?",
+   "de": "Wer schnarcht und streitet es hartnäckig ab?",
+   "en": "Who snores but swears they don't?"
+  },
+  {
+   "id": "C4DSONa54VPLw0dZcvgT",
+   "block": "wedding",
+   "fr": "Qui gâche toutes les surprises ?",
+   "de": "Wer kann keine Überraschung für sich behalten?",
+   "en": "Who ruins every surprise?"
+  },
+  {
+   "id": "F4vva3e73ZbrqZ4RpQea",
+   "block": "wedding",
+   "fr": "Qui a toujours le dernier mot ?",
+   "de": "Wer hat immer das letzte Wort?",
+   "en": "Who always gets the last word?"
+  },
+  {
+   "id": "NSXNFjHqWLPRC65EYQ6P",
+   "block": "wedding",
+   "fr": "Qui pique toute la couette ?",
+   "de": "Wer klaut die ganze Bettdecke?",
+   "en": "Who steals all the covers?"
+  },
+  {
+   "id": "TZwo83abEG9ZhFznsCqL",
+   "block": "wedding",
+   "fr": "Qui a été le plus maladroit au premier rendez-vous ?",
+   "de": "Wer war beim ersten Date unbeholfener?",
+   "en": "Who was more awkward on the first date?"
+  },
+  {
+   "id": "WkaC8FE6t2IE97YUsUOl",
+   "block": "wedding",
+   "fr": "Qui fait toujours attendre l'autre ?",
+   "de": "Wer lässt den anderen immer warten?",
+   "en": "Who always keeps the other waiting?"
+  },
+  {
+   "id": "YUWo7O7H007wFcPWylWn",
+   "block": "wedding",
+   "fr": "Qui raconte la même anecdote à chaque soirée ?",
+   "de": "Wer erzählt auf jeder Party dieselbe Geschichte?",
+   "en": "Who tells the same story at every party?"
+  },
+  {
+   "id": "eCiPDWHlWuAexL5GPMxS",
+   "block": "wedding",
+   "fr": "Qui confond encore les prénoms de la belle-famille ?",
+   "de": "Wer bringt die Namen der Schwiegerfamilie noch durcheinander?",
+   "en": "Who still mixes up the in-laws' names?"
+  },
+  {
+   "id": "eUeiW6IBvUjJ12BDUM00",
+   "block": "wedding",
+   "fr": "Qui a la famille la plus bruyante ?",
+   "de": "Wessen Familie ist lauter?",
+   "en": "Whose family is louder?"
+  },
+  {
+   "id": "guixy6DOgqPexzpBYGEs",
+   "block": "wedding",
+   "fr": "Qui se perd même avec le GPS ?",
+   "de": "Wer verfährt sich sogar mit Navi?",
+   "en": "Who gets lost even with GPS?"
+  },
+  {
+   "id": "hH26VIQWub5ssBIihKg2",
+   "block": "wedding",
+   "fr": "Qui avait le plus le trac le matin du mariage ?",
+   "de": "Wer war am Morgen der Hochzeit nervöser?",
+   "en": "Who had the worse jitters on the wedding morning?"
+  },
+  {
+   "id": "jThAEyfA0DWrHAhzPjyh",
+   "block": "wedding",
+   "fr": "Qui est le plus mauvais perdant ?",
+   "de": "Wer ist der schlechtere Verlierer?",
+   "en": "Who's the sorer loser?"
+  },
+  {
+   "id": "l3sMvQPvgfA5LGr0S8kH",
+   "block": "wedding",
+   "fr": "Qui a fait le fichier Excel du mariage ?",
+   "de": "Wer hat die Excel-Tabelle für die Hochzeit angelegt?",
+   "en": "Who made the wedding spreadsheet?"
+  },
+  {
+   "id": "oN2xVVbY38oJ1YBDiSLf",
+   "block": "wedding",
+   "fr": "Qui a choisi le témoin le plus déjanté ?",
+   "de": "Wer hat den verrückteren Trauzeugen ausgesucht?",
+   "en": "Who picked the wilder best man or maid of honor?"
+  },
+  {
+   "id": "p2CIWbp6GFn3ZAVf1TRM",
+   "block": "wedding",
+   "fr": "Qui appelle sa maman le plus souvent ?",
+   "de": "Wer ruft seine Mama am häufigsten an?",
+   "en": "Who calls their mom the most often?"
+  },
+  {
+   "id": "s6JWJEEHxS0nRhvVkIOU",
+   "block": "wedding",
+   "fr": "Qui s'endort devant le film qu'il a lui-même choisi ?",
+   "de": "Wer pennt beim selbst ausgesuchten Film ein?",
+   "en": "Who falls asleep during the movie they picked?"
+  },
+  {
+   "id": "yALqO7tfr8eKUWRJzSXE",
+   "block": "wedding",
+   "fr": "Qui pique le dessert dans l'assiette de l'autre ?",
+   "de": "Wer klaut das Dessert vom Teller des anderen?",
+   "en": "Who steals dessert from the other's plate?"
+  },
+  {
+   "id": "CNfCGAgJmzMvTLo7Bv1t",
+   "block": "wedding",
+   "fr": "Qui a mis le plus de temps à vouloir se marier ?",
+   "de": "Wer musste länger vom Heiraten überzeugt werden?",
+   "en": "Who needed more convincing to tie the knot?"
+  },
+  {
+   "id": "EFmitEAYCBWSHbGh1vUC",
+   "block": "wedding",
+   "fr": "Qui se croit mourant au moindre rhume ?",
+   "de": "Wer liegt beim kleinsten Schnupfen im Sterben?",
+   "en": "Who's convinced they're dying at the first sniffle?"
+  },
+  {
+   "id": "NcKImjY50b911w2eFky5",
+   "block": "wedding",
+   "fr": "Qui est infréquentable avant son premier café ?",
+   "de": "Wer ist vor dem ersten Kaffee ungeniessbar?",
+   "en": "Who's unbearable before their first coffee?"
+  },
+  {
+   "id": "apB9nkepuCyrEpK86RNC",
+   "block": "wedding",
+   "fr": "Qui sera pompette le premier ce soir ?",
+   "de": "Wer hat heute Abend als Erstes einen sitzen?",
+   "en": "Who'll get tipsy first tonight?"
+  },
+  {
+   "id": "yK301ySNxbFs65jri5fM",
+   "block": "wedding",
+   "fr": "Qui sacrifierait l'autre pour échapper aux zombies ?",
+   "de": "Wer würde den anderen opfern, um den Zombies zu entkommen?",
+   "en": "Who would sacrifice the other to escape the zombies?"
+  },
+  {
+   "id": "zEmU6B2cgFiQMZZSWBdQ",
+   "block": "wedding",
+   "fr": "Qui cache ses achats en ligne à l'autre ?",
+   "de": "Wer versteckt seine Online-Einkäufe vor dem anderen?",
+   "en": "Who hides their online shopping from the other?"
+  }
+ ],
+ "christmas": [
+  {
+   "id": "noel_corrige_paroles",
+   "block": "noel",
+   "fr": "Qui reprend tout le monde sur les paroles des chants de Noël ?",
+   "de": "Wer korrigiert alle beim Text der Weihnachtslieder?",
+   "en": "Who corrects everyone on the words of the Christmas carols?"
+  },
+  {
+   "id": "noel_deboutonne_pantalon",
+   "block": "noel",
+   "fr": "Qui déboutonne son pantalon avant le dessert ?",
+   "de": "Wer macht vor dem Dessert den Hosenknopf auf?",
+   "en": "Who undoes their trouser button before dessert?"
+  },
+  {
+   "id": "noel_endort_canape",
+   "block": "noel",
+   "fr": "Qui s'endort sur le canapé avant la bûche ?",
+   "de": "Wer schläft vor dem Dessert auf dem Sofa ein?",
+   "en": "Who falls asleep on the sofa before dessert?"
+  },
+  {
+   "id": "noel_goute_en_cuisinant",
+   "block": "noel",
+   "fr": "Qui goûte tellement en cuisinant qu'il n'a plus faim à table ?",
+   "de": "Wer probiert beim Kochen so viel, dass er am Tisch keinen Hunger mehr hat?",
+   "en": "Who tastes so much while cooking they're not hungry at the table?"
+  },
+  {
+   "id": "noel_guirlandes_jure",
+   "block": "noel",
+   "fr": "Qui démêle les guirlandes en jurant comme un charretier ?",
+   "de": "Wer entwirrt die Lichterketten und flucht dabei wie ein Rohrspatz?",
+   "en": "Who untangles the fairy lights swearing like a sailor?"
+  },
+  {
+   "id": "noel_joue_jouets_enfants",
+   "block": "noel",
+   "fr": "Qui joue plus longtemps que les enfants avec leurs cadeaux ?",
+   "de": "Wer spielt länger mit den Geschenken der Kinder als die Kinder selbst?",
+   "en": "Who plays with the kids' presents longer than the kids do?"
+  },
+  {
+   "id": "noel_pas_de_cadeaux_mensonge",
+   "block": "noel",
+   "fr": "Qui jure « pas de cadeaux cette année » et arrive les bras chargés ?",
+   "de": "Wer schwört «dieses Jahr keine Geschenke» und kommt mit vollen Armen?",
+   "en": "Who swears \"no presents this year\" and turns up with armfuls?"
+  },
+  {
+   "id": "noel_playlist_boucle",
+   "block": "noel",
+   "fr": "Qui met la playlist de Noël en boucle dès l'apéro ?",
+   "de": "Wer lässt schon beim Apéro die Weihnachts-Playlist in Dauerschleife laufen?",
+   "en": "Who puts the Christmas playlist on repeat from the first drink?"
+  },
+  {
+   "id": "noel_pull_moche",
+   "block": "noel",
+   "fr": "Qui impose le pull moche de Noël à toute la soirée ?",
+   "de": "Wer zwingt die ganze Runde in hässliche Weihnachtspullis?",
+   "en": "Who makes the whole party wear ugly Christmas jumpers?"
+  },
+  {
+   "id": "noel_restes_2h",
+   "block": "noel",
+   "fr": "Qui grignote les restes à 2 h du matin, à la lumière du frigo ?",
+   "de": "Wer nascht um 2 Uhr nachts im Licht vom Kühlschrank die Resten?",
+   "en": "Who picks at the leftovers at 2 am by the light of the fridge?"
+  },
+  {
+   "id": "noel_reveil_6h",
+   "block": "noel",
+   "fr": "Qui réveille toute la maison à 6 h le 25 pour ouvrir les cadeaux ?",
+   "de": "Wer weckt am 25. um 6 Uhr das ganze Haus, um Geschenke auszupacken?",
+   "en": "Who wakes the whole house at 6 am on the 25th to open presents?"
+  },
+  {
+   "id": "noel_table_des_enfants",
+   "block": "noel",
+   "fr": "Qui finit à la table des enfants et s'y sent très bien ?",
+   "de": "Wer landet am Kindertisch und fühlt sich dort pudelwohl?",
+   "en": "Who ends up at the kids' table and loves it?"
+  },
+  {
+   "id": "noel_vouvoie_belle_mere",
+   "block": "noel",
+   "fr": "Qui dit encore « vous » à sa belle-mère après dix ans ?",
+   "de": "Wer siezt seine Schwiegermutter nach zehn Jahren immer noch?",
+   "en": "Who still can't call their mother-in-law by her first name after ten years?"
+  },
+  {
+   "id": "noel_copain_invente",
+   "block": "noel",
+   "fr": "Qui s'invente un copain ou une copine pour calmer la famille ?",
+   "de": "Wer erfindet einen Partner, damit die Familie Ruhe gibt?",
+   "en": "Who makes up a partner to get the family off their back?"
+  },
+  {
+   "id": "noel_alibi_vin",
+   "block": "noel",
+   "fr": "Qui « s'occupe du vin » pour ne rien faire d'autre de la soirée ?",
+   "de": "Wer «kümmert sich um den Wein», damit er sonst nichts machen muss?",
+   "en": "Who's \"in charge of the wine\" so they don't have to do anything else?"
+  },
+  {
+   "id": "noel_balance_tirage",
+   "block": "noel",
+   "fr": "Qui balance à tout le monde qui il a tiré au Père Noël secret ?",
+   "de": "Wer verrät allen, wen er beim Wichteln gezogen hat?",
+   "en": "Who tells everyone who they got for Secret Santa?"
+  },
+  {
+   "id": "noel_bon_jamais",
+   "block": "noel",
+   "fr": "Qui offre un bon « à faire ensemble » qu'il n'honore jamais ?",
+   "de": "Wer schenkt einen Gutschein «für etwas zusammen» und löst ihn nie ein?",
+   "en": "Who gives a \"let's do it together\" voucher and never follows through?"
+  },
+  {
+   "id": "noel_bouteille_entamee",
+   "block": "noel",
+   "fr": "Qui arrive au repas de Noël avec une bouteille déjà entamée ?",
+   "de": "Wer bringt zum Weihnachtsessen eine schon angebrochene Flasche mit?",
+   "en": "Who shows up to Christmas dinner with a bottle that's already open?"
+  },
+  {
+   "id": "noel_bouteille_sac",
+   "block": "noel",
+   "fr": "Qui amène une bouteille et la remet dans son sac en partant ?",
+   "de": "Wer bringt eine Flasche mit und packt sie beim Gehen wieder ein?",
+   "en": "Who brings a bottle and puts it back in their bag when they leave?"
+  },
+  {
+   "id": "noel_buche_faite_maison",
+   "block": "noel",
+   "fr": "Qui fait passer une bûche du commerce pour « faite maison » ?",
+   "de": "Wer verkauft eine gekaufte Torte als «selbst gemacht»?",
+   "en": "Who passes off a shop-bought Yule log as \"homemade\"?"
+  },
+  {
+   "id": "noel_budget_centime",
+   "block": "noel",
+   "fr": "Qui offre un cadeau à 19.95 quand le budget est à 20 balles ?",
+   "de": "Wer schenkt etwas für 19.95, wenn das Budget 20 Franken ist?",
+   "en": "Who gives a 19.95 present when the budget is 20?"
+  },
+  {
+   "id": "noel_chez_nous_autrement",
+   "block": "noel",
+   "fr": "Qui répète « chez nous, à Noël, on fait autrement » ?",
+   "de": "Wer sagt dauernd «bei uns machen wir Weihnachten anders»?",
+   "en": "Who keeps saying \"at our place, we do Christmas differently\"?"
+  },
+  {
+   "id": "noel_chocolat_pour_la_paix",
+   "block": "noel",
+   "fr": "Qui donne du chocolat aux petits pour avoir la paix ?",
+   "de": "Wer gibt den Kleinen Schokolade, nur um seine Ruhe zu haben?",
+   "en": "Who hands the kids chocolate just to get some peace?"
+  },
+  {
+   "id": "noel_dechire_suivant",
+   "block": "noel",
+   "fr": "Qui déchire son cadeau en trois secondes et passe au suivant ?",
+   "de": "Wer reisst sein Geschenk in drei Sekunden auf und will schon das nächste?",
+   "en": "Who rips open their present in three seconds and moves on to the next one?"
+  },
+  {
+   "id": "noel_dirige_cuisine",
+   "block": "noel",
+   "fr": "Qui dirige la cuisine de Noël sans jamais toucher une casserole ?",
+   "de": "Wer kommandiert in der Weihnachtsküche, ohne eine Pfanne anzufassen?",
+   "en": "Who runs the Christmas kitchen without touching a single pan?"
+  },
+  {
+   "id": "noel_eau_de_vie_forcee",
+   "block": "noel",
+   "fr": "Qui oblige toute la table à goûter son eau-de-vie maison ?",
+   "de": "Wer zwingt den ganzen Tisch, seinen selbst gebrannten Schnaps zu probieren?",
+   "en": "Who makes the whole table try their homemade schnapps?"
+  },
+  {
+   "id": "noel_eduque_enfants_autres",
+   "block": "noel",
+   "fr": "Qui fait l'éducation des enfants des autres au repas de Noël ?",
+   "de": "Wer erzieht am Weihnachtsessen die Kinder der anderen?",
+   "en": "Who disciplines other people's kids at Christmas dinner?"
+  },
+  {
+   "id": "noel_explose_budget",
+   "block": "noel",
+   "fr": "Qui explose le budget fixé pour avoir le plus beau cadeau ?",
+   "de": "Wer sprengt das abgemachte Budget, nur um das schönste Geschenk zu haben?",
+   "en": "Who blows the agreed budget just to have the best present?"
+  },
+  {
+   "id": "noel_fondue_chinoise_peche",
+   "block": "noel",
+   "fr": "Qui pêche la viande des autres dans la fondue chinoise ?",
+   "de": "Wer fischt beim Fondue chinoise das Fleisch der anderen heraus?",
+   "en": "Who fishes other people's meat out of the hot pot?"
+  },
+  {
+   "id": "noel_gueule_de_bois_25",
+   "block": "noel",
+   "fr": "Qui débarque au dîner du 25 avec la gueule de bois de la veille ?",
+   "de": "Wer kommt am 25. mit dem Kater vom Vorabend zum Mittagessen?",
+   "en": "Who turns up to Christmas Day lunch hungover from the night before?"
+  },
+  {
+   "id": "noel_guitare_non_demandee",
+   "block": "noel",
+   "fr": "Qui sort sa guitare le 24 sans que personne ne l'ait demandé ?",
+   "de": "Wer holt an Heiligabend ungefragt die Gitarre hervor?",
+   "en": "Who gets their guitar out on Christmas Eve without anyone asking?"
+  },
+  {
+   "id": "noel_heure_depart_belle_famille",
+   "block": "noel",
+   "fr": "Qui demande l'heure du départ dès l'arrivée chez la belle-famille ?",
+   "de": "Wer fragt bei den Schwiegereltern gleich beim Ankommen, wann man wieder geht?",
+   "en": "Who asks what time you're leaving the moment you get to the in-laws'?"
+  },
+  {
+   "id": "noel_joyeux_noel_copie",
+   "block": "noel",
+   "fr": "Qui envoie le même « Joyeux Noël » copié-collé à tous ses contacts ?",
+   "de": "Wer schickt allen Kontakten dasselbe kopierte «Frohe Weihnachten»?",
+   "en": "Who sends the same copy-pasted \"Merry Christmas\" to all their contacts?"
+  },
+  {
+   "id": "noel_lorgne_voisin",
+   "block": "noel",
+   "fr": "Qui lorgne le cadeau du voisin dès qu'il a ouvert le sien ?",
+   "de": "Wer schielt aufs Geschenk vom Nachbarn, sobald er seins ausgepackt hat?",
+   "en": "Who eyes their neighbour's present the moment they've opened their own?"
+  },
+  {
+   "id": "noel_meme_cadeau",
+   "block": "noel",
+   "fr": "Qui offre le même cadeau à tout le monde, en d'autres couleurs ?",
+   "de": "Wer schenkt allen dasselbe und wechselt nur die Farbe?",
+   "en": "Who gives everyone the same present, just in different colours?"
+  },
+  {
+   "id": "noel_plan_de_table_douce",
+   "block": "noel",
+   "fr": "Qui change les cartons du plan de table en douce ?",
+   "de": "Wer vertauscht heimlich die Tischkärtchen?",
+   "en": "Who secretly swaps the place cards around the table?"
+  },
+  {
+   "id": "noel_refait_sapin",
+   "block": "noel",
+   "fr": "Qui refait la déco du sapin derrière ton dos ?",
+   "de": "Wer dekoriert den Christbaum hinter deinem Rücken neu?",
+   "en": "Who redoes the tree decorations behind your back?"
+  },
+  {
+   "id": "noel_regime_a_table",
+   "block": "noel",
+   "fr": "Qui parle de son régime pendant tout le repas de Noël ?",
+   "de": "Wer redet das ganze Weihnachtsessen lang von seiner Diät?",
+   "en": "Who talks about their diet through the whole Christmas dinner?"
+  },
+  {
+   "id": "noel_sapin_fevrier",
+   "block": "noel",
+   "fr": "Qui laisse son sapin sur le balcon jusqu'en février ?",
+   "de": "Wer lässt seinen Christbaum bis im Februar auf dem Balkon stehen?",
+   "en": "Who leaves their Christmas tree on the balcony until February?"
+  },
+  {
+   "id": "noel_secoue_paquets",
+   "block": "noel",
+   "fr": "Qui secoue tous les paquets sous le sapin pour deviner ce qu'il y a ?",
+   "de": "Wer schüttelt alle Geschenke unter dem Baum, um zu erraten, was drin ist?",
+   "en": "Who shakes every present under the tree to guess what's inside?"
+  },
+  {
+   "id": "noel_tambour_vengeance",
+   "block": "noel",
+   "fr": "Qui offre un tambour aux enfants pour se venger des parents ?",
+   "de": "Wer schenkt den Kindern eine Trommel, um sich an den Eltern zu rächen?",
+   "en": "Who gives the kids a drum just to get back at their parents?"
+  },
+  {
+   "id": "noel_tele_repas",
+   "block": "noel",
+   "fr": "Qui allume la télé en plein repas de Noël ?",
+   "de": "Wer schaltet mitten im Weihnachtsessen den Fernseher ein?",
+   "en": "Who turns the TV on in the middle of Christmas dinner?"
+  },
+  {
+   "id": "noel_triche_tirage",
+   "block": "noel",
+   "fr": "Qui triche au tirage du Père Noël secret pour avoir qui il veut ?",
+   "de": "Wer schummelt beim Wichtel-Ziehen, um die Person zu kriegen, die er will?",
+   "en": "Who rigs the Secret Santa draw to get the person they want?"
+  },
+  {
+   "id": "noel_trie_assiette",
+   "block": "noel",
+   "fr": "Qui trie son assiette de Noël comme un enfant de cinq ans ?",
+   "de": "Wer sortiert an Weihnachten seinen Teller wie ein Fünfjähriger?",
+   "en": "Who picks through their Christmas plate like a five-year-old?"
+  },
+  {
+   "id": "noel_vaisselle_sabotee",
+   "block": "noel",
+   "fr": "Qui fait la vaisselle si mal qu'on ne lui demande plus jamais ?",
+   "de": "Wer wäscht so schlecht ab, dass ihn niemand mehr fragt?",
+   "en": "Who does the dishes so badly nobody ever asks them again?"
+  },
+  {
+   "id": "noel_veut_rien_boude",
+   "block": "noel",
+   "fr": "Qui ne veut « rien » pour Noël et boude quand il n'a rien ?",
+   "de": "Wer wünscht sich «nichts» zu Weihnachten und schmollt, wenn er nichts bekommt?",
+   "en": "Who says they want nothing for Christmas, then sulks when they get nothing?"
+  }
+ ],
+ "hen-party": [
+  {
+   "id": "QpFsssAczOUnWT3cZKWw",
+   "block": "hot",
+   "fr": "Qui parle de son crush à tout le monde, sauf à son crush ?",
+   "de": "Wer erzählt allen von seinem Schwarm, nur dem Schwarm nicht?",
+   "en": "Who tells everyone about their crush except the crush?"
+  },
+  {
+   "id": "PI6a2F5sNMWxXZeOmGvv",
+   "block": "hot",
+   "fr": "Qui choisit déjà les prénoms des enfants après un rencard ?",
+   "de": "Wer sucht nach einem Date schon Namen für die Kinder aus?",
+   "en": "Who's already picking baby names after one date?"
+  },
+  {
+   "id": "DQ07U6PuXahSyH9wH0m7",
+   "block": "hot",
+   "fr": "Qui embrasse le mieux ?",
+   "de": "Wer küsst am besten?",
+   "en": "Who's the best kisser?"
+  },
+  {
+   "id": "ErbOBWZoMaSySfZJvs41",
+   "block": "hot",
+   "fr": "Qui danse de la façon la plus sensuelle ?",
+   "de": "Wer tanzt am verführerischsten?",
+   "en": "Who dances the most seductively?"
+  },
+  {
+   "id": "R2K0v9KpQXRMtB4zqT7P",
+   "block": "hot",
+   "fr": "Qui se trahit le plus vite quand quelqu'un lui plaît ?",
+   "de": "Wem merkt man am schnellsten an, dass er auf jemanden steht?",
+   "en": "Who's the most obvious when they fancy someone?"
+  },
+  {
+   "id": "UQITcuSYDbwNpfkE6KVd",
+   "block": "hot",
+   "fr": "Qui fait toujours le premier pas ?",
+   "de": "Wer macht immer den ersten Schritt?",
+   "en": "Who always makes the first move?"
+  },
+  {
+   "id": "VuYD7AnTKsfZito2bSVK",
+   "block": "hot",
+   "fr": "Qui rit à toutes les blagues de son crush ?",
+   "de": "Wer lacht über jeden Witz seines Schwarms?",
+   "en": "Who laughs at every one of their crush's jokes?"
+  },
+  {
+   "id": "uR61WpC5UciwI4TBSr2C",
+   "block": "hot",
+   "fr": "Qui donne des surnoms ridicules à sa moitié ?",
+   "de": "Wer gibt seinem Schatz lächerliche Kosenamen?",
+   "en": "Who gives their partner ridiculous pet names?"
+  },
+  {
+   "id": "v5LQwUIOXghsF3vrNYpl",
+   "block": "hot",
+   "fr": "Qui ferait craquer n'importe qui en moins de cinq minutes ?",
+   "de": "Wer bringt jeden in unter fünf Minuten zum Schmelzen?",
+   "en": "Who could make anyone fall for them in under five minutes?"
+  },
+  {
+   "id": "yGjpmvQ2QX6XXhkRylTC",
+   "block": "hot",
+   "fr": "Qui a « froid » dès que son crush porte une veste ?",
+   "de": "Wer «friert» plötzlich, sobald der Schwarm eine Jacke trägt?",
+   "en": "Who suddenly gets 'cold' whenever their crush has a jacket on?"
+  },
+  {
+   "id": "X86yzmG70wlku8uaRc4p",
+   "block": "hot",
+   "fr": "Qui dit « je t'aime » beaucoup trop vite ?",
+   "de": "Wer sagt viel zu früh „Ich liebe dich“?",
+   "en": "Who says \"I love you\" way too soon?"
+  },
+  {
+   "id": "bXVjDu5WfqJ7w4M1zdrv",
+   "block": "hot",
+   "fr": "Qui répond exprès en retard pour ne pas paraître trop intéressé ?",
+   "de": "Wer antwortet absichtlich spät, um nicht zu interessiert zu wirken?",
+   "en": "Who replies late on purpose so they don't seem too keen?"
+  },
+  {
+   "id": "5yXzICDceMPAULNMMoCI",
+   "block": "amis",
+   "fr": "Qui choisirais-tu comme parrain ou marraine de ton enfant ?",
+   "de": "Wen würdest du als Pate oder Patin für dein Kind wählen?",
+   "en": "Who would you pick as godparent for your child?"
+  },
+  {
+   "id": "COC5UqJYHnaF9PVmXnBL",
+   "block": "amis",
+   "fr": "Qui vérifie que tout le monde est bien rentré ?",
+   "de": "Wer checkt, ob alle gut nach Hause gekommen sind?",
+   "en": "Who checks that everyone got home safe?"
+  },
+  {
+   "id": "FLzWMdfn8ZIPkEPLLAR1",
+   "block": "amis",
+   "fr": "Qui défendrait ses amis contre n’importe qui ?",
+   "de": "Wer würde seine Freunde gegen jeden verteidigen?",
+   "en": "Who would defend their friends against anyone?"
+  },
+  {
+   "id": "J1qmTQB4WnN4Nq4xKnCW",
+   "block": "amis",
+   "fr": "Qui crie plus fort que toi quand tu as une bonne nouvelle ?",
+   "de": "Wer schreit lauter als du, wenn du gute Neuigkeiten hast?",
+   "en": "Who screams louder than you when you share good news?"
+  },
+  {
+   "id": "NoWn3KuoOMplCRijFA0i",
+   "block": "amis",
+   "fr": "Qui donne les conseils qu'on finit toujours par suivre ?",
+   "de": "Wessen Ratschläge befolgen wir am Ende immer?",
+   "en": "Whose advice do we always end up taking?"
+  },
+  {
+   "id": "TOVRVYBTpYUU6bHlHRqp",
+   "block": "amis",
+   "fr": "Qui prêterait de l’argent sans jamais le réclamer ?",
+   "de": "Wer würde Geld verleihen und es nie zurückfordern?",
+   "en": "Who would lend money and never ask for it back?"
+  },
+  {
+   "id": "nX1nH3Jukof5bvsE3K5a",
+   "block": "amis",
+   "fr": "Qui a toujours un chargeur, des mouchoirs et un pansement sur lui ?",
+   "de": "Wer hat immer ein Ladekabel, Taschentücher und ein Pflaster dabei?",
+   "en": "Who always has a charger, tissues and a band-aid on them?"
+  },
+  {
+   "id": "oQQGbSZ3TyNknR1DuXgZ",
+   "block": "amis",
+   "fr": "Qui organise les meilleures surprises d'anniversaire ?",
+   "de": "Wer plant die besten Geburtstagsüberraschungen?",
+   "en": "Who plans the best birthday surprises?"
+  },
+  {
+   "id": "qstNF0l5v4mKpzRdPFZv",
+   "block": "amis",
+   "fr": "Qui se souvient de ton plat préféré et te le cuisine ?",
+   "de": "Wer merkt sich dein Lieblingsgericht und kocht es für dich?",
+   "en": "Who remembers your favorite dish and cooks it for you?"
+  },
+  {
+   "id": "sjH7usZSg7W9KVon8avt",
+   "block": "amis",
+   "fr": "Qui gardera le groupe soudé dans 20 ans ?",
+   "de": "Wer hält die Clique auch in 20 Jahren noch zusammen?",
+   "en": "Who will keep the group together 20 years from now?"
+  },
+  {
+   "id": "slOiwpCRTWJ3VgSXDumi",
+   "block": "amis",
+   "fr": "Qui reste après la soirée pour aider à tout ranger ?",
+   "de": "Wer bleibt nach der Party noch da und hilft beim Aufräumen?",
+   "en": "Who stays after the party to help clean everything up?"
+  },
+  {
+   "id": "5VaJ0DpAVJvinf7VH9pO",
+   "block": "amis",
+   "fr": "Qui était insupportable au début et est devenu indispensable ?",
+   "de": "Wer war am Anfang unausstehlich und ist heute unverzichtbar?",
+   "en": "Who was unbearable at first and became indispensable?"
+  },
+  {
+   "id": "5gYYnYTxFu06Qnm3Hcp4",
+   "block": "amis",
+   "fr": "Qui organise des soirées dont on parle encore des années après ?",
+   "de": "Wer schmeisst Partys, über die man noch Jahre später redet?",
+   "en": "Who throws parties people still talk about years later?"
+  },
+  {
+   "id": "8JSuloZitghhlsPnkDcX",
+   "block": "amis",
+   "fr": "Qui a le plus changé depuis qu'on se connaît ?",
+   "de": "Wer hat sich am meisten verändert, seit wir uns kennen?",
+   "en": "Who has changed the most since we met?"
+  },
+  {
+   "id": "C6dtsKQiq4t8t1bfgjC0",
+   "block": "amis",
+   "fr": "Qui ignore tout le monde dès qu'il y a un chien ou un bébé ?",
+   "de": "Wer ignoriert alle, sobald ein Hund oder ein Baby da ist?",
+   "en": "Who ignores everyone the second a dog or a baby shows up?"
+  },
+  {
+   "id": "Fe4VgPK4K2wnwI8F7CmL",
+   "block": "amis",
+   "fr": "Qui se ferait un tatouage assorti avec quelqu'un ici ?",
+   "de": "Wer würde sich mit jemandem hier ein Partner-Tattoo stechen lassen?",
+   "en": "Who would get a matching tattoo with someone here?"
+  },
+  {
+   "id": "JsqA9D5DqQUMsDSTcrze",
+   "block": "amis",
+   "fr": "Qui appelle ses amis juste pour papoter ?",
+   "de": "Wer ruft seine Freunde an, nur um zu plaudern?",
+   "en": "Who calls their friends just to chat?"
+  },
+  {
+   "id": "KjUKD1abrilopS7DnfxL",
+   "block": "amis",
+   "fr": "Qui devient philosophe à 4h du matin ?",
+   "de": "Wer wird um 4 Uhr morgens zum Philosophen?",
+   "en": "Who turns into a philosopher at 4 a.m.?"
+  }
+ ],
+ "coworkers": [
+  {
+   "id": "B8pmgu74A7UJf5lNUS7J",
+   "block": "boulot",
+   "fr": "À qui confierais-tu tes galères de boulot en premier ?",
+   "de": "Wem würdest du deinen Frust über die Arbeit als Erstes erzählen?",
+   "en": "Who's the first person you'd vent to about work?"
+  },
+  {
+   "id": "Hrb9gCryxNCWc84vlgzE",
+   "block": "boulot",
+   "fr": "Qui sauverait n'importe quelle présentation ratée avec une blague ?",
+   "de": "Wer könnte jede verpatzte Präsentation mit einem einzigen Witz retten?",
+   "en": "Who could rescue any disastrous presentation with one joke?"
+  },
+  {
+   "id": "KTdQ1JJcF75grEi6fGPU",
+   "block": "boulot",
+   "fr": "Qui deviendrait le collègue que tout le monde adore ?",
+   "de": "Wer würde der Lieblingskollege von allen werden?",
+   "en": "Who would become everyone's favorite colleague?"
+  },
+  {
+   "id": "NyKKglvo4p2bIaaNmHYB",
+   "block": "boulot",
+   "fr": "Pour qui aimerais-tu le plus travailler ?",
+   "de": "Für wen würdest du am liebsten arbeiten?",
+   "en": "Who would you most like to work for?"
+  },
+  {
+   "id": "UaBuMUEnhQMsDK5lEhHn",
+   "block": "boulot",
+   "fr": "Qui serait le prof préféré de toute une école ?",
+   "de": "Wer wäre der Lieblingslehrer der ganzen Schule?",
+   "en": "Who'd be the whole school's favorite teacher?"
+  },
+  {
+   "id": "VyCoZKdry0UAW6PgLkQd",
+   "block": "boulot",
+   "fr": "Avec qui monterais-tu une boîte les yeux fermés ?",
+   "de": "Mit wem würdest du ohne zu zögern eine Firma gründen?",
+   "en": "Who would you start a company with, no questions asked?"
+  },
+  {
+   "id": "cenTtCzm0zAnB0PUW51g",
+   "block": "boulot",
+   "fr": "Qui prendrait le petit nouveau sous son aile dès le premier jour ?",
+   "de": "Wer würde den Neuen vom ersten Tag an unter seine Fittiche nehmen?",
+   "en": "Who'd take the new hire under their wing from day one?"
+  },
+  {
+   "id": "f20XiUUtIhDZMe7gDYb3",
+   "block": "boulot",
+   "fr": "Qui reste calme quand tout part en vrille au bureau ?",
+   "de": "Wer bleibt ruhig, wenn im Büro alles brennt?",
+   "en": "Who stays calm when everything at work is on fire?"
+  },
+  {
+   "id": "f2i5jivttARAqa0RmetN",
+   "block": "boulot",
+   "fr": "Qui défend l'équipe devant le chef sans hésiter ?",
+   "de": "Wer verteidigt das Team ohne zu zögern vor dem Chef?",
+   "en": "Who stands up for the team in front of the boss without blinking?"
+  },
+  {
+   "id": "nVpoaUzMsbGJzogQtCzT",
+   "block": "boulot",
+   "fr": "Qui ferait pleurer tout le bureau avec son discours de départ ?",
+   "de": "Wer würde mit seiner Abschiedsrede das ganze Büro zum Weinen bringen?",
+   "en": "Who'd make the whole office cry with their farewell speech?"
+  },
+  {
+   "id": "s6MS2Enn5mJuayqnR2IQ",
+   "block": "boulot",
+   "fr": "Qui retient les prénoms de tous les collègues dont tu lui parles ?",
+   "de": "Wer merkt sich die Namen aller Kollegen, von denen du je erzählt hast?",
+   "en": "Who remembers the name of every coworker you've ever mentioned?"
+  },
+  {
+   "id": "GB9QMwBWVTsJjMVJByAB",
+   "block": "boulot",
+   "fr": "Qui a un tiroir à snacks digne d'une épicerie au bureau ?",
+   "de": "Wessen Schreibtischschublade ist so gut bestückt wie ein Kiosk?",
+   "en": "Whose desk drawer is stocked like a corner shop?"
+  },
+  {
+   "id": "UxbvTb8cJynljOrJGENc",
+   "block": "boulot",
+   "fr": "Qui gère toutes les cagnottes du bureau, même pour des inconnus ?",
+   "de": "Wer organisiert jede Sammelaktion im Büro, sogar für Leute, die er kaum kennt?",
+   "en": "Who runs every office collection, even for people they barely know?"
+  },
+  {
+   "id": "VkUZXavPvMW0xvxoPrzY",
+   "block": "boulot",
+   "fr": "Qui quitterait son travail pour suivre sa passion ?",
+   "de": "Wer würde den Job kündigen, um seiner Leidenschaft zu folgen?",
+   "en": "Who would quit their job to follow their passion?"
+  },
+  {
+   "id": "Y4eEeuX1o2EbWdXKJLYS",
+   "block": "boulot",
+   "fr": "Qui commence à parler du dîner dès 10 heures ?",
+   "de": "Wer redet schon um 10 Uhr vom Mittagessen?",
+   "en": "Who starts talking about lunch at 10 a.m.?"
+  },
+  {
+   "id": "b2yWZQkA7cuCjDiaueZX",
+   "block": "boulot",
+   "fr": "Qui sera notre patron à tous dans dix ans ?",
+   "de": "Wer ist in zehn Jahren der Chef von uns allen?",
+   "en": "Who'll be the boss of all of us in ten years?"
+  },
+  {
+   "id": "kbiGluuE1zBfYBOD6E67",
+   "block": "boulot",
+   "fr": "Qui ne sait pas dire non à un collègue, même le vendredi à 17h59 ?",
+   "de": "Wer kann einem Kollegen nicht Nein sagen, nicht mal am Freitag um 17:59 Uhr?",
+   "en": "Who can't say no to a coworker, even at 5:59 p.m. on a Friday?"
+  },
+  {
+   "id": "mQSPW2kioxdU30C13eJQ",
+   "block": "boulot",
+   "fr": "Qui serait capable de vendre du sable dans le désert ?",
+   "de": "Wer könnte sogar Sand in der Wüste verkaufen?",
+   "en": "Who could sell sand in the desert?"
+  },
+  {
+   "id": "o6wNtbxS44gJhuROHXQ2",
+   "block": "boulot",
+   "fr": "Qui n'oserait jamais demander une augmentation ?",
+   "de": "Wer würde sich nie trauen, nach einer Gehaltserhöhung zu fragen?",
+   "en": "Who'd never dare ask for a raise?"
+  },
+  {
+   "id": "rMN5V77rU40Es2QyQWC2",
+   "block": "boulot",
+   "fr": "Qui retrouverait un job en une semaine s'il était viré demain ?",
+   "de": "Wer hätte innerhalb einer Woche einen neuen Job, wenn er morgen gefeuert würde?",
+   "en": "Who'd land a new job within a week if they got fired tomorrow?"
+  },
+  {
+   "id": "u6HW6nSIc1jYhFs0n3BR",
+   "block": "boulot",
+   "fr": "Qui a le métier qui fait le plus rêver ici ?",
+   "de": "Wer hat hier am Tisch den Traumjob?",
+   "en": "Who has the dream job at this table?"
+  },
+  {
+   "id": "wpWyWGuhTkYFSCU6Achj",
+   "block": "boulot",
+   "fr": "Qui continuerait à bosser même après avoir gagné au loto ?",
+   "de": "Wer würde sogar nach einem Lottogewinn weiterarbeiten?",
+   "en": "Who'd keep working even after winning the lottery?"
+  },
+  {
+   "id": "icebreaker_becomes_a_mentor",
+   "block": "icebreaker",
+   "fr": "Qui pourrait nous apprendre un truc génial en cinq minutes ?",
+   "de": "Wer könnte uns wohl in fünf Minuten etwas Geniales beibringen?",
+   "en": "Who could teach us something cool in five minutes?"
+  },
+  {
+   "id": "icebreaker_best_story_how_they_met_best",
+   "block": "icebreaker",
+   "fr": "Qui a la plus belle histoire de rencontre avec son meilleur ami ?",
+   "de": "Wer hat wohl die schönste Geschichte, wie er seinen besten Freund kennengelernt hat?",
+   "en": "Who has the best story of how they met their best friend?"
+  },
+  {
+   "id": "icebreaker_first_call_for_help",
+   "block": "icebreaker",
+   "fr": "Qui choisirais-tu comme coéquipier pour un escape game ?",
+   "de": "Wen hättest du am liebsten im Escape-Room-Team?",
+   "en": "Who would you pick as your escape room teammate?"
+  },
+  {
+   "id": "icebreaker_give_best_tour_hometown",
+   "block": "icebreaker",
+   "fr": "Qui ferait la meilleure visite guidée de sa ville ?",
+   "de": "Wer würde wohl die beste Führung durch seine Stadt machen?",
+   "en": "Who would give the best tour of their hometown?"
+  },
+  {
+   "id": "icebreaker_invites_everyone_to_dinner",
+   "block": "icebreaker",
+   "fr": "Qui inviterait tout le monde à souper la semaine prochaine ?",
+   "de": "Wer würde am ehesten nächste Woche alle zum Abendessen einladen?",
+   "en": "Who would invite everyone over for dinner next week?"
+  },
+  {
+   "id": "icebreaker_makes_everyone_laugh",
+   "block": "icebreaker",
+   "fr": "Qui a le fou rire le plus contagieux ?",
+   "de": "Wer hat wohl das ansteckendste Lachen?",
+   "en": "Who has the most contagious laugh?"
+  },
+  {
+   "id": "icebreaker_slightly_crazy_plan_they_re_actually",
+   "block": "icebreaker",
+   "fr": "Qui a un projet un peu fou qu'il va vraiment réaliser ?",
+   "de": "Wer hat wohl einen verrückten Plan, den er wirklich umsetzen wird?",
+   "en": "Who has a slightly crazy plan they're actually going to pull off?"
+  },
+  {
+   "id": "icebreaker_been_on_tv",
+   "block": "icebreaker",
+   "fr": "Qui a déjà eu son quart d'heure de gloire ?",
+   "de": "Wer hatte wohl schon mal seine fünfzehn Minuten Ruhm?",
+   "en": "Who has had their fifteen minutes of fame?"
+  },
+  {
+   "id": "icebreaker_best_lead_expedition_north_pole",
+   "block": "icebreaker",
+   "fr": "Qui mènerait le mieux une expédition au pôle Nord ?",
+   "de": "Wer würde wohl am besten eine Nordpol-Expedition leiten?",
+   "en": "Who would best lead an expedition to the North Pole?"
+  },
+  {
+   "id": "icebreaker_breaks_the_ice",
+   "block": "icebreaker",
+   "fr": "Qui briserait la glace en premier ?",
+   "de": "Wer bricht wohl als Erstes das Eis?",
+   "en": "Who would break the ice first?"
+  },
+  {
+   "id": "icebreaker_can_whistle_with_fingers",
+   "block": "icebreaker",
+   "fr": "Qui sait siffler avec les doigts ?",
+   "de": "Wer kann wohl mit den Fingern pfeifen?",
+   "en": "Who can whistle with their fingers?"
+  },
+  {
+   "id": "icebreaker_childhood_dream",
+   "block": "icebreaker",
+   "fr": "Qui rêvait du métier le plus improbable quand il était petit ?",
+   "de": "Wer hatte wohl als Kind den verrücktesten Traumberuf?",
+   "en": "Who had the most unlikely dream job as a kid?"
+  },
+  {
+   "id": "icebreaker_cooks_a_feast",
+   "block": "icebreaker",
+   "fr": "Qui finit toujours dans la cuisine en soirée ?",
+   "de": "Wer landet auf Partys wohl immer in der Küche?",
+   "en": "Who always ends up in the kitchen at parties?"
+  },
+  {
+   "id": "icebreaker_could_go_whole_week_without_phone",
+   "block": "icebreaker",
+   "fr": "Qui pourrait vivre une semaine sans téléphone ?",
+   "de": "Wer könnte wohl eine Woche ohne Handy leben?",
+   "en": "Who could go a whole week without their phone?"
+  },
+  {
+   "id": "icebreaker_could_keep_straight_face_longest",
+   "block": "icebreaker",
+   "fr": "Qui garderait son sérieux le plus longtemps ?",
+   "de": "Wer könnte wohl am längsten ernst bleiben?",
+   "en": "Who could keep a straight face the longest?"
+  },
+  {
+   "id": "icebreaker_couldn_t_bluff_poker_save_life",
+   "block": "icebreaker",
+   "fr": "Qui serait incapable de bluffer au poker ?",
+   "de": "Wer könnte wohl beim Poker niemals bluffen?",
+   "en": "Who couldn't bluff at poker to save their life?"
+  },
+  {
+   "id": "icebreaker_dawn_hike",
+   "block": "icebreaker",
+   "fr": "Qui est déjà en pleine forme à 6 h du matin ?",
+   "de": "Wer ist wohl schon um 6 Uhr morgens topfit?",
+   "en": "Who's already full of energy at 6 a.m.?"
+  },
+  {
+   "id": "icebreaker_experienced_incredible_coincidence",
+   "block": "icebreaker",
+   "fr": "Qui a vécu la coïncidence la plus incroyable ?",
+   "de": "Wer hat wohl den unglaublichsten Zufall erlebt?",
+   "en": "Who has experienced the most incredible coincidence?"
+  }
+ ],
+ "pillar": [
+  {
+   "id": "KoxEJqeJseTxebcajrIa",
+   "block": "amis",
+   "fr": "Qui ferait rire tout le monde dans un moment tendu ?",
+   "de": "Wer würde in einem angespannten Moment alle zum Lachen bringen?",
+   "en": "Who would make everyone laugh in a tense moment?"
+  },
+  {
+   "id": "MO5vfWw7OO821fkZzE2F",
+   "block": "amis",
+   "fr": "Qui croise forcément quelqu'un qu'il connaît en ville ?",
+   "de": "Wer trifft in der Stadt garantiert jemanden, den er kennt?",
+   "en": "Who always bumps into someone they know in town?"
+  },
+  {
+   "id": "OoO0pzeWMhfYStWVrrup",
+   "block": "amis",
+   "fr": "Qui gagnerait une soirée quiz ?",
+   "de": "Wer würde einen Quizabend gewinnen?",
+   "en": "Who would win at trivia night?"
+  },
+  {
+   "id": "VAgsvKnqIf5l0LGqOX4q",
+   "block": "amis",
+   "fr": "Qui se souvient des soirées que tout le monde a oubliées ?",
+   "de": "Wer erinnert sich an die Abende, die alle anderen vergessen haben?",
+   "en": "Who remembers the nights everyone else has forgotten?"
+  },
+  {
+   "id": "WoKUcOB9pjetHGSyowVX",
+   "block": "amis",
+   "fr": "Qui fait craquer les gens sans même s'en rendre compte ?",
+   "de": "Wer verdreht anderen den Kopf, ohne es überhaupt zu merken?",
+   "en": "Who makes people fall for them without even noticing?"
+  },
+  {
+   "id": "e8SPLypgY5g4svMDyvh8",
+   "block": "amis",
+   "fr": "Qui garderait un secret pendant des années ?",
+   "de": "Wer würde ein Geheimnis jahrelang bewahren?",
+   "en": "Who would keep a secret for years?"
+  },
+  {
+   "id": "eeNxhaZzT0ankE5hrRpN",
+   "block": "amis",
+   "fr": "Qui ferait sa demande en mariage sur l'écran géant d'un stade ?",
+   "de": "Wer würde einen Heiratsantrag auf der Stadion-Leinwand machen?",
+   "en": "Who would propose on the big screen at a stadium?"
+  },
+  {
+   "id": "ehAiru1KkWlqO5jTREeE",
+   "block": "amis",
+   "fr": "Qui se dévoue toujours pour conduire et rester sobre ?",
+   "de": "Wer opfert sich immer, zu fahren und nüchtern zu bleiben?",
+   "en": "Who always volunteers to drive and stay sober?"
+  },
+  {
+   "id": "mS2lrlXqS2VFmP7L36gd",
+   "block": "amis",
+   "fr": "Qui connaît par cœur tous les tubes des années 2000 ?",
+   "de": "Wer kann alle 2000er-Hits auswendig?",
+   "en": "Who knows every 2000s hit by heart?"
+  },
+  {
+   "id": "2gO2ZBMbyHkBCpeg1gJe",
+   "block": "famille",
+   "fr": "Qui deviendra le tonton ou la tata que tous les enfants adorent ?",
+   "de": "Wer wird die Tante oder der Onkel, den alle Kinder lieben?",
+   "en": "Who'll be the aunt or uncle all the kids adore?"
+  },
+  {
+   "id": "3oASYjViaYqlVl1Qq80p",
+   "block": "famille",
+   "fr": "Qui se souvient de l'anniversaire de tout le monde ?",
+   "de": "Wer hat die Geburtstage von allen im Kopf?",
+   "en": "Who remembers everyone's birthday?"
+  },
+  {
+   "id": "9gZ6kPei486xAPbSUrAK",
+   "block": "famille",
+   "fr": "Qui appelle ses grands-parents juste pour prendre des nouvelles ?",
+   "de": "Wer ruft die Grosseltern einfach so an, um zu hören, wie es ihnen geht?",
+   "en": "Who calls their grandparents just to check in?"
+  },
+  {
+   "id": "QG43pJI5O6ajIDCkoHyy",
+   "block": "famille",
+   "fr": "Qui est l'épaule sur laquelle toute la famille vient pleurer ?",
+   "de": "Wer ist die Schulter, an der sich die ganze Familie ausweint?",
+   "en": "Who's the shoulder the whole family cries on?"
+  },
+  {
+   "id": "Sdrsze0cu9SqqwmLLFpx",
+   "block": "famille",
+   "fr": "Qui s'occupera de ses parents quand ils seront vieux ?",
+   "de": "Wer wird sich um die Eltern kümmern, wenn sie alt sind?",
+   "en": "Who's going to take care of their parents when they grow old?"
+  },
+  {
+   "id": "gxbj8F7TyVZczGIlVHnj",
+   "block": "famille",
+   "fr": "Qui fait les meilleurs câlins ?",
+   "de": "Wer gibt die besten Umarmungen?",
+   "en": "Who gives the best hugs?"
+  },
+  {
+   "id": "hmFSFWTw7NpRkkY6JIY0",
+   "block": "famille",
+   "fr": "Qui fait le dessert que toute la famille réclame ?",
+   "de": "Wer macht den Nachtisch, um den sich die ganze Familie reisst?",
+   "en": "Who makes the dessert the whole family begs for?"
+  },
+  {
+   "id": "o9spCBBguRv7c7BGBo9m",
+   "block": "famille",
+   "fr": "Qui offre des cadeaux qui émeuvent toute la famille ?",
+   "de": "Wer macht Geschenke, bei denen die ganze Familie feuchte Augen bekommt?",
+   "en": "Who gives gifts that move the whole family to tears?"
+  },
+  {
+   "id": "ud271V462EfU8Llm5wCv",
+   "block": "famille",
+   "fr": "Qui défend toujours le petit frère ou la petite sœur ?",
+   "de": "Wer verteidigt immer das jüngere Geschwisterkind?",
+   "en": "Who always defends the younger sibling?"
+  },
+  {
+   "id": "zxZ0NLOiKMMkPA4F5Pow",
+   "block": "boulot",
+   "fr": "Qui écrirait le message d'absence le plus drôle de la boîte ?",
+   "de": "Wer würde die lustigste Abwesenheitsnotiz der ganzen Firma schreiben?",
+   "en": "Who'd write the funniest out-of-office reply in the company?"
+  },
+  {
+   "id": "0jC0wkFO3PZ0SSvV7FAl",
+   "block": "boulot",
+   "fr": "Qui démissionnerait de façon théâtrale ?",
+   "de": "Wer würde auf dramatische Weise kündigen?",
+   "en": "Who would quit their job in a dramatic way?"
+  },
+  {
+   "id": "1KLksQG1rZ7bpNFqC593",
+   "block": "boulot",
+   "fr": "Qui changerait de métier tous les deux ans ?",
+   "de": "Wer würde alle zwei Jahre den Beruf wechseln?",
+   "en": "Who would change careers every two years?"
+  },
+  {
+   "id": "29nfLX8omIn0SmIiPflV",
+   "block": "boulot",
+   "fr": "Qui partirait en congé sabbatique et ne reviendrait jamais ?",
+   "de": "Wer würde ein Sabbatical nehmen und nie wieder zurückkommen?",
+   "en": "Who'd take a sabbatical and never come back?"
+  },
+  {
+   "id": "3DoBnLdGO2b9SGfF8O1P",
+   "block": "boulot",
+   "fr": "Qui place « synergie » et « on se cale un call » dans la même phrase ?",
+   "de": "Wer packt „Synergie“ und „lass uns kurz einen Call machen“ in denselben Satz?",
+   "en": "Who fits \"synergy\" and \"let's hop on a quick call\" into the same sentence?"
+  },
+  {
+   "id": "4ETT0KRmjajvAiqZeO5V",
+   "block": "boulot",
+   "fr": "Qui pose ses vacances dès janvier pour rafler tous les ponts ?",
+   "de": "Wer plant schon im Januar seine Urlaubstage, um alle Brückentage zu ergattern?",
+   "en": "Who books their days off in January to grab every long weekend?"
+  },
+  {
+   "id": "6zyt6NyQvpbd81SlC166",
+   "block": "boulot",
+   "fr": "Qui a au bureau un mug sacré que personne n'a le droit de toucher ?",
+   "de": "Wer hat im Büro eine heilige Tasse, die niemand anfassen darf?",
+   "en": "Who has a sacred mug at work that nobody else is allowed to touch?"
+  },
+  {
+   "id": "7VgEGEieP8nGlb9arjQ6",
+   "block": "boulot",
+   "fr": "Qui se fait livrer tous ses colis au bureau ?",
+   "de": "Wer lässt sich alle Pakete ins Büro liefern?",
+   "en": "Who gets all their packages delivered to the office?"
+  },
+  {
+   "id": "icebreaker_family_it_support",
+   "block": "icebreaker",
+   "fr": "Qui répare l'ordinateur de toute la famille ?",
+   "de": "Wer repariert wohl den Computer der ganzen Familie?",
+   "en": "Who fixes the whole family's computer?"
+  },
+  {
+   "id": "icebreaker_fire_without_matches",
+   "block": "icebreaker",
+   "fr": "Qui survivrait le plus longtemps à une invasion de zombies ?",
+   "de": "Wer würde eine Zombie-Apokalypse wohl am längsten überleben?",
+   "en": "Who would survive a zombie apocalypse the longest?"
+  },
+  {
+   "id": "icebreaker_group_photo",
+   "block": "icebreaker",
+   "fr": "Qui proposera une photo de groupe à la fin de la partie ?",
+   "de": "Wer würde nach dem Spiel am ehesten ein Gruppenfoto vorschlagen?",
+   "en": "Who's going to suggest a group photo after the game?"
+  },
+  {
+   "id": "icebreaker_job_nobody_here_guess",
+   "block": "icebreaker",
+   "fr": "Qui fait un métier que personne ici ne devinerait ?",
+   "de": "Wer hat wohl einen Beruf, den hier niemand erraten würde?",
+   "en": "Who has a job nobody here would guess?"
+  },
+  {
+   "id": "icebreaker_leads_the_team",
+   "block": "icebreaker",
+   "fr": "Qui va gagner cette partie ?",
+   "de": "Wer gewinnt wohl dieses Spiel?",
+   "en": "Who's going to win this game?"
+  },
+  {
+   "id": "icebreaker_magic_trick",
+   "block": "icebreaker",
+   "fr": "Qui pourrait nous faire un tour de magie tout de suite ?",
+   "de": "Wer könnte uns wohl sofort einen Zaubertrick zeigen?",
+   "en": "Who could show us a magic trick right now?"
+  },
+  {
+   "id": "icebreaker_medal_or_trophy",
+   "block": "icebreaker",
+   "fr": "Qui a déjà gagné le concours le plus improbable ?",
+   "de": "Wer hat wohl schon den skurrilsten Wettbewerb gewonnen?",
+   "en": "Who has won the most ridiculous contest?"
+  },
+  {
+   "id": "icebreaker_most_languages",
+   "block": "icebreaker",
+   "fr": "Qui parle le plus de langues ?",
+   "de": "Wer spricht wohl die meisten Sprachen?",
+   "en": "Who speaks the most languages?"
+  },
+  {
+   "id": "5gsfYb505XQniWr9i73H",
+   "block": "classique",
+   "fr": "Qui sait exactement comment tu prends ton café ?",
+   "de": "Wer weiss genau, wie du deinen Kaffee trinkst?",
+   "en": "Who knows exactly how you take your coffee?"
+  },
+  {
+   "id": "CNlpf0zVWJ31xReEFSMo",
+   "block": "classique",
+   "fr": "Qui a toujours la bonne adresse pour chaque occasion ?",
+   "de": "Wer kennt für jeden Anlass das passende Lokal?",
+   "en": "Who always knows the right place for every occasion?"
+  },
+  {
+   "id": "CkBmabb3HU5DXSNKGecD",
+   "block": "classique",
+   "fr": "Qui se souvient d'un détail que tu as raconté il y a six mois ?",
+   "de": "Wer erinnert sich an ein Detail, das du vor sechs Monaten erzählt hast?",
+   "en": "Who remembers a tiny detail you mentioned six months ago?"
+  },
+  {
+   "id": "DyvDIgO2iNtf82hhyRPD",
+   "block": "classique",
+   "fr": "Qui rend n'importe quelle corvée amusante ?",
+   "de": "Wer macht aus jeder lästigen Pflicht einen Spass?",
+   "en": "Who makes any chore fun?"
+  },
+  {
+   "id": "LjOsZgS66RvzMVPOjKsA",
+   "block": "classique",
+   "fr": "Qui répond présent à 3h du matin quand on a besoin d'aide ?",
+   "de": "Wer geht um 3 Uhr morgens ran, wenn man Hilfe braucht?",
+   "en": "Who picks up at 3 a.m. when you need help?"
+  },
+  {
+   "id": "U9hOB6jQi8Syf854T0SN",
+   "block": "classique",
+   "fr": "Qui fête tes petites victoires comme si tu avais gagné les JO ?",
+   "de": "Wer feiert deine kleinen Erfolge, als hättest du Olympia-Gold geholt?",
+   "en": "Who celebrates your small wins like you just won Olympic gold?"
+  },
+  {
+   "id": "ZmRuT80v86uhKIETzKge",
+   "block": "classique",
+   "fr": "Qui t'écrit pour savoir si tu es bien rentré ?",
+   "de": "Wer schreibt dir, ob du gut nach Hause gekommen bist?",
+   "en": "Who texts to check you got home safe?"
+  },
+  {
+   "id": "ZuiEYQjQj7TLIfC78P9w",
+   "block": "classique",
+   "fr": "Qui t'envoie un truc avec « ça m'a fait penser à toi » ?",
+   "de": "Wer schickt dir Sachen mit «musste an dich denken»?",
+   "en": "Who sends you stuff with \"this made me think of you\"?"
+  },
+  {
+   "id": "dlPlcBsALN0XZzcdT2bz",
+   "block": "classique",
+   "fr": "Qui ferait le meilleur colocataire ?",
+   "de": "Wer wäre der perfekte Mitbewohner?",
+   "en": "Who would make the best roommate?"
+  },
+  {
+   "id": "jzF2r7Ox4OJV0Tv3S4CR",
+   "block": "classique",
+   "fr": "Qui a le rire le plus contagieux ?",
+   "de": "Wer hat das ansteckendste Lachen?",
+   "en": "Who has the most contagious laugh?"
+  },
+  {
+   "id": "lWLJd9BxHPz8C1ZNPZ8D",
+   "block": "hot",
+   "fr": "Qui fait tourner le plus de têtes en entrant dans un bar ?",
+   "de": "Wer zieht in einer Bar die meisten Blicke auf sich?",
+   "en": "Who turns the most heads walking into a bar?"
+  },
+  {
+   "id": "mDpoFQ5zrzbn8prBcx5K",
+   "block": "hot",
+   "fr": "Qui a le sourire le plus craquant ?",
+   "de": "Wer hat das unwiderstehlichste Lächeln?",
+   "en": "Who has the most irresistible smile?"
+  },
+  {
+   "id": "R6SJ0CVigw3IPW0Cy55X",
+   "block": "hot",
+   "fr": "Qui prend une voix de velours pour draguer ?",
+   "de": "Wer setzt zum Flirten eine samtweiche Stimme auf?",
+   "en": "Who puts on a velvet voice to flirt?"
+  },
+  {
+   "id": "XTDg98XFCWR6Ef6dAcCI",
+   "block": "hot",
+   "fr": "Qui se fait le plus draguer en soirée ?",
+   "de": "Wer wird auf Partys am häufigsten angeflirtet?",
+   "en": "Who gets hit on the most at parties?"
+  },
+  {
+   "id": "iJCeHzPx66FzmCaiWlP2",
+   "block": "hot",
+   "fr": "Qui flirte sans s'en rendre compte ?",
+   "de": "Wer flirtet, ohne es zu merken?",
+   "en": "Who flirts without realizing it?"
+  },
+  {
+   "id": "irRwbIdiCbzLvqb568cr",
+   "block": "hot",
+   "fr": "Qui aurait le plus de matchs sur une appli de rencontre ?",
+   "de": "Wer hätte die meisten Matches auf einer Dating-App?",
+   "en": "Who would get the most matches on a dating app?"
+  }
+ ],
+ "friends": [
+  {
+   "id": "mZjmtxaOT004jUi0ZldU",
+   "block": "amis",
+   "fr": "Qui se bat pour payer l'addition à chaque fois ?",
+   "de": "Wer kämpft jedes Mal darum, die Rechnung zu übernehmen?",
+   "en": "Who fights to pay the bill every single time?"
+  },
+  {
+   "id": "sLjQFbd1DrEEmMuFMnd4",
+   "block": "amis",
+   "fr": "Qui a toujours « un pote qui peut arranger ça » ?",
+   "de": "Wer kennt immer „einen, der das regeln kann“?",
+   "en": "Who always has 'a guy who can sort that out'?"
+  },
+  {
+   "id": "uUP8qb2uJXcXgJuwQGMt",
+   "block": "amis",
+   "fr": "Qui déniche toujours les meilleures adresses secrètes ?",
+   "de": "Wer kennt immer die besten Geheimtipps?",
+   "en": "Who always digs up the best hidden spots?"
+  },
+  {
+   "id": "v3EBD2D0G8ipNAIOZ6wa",
+   "block": "amis",
+   "fr": "Qui a toujours la réplique qui tue ?",
+   "de": "Wer hat immer den perfekten Konter?",
+   "en": "Who always has the killer comeback?"
+  },
+  {
+   "id": "wCDgOB8FOTHK5XQK5lUo",
+   "block": "amis",
+   "fr": "Qui serait le personnage principal si notre groupe était une série ?",
+   "de": "Wer wäre die Hauptfigur, wenn unsere Clique eine Serie wäre?",
+   "en": "Who'd be the main character if our group were a TV show?"
+  },
+  {
+   "id": "wxCinPCQAXPyx8TDJihe",
+   "block": "amis",
+   "fr": "Qui te dit la vérité, même quand ça pique ?",
+   "de": "Wer sagt dir die Wahrheit, auch wenn sie wehtut?",
+   "en": "Who tells you the truth, even when it stings?"
+  },
+  {
+   "id": "0wfAE5ROzvciKuWVOSXY",
+   "block": "amis",
+   "fr": "Qui raconte ses soirées en coupant les passages gênants ?",
+   "de": "Wer erzählt von seinen Partys und lässt die peinlichen Stellen weg?",
+   "en": "Who retells their nights out with the embarrassing bits cut?"
+  },
+  {
+   "id": "1hdvBNuDlvSnG1JlsDXS",
+   "block": "amis",
+   "fr": "Qui tague tout le monde sur des memes ?",
+   "de": "Wer markiert jeden in Memes?",
+   "en": "Who tags everyone in memes?"
+  },
+  {
+   "id": "4IMHbnyvkEhCM6AuP4Tr",
+   "block": "amis",
+   "fr": "Qui parle encore du boulot à 2h du matin ?",
+   "de": "Wer redet um 2 Uhr nachts noch über die Arbeit?",
+   "en": "Who's still talking about work at 2 a.m.?"
+  },
+  {
+   "id": "4OMw3E7ZpQPIMMwk3AMK",
+   "block": "amis",
+   "fr": "Qui part des soirées sans dire au revoir à personne ?",
+   "de": "Wer verschwindet von Partys, ohne sich zu verabschieden?",
+   "en": "Who leaves parties without saying goodbye to anyone?"
+  },
+  {
+   "id": "6TqYHRUaMnii1VhA96ec",
+   "block": "amis",
+   "fr": "Qui prend le contrôle de la musique dès qu'il arrive ?",
+   "de": "Wer übernimmt sofort die Musik, sobald er reinkommt?",
+   "en": "Who takes over the music the moment they walk in?"
+  },
+  {
+   "id": "7aqyeafx4LnPbbVxMqpt",
+   "block": "amis",
+   "fr": "Qui a un crush de l'autre côté du Röstigraben ?",
+   "de": "Wer ist in jemanden auf der anderen Seite des Röstigrabens verknallt?",
+   "en": "Who has a crush on the other side of the language border?"
+  },
+  {
+   "id": "9Jz5AKXHC7YLCd2LEIpc",
+   "block": "amis",
+   "fr": "Qui dit oui à n'importe quel plan, même à 2h du matin ?",
+   "de": "Wer sagt zu jedem Plan Ja, sogar um 2 Uhr nachts?",
+   "en": "Who says yes to any plan, even at 2 a.m.?"
+  },
+  {
+   "id": "9aGU1TIdf13at6dJL6jb",
+   "block": "amis",
+   "fr": "Qui a l'histoire de rencard la plus catastrophique ?",
+   "de": "Wer hat die katastrophalste Date-Geschichte?",
+   "en": "Who has the most disastrous date story?"
+  },
+  {
+   "id": "AdclJsFxKOF5xGzvSkCT",
+   "block": "amis",
+   "fr": "Qui propose le kebab de 3h du matin ?",
+   "de": "Wer schlägt um 3 Uhr morgens den Döner vor?",
+   "en": "Who suggests the 3 a.m. kebab?"
+  },
+  {
+   "id": "G3UcY2R5AOemfPpNgzb1",
+   "block": "amis",
+   "fr": "Qui rit tout seul à ses propres blagues ?",
+   "de": "Wer lacht als Einziger über seine eigenen Witze?",
+   "en": "Who's the only one laughing at their own jokes?"
+  },
+  {
+   "id": "HY7XeoVvZzOFSbMYtKt4",
+   "block": "amis",
+   "fr": "Qui gobe tout ce qu'on lui raconte ?",
+   "de": "Wer glaubt einem wirklich alles?",
+   "en": "Who falls for anything you tell them?"
+  },
+  {
+   "id": "JACkb499C5jKUpUZRs8P",
+   "block": "amis",
+   "fr": "Qui débarque toujours avec un +1 que personne ne connaît ?",
+   "de": "Wer bringt immer eine Begleitung mit, die keiner kennt?",
+   "en": "Who always shows up with a plus-one nobody knows?"
+  },
+  {
+   "id": "JyAcHXj7ruget5U2fN29",
+   "block": "amis",
+   "fr": "Qui pleurerait devant un film Disney ?",
+   "de": "Wer würde bei einem Disney-Film weinen?",
+   "en": "Who would cry during a Disney movie?"
+  },
+  {
+   "id": "K0c6Y68Nigz0kghApJtV",
+   "block": "amis",
+   "fr": "Qui a fait la pire gaffe devant les parents d'un pote ?",
+   "de": "Wer hat sich vor den Eltern eines Freundes am übelsten blamiert?",
+   "en": "Who made the worst blunder in front of a friend's parents?"
+  },
+  {
+   "id": "pvldeCc9BdXFAVNTvEzU",
+   "block": "classique",
+   "fr": "Qui sort toujours de son sac exactement ce dont tu as besoin ?",
+   "de": "Wer zaubert immer genau das aus der Tasche, was du gerade brauchst?",
+   "en": "Who always pulls exactly what you need out of their bag?"
+  },
+  {
+   "id": "7CyRRt8Hp8TvJDPAmbLv",
+   "block": "classique",
+   "fr": "Qui survivrait le plus longtemps seul sur une île déserte ?",
+   "de": "Wer würde allein auf einer einsamen Insel am längsten überleben?",
+   "en": "Who would survive longest alone on a desert island?"
+  },
+  {
+   "id": "AH2M7GF530abgSztFcOB",
+   "block": "classique",
+   "fr": "Qui enregistre des centaines de recettes… et mange des pâtes ?",
+   "de": "Wer speichert Hunderte Rezepte… und isst trotzdem nur Pasta?",
+   "en": "Who saves hundreds of recipes… and lives on pasta?"
+  },
+  {
+   "id": "BN5SJqqwzIFEE3OLNZRG",
+   "block": "classique",
+   "fr": "Qui se met sur son 31 pile le soir où son crush vient ?",
+   "de": "Wer macht sich genau an dem Abend schick, an dem sein Schwarm auch kommt?",
+   "en": "Who just happens to dress up on the very night their crush is coming?"
+  },
+  {
+   "id": "HRpaUeBVPH59bJFsma5D",
+   "block": "classique",
+   "fr": "Qui parle de son chien ou de son chat comme d'un enfant ?",
+   "de": "Wer spricht von seinem Hund oder seiner Katze wie von einem Kind?",
+   "en": "Who talks about their dog or cat as if it were their child?"
+  },
+  {
+   "id": "JxPbNckazNNlcleG2XIS",
+   "block": "classique",
+   "fr": "Qui n'arrive jamais à dire non, même quand il faudrait ?",
+   "de": "Wer kann nie Nein sagen, auch wenn er sollte?",
+   "en": "Who can never say no, even when they should?"
+  },
+  {
+   "id": "MYCoqR3qt9ZFmKhMtZ4S",
+   "block": "classique",
+   "fr": "Qui sait ouvrir une bouteille avec n'importe quel objet ?",
+   "de": "Wer kann eine Flasche mit jedem beliebigen Gegenstand öffnen?",
+   "en": "Who can open a bottle with absolutely any object?"
+  },
+  {
+   "id": "STwECvOasdBx2CSbqDXc",
+   "block": "classique",
+   "fr": "Qui obtient toujours une ristourne juste avec un sourire ?",
+   "de": "Wer bekommt mit einem einzigen Lächeln immer Rabatt?",
+   "en": "Who always gets a discount with nothing but a smile?"
+  },
+  {
+   "id": "WGR5BvqLFGkMsvI3iLiU",
+   "block": "classique",
+   "fr": "Qui répète ses conversations importantes devant le miroir ?",
+   "de": "Wer übt wichtige Gespräche vor dem Spiegel?",
+   "en": "Who rehearses important conversations in front of the mirror?"
+  },
+  {
+   "id": "X72mytP1ZAbs6mrdsWmK",
+   "block": "classique",
+   "fr": "Qui fait demi-tour pour vérifier qu'il a bien fermé à clé ?",
+   "de": "Wer kehrt um, um nachzuschauen, ob er wirklich abgeschlossen hat?",
+   "en": "Who turns back to check they really locked the door?"
+  },
+  {
+   "id": "ZGtSYJcUCzav9YhlOAQB",
+   "block": "classique",
+   "fr": "Qui vide son calendrier de l'Avent en une soirée ?",
+   "de": "Wer leert seinen Adventskalender an einem einzigen Abend?",
+   "en": "Who empties their whole Advent calendar in one evening?"
+  },
+  {
+   "id": "aB2V5Ls9I6EFHTWwjOf7",
+   "block": "classique",
+   "fr": "Qui envoie encore des cartes postales… et rentre avant elles ?",
+   "de": "Wer schickt noch Postkarten… und ist vor ihnen wieder zu Hause?",
+   "en": "Who still sends postcards… and gets home before they do?"
+  },
+  {
+   "id": "f51TXnEQte7V6LjOt0kq",
+   "block": "classique",
+   "fr": "Qui arriverait à te revendre ton propre vélo ?",
+   "de": "Wer würde dir sogar dein eigenes Velo zurückverkaufen?",
+   "en": "Who could sell you back your own bike?"
+  },
+  {
+   "id": "jk7tnKKC0IUm28yBgIKn",
+   "block": "classique",
+   "fr": "Qui a toujours une galère incroyable à raconter ?",
+   "de": "Wer hat immer eine unglaubliche Pechgeschichte auf Lager?",
+   "en": "Who always has an unbelievable disaster story to tell?"
+  },
+  {
+   "id": "ohF3ZJRwS9g3s7RkqFIn",
+   "block": "classique",
+   "fr": "Qui dit « pardon » à un meuble après s'être cogné dedans ?",
+   "de": "Wer entschuldigt sich bei einem Möbelstück, nachdem er dagegengestossen ist?",
+   "en": "Who says \"sorry\" to furniture after bumping into it?"
+  },
+  {
+   "id": "onNL3bQVfURZzyuXkhHm",
+   "block": "classique",
+   "fr": "Qui se fait toujours alpaguer par les vendeurs dans la rue ?",
+   "de": "Wer wird auf der Strasse immer von Spendensammlern angesprochen?",
+   "en": "Who always gets stopped by street fundraisers?"
+  },
+  {
+   "id": "pBCrJUy7S350GsJSDsng",
+   "block": "classique",
+   "fr": "Qui fait de superbes photos… et t'oblige à toutes les regarder ?",
+   "de": "Wer macht tolle Fotos… und zwingt dich, sie alle anzuschauen?",
+   "en": "Who takes gorgeous photos… and makes you look at every single one?"
+  },
+  {
+   "id": "qcMLuQ6oxdU6v4mXWTdP",
+   "block": "classique",
+   "fr": "Qui aime le plus le froid ?",
+   "de": "Wer liebt die Kälte am meisten?",
+   "en": "Who loves the cold the most?"
+  },
+  {
+   "id": "rSiNQirPnngxiWogsCcj",
+   "block": "classique",
+   "fr": "Qui s'est déjà fait applaudir par des inconnus ?",
+   "de": "Wer hat schon mal Applaus von wildfremden Leuten bekommen?",
+   "en": "Who has been applauded by total strangers?"
+  },
+  {
+   "id": "rpgEKI8kKR03v3kSj7ZP",
+   "block": "classique",
+   "fr": "Qui se lève à 6 h le week-end… et en est fier ?",
+   "de": "Wer steht am Wochenende um 6 Uhr auf… und ist auch noch stolz darauf?",
+   "en": "Who gets up at 6 am at the weekend… and is proud of it?"
+  }
+ ]
+}
