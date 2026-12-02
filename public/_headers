@@ -5,3 +5,9 @@
 
 /.well-known/assetlinks.json
   Content-Type: application/json
+
+# The admin console is private: keep it out of search results.
+/admin
+  X-Robots-Tag: noindex
+/admin/*
+  X-Robots-Tag: noindex
