@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useState } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
@@ -17,8 +17,11 @@ import { parseInviterName } from '../utils/inviterName';
 import { copyTextFor, displayPin, parseJoinPin } from '../utils/pinFormat';
 import { currentMobilePlatform, MOBILE_PLATFORMS } from '../utils/platform';
 
-const AUTO_OPEN_DELAY_MS = 800;
 const COPIED_FEEDBACK_MS = 2000;
+
+/** The app's own colours (welcome screen « Léa t'invite ! »). */
+const APP_VIOLET = '#6C5CE7';
+const EASE_OUT = [0.22, 1, 0.36, 1];
 
 function storeUrlFor(platform) {
   return platform === MOBILE_PLATFORMS.android
@@ -26,26 +29,20 @@ function storeUrlFor(platform) {
     : buildAppStoreUrl(STORE_CAMPAIGNS.join);
 }
 
-/**
- * Best-effort auto-open on mobile. If the app is installed and the universal
- * link / App Link is verified, the OS opens the app before this page even
- * renders; this covers the custom-scheme fallback.
- */
-function useAutoOpenApp(deepLink) {
-  useEffect(() => {
-    if (!deepLink || !currentMobilePlatform()) return undefined;
-    const timer = setTimeout(() => {
-      window.location.href = deepLink;
-    }, AUTO_OPEN_DELAY_MS);
-    return () => clearTimeout(timer);
-  }, [deepLink]);
+function rise(delay) {
+  return {
+    initial: { opacity: 0, y: 10 },
+    animate: { opacity: 1, y: 0 },
+    transition: { duration: 0.3, delay, ease: EASE_OUT },
+  };
 }
 
 /**
- * Copies « WITM 42 » then opens this phone's store (spec 3.5 §4.4): once
- * installed, the app's « Paste the code » chip finds the code waiting.
+ * « Installer et rejoindre »: copies « WITM 42 » (the text the app's « Coller
+ * le code » recognises, unchanged) then opens this phone's store. Once
+ * installed, the code waits in the clipboard.
  */
-function CopyAndInstallButton({ pin, platform, label }) {
+function InstallAndJoinButton({ pin, platform, label }) {
   const handleClick = useCallback(async () => {
     await copyText(copyTextFor(pin));
     window.location.href = storeUrlFor(platform);
@@ -55,35 +52,19 @@ function CopyAndInstallButton({ pin, platform, label }) {
     <button
       type="button"
       onClick={handleClick}
-      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[44px] px-7 py-3.5 mb-5 rounded-full bg-white text-primary font-semibold shadow-lg shadow-black/10 hover:scale-[1.02] transition-all duration-200"
+      style={{ backgroundColor: APP_VIOLET }}
+      className="w-full inline-flex items-center justify-center gap-2 min-h-[56px] px-7 py-4 rounded-2xl text-white text-lg font-bold shadow-lg shadow-black/10 active:scale-[0.97] hover:brightness-110 transition-all duration-200 ease-out"
     >
-      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-      </svg>
       {label}
     </button>
   );
 }
 
-function DownloadPanel({ title, description, children }) {
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 10 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.5, delay: 0.45 }}
-      className="rounded-3xl bg-gradient-to-br from-primary to-accent p-8 sm:p-10 text-left shadow-xl shadow-primary/20"
-    >
-      <h2 className="text-xl sm:text-2xl font-bold text-white mb-2">{title}</h2>
-      <p className="text-white/80 mb-6 leading-relaxed">{description}</p>
-      {children}
-      <StoreBadges campaign={STORE_CAMPAIGNS.join} />
-    </motion.div>
-  );
-}
-
-function CodeCard({ pin, codeLabel, copyLabel, copiedLabel }) {
+/** The pink card of the app's invitation: who invites, and the code. */
+function InviteCard({ pin, inviterName, t }) {
   const [isCopied, setIsCopied] = useState(false);
   const code = displayPin(pin);
+  const title = inviterName ? t('titleWithInviter', { name: inviterName }) : t('title');
 
   const handleCopy = useCallback(async () => {
     if (!(await copyText(copyTextFor(pin)))) return;
@@ -93,17 +74,19 @@ function CodeCard({ pin, codeLabel, copyLabel, copiedLabel }) {
 
   return (
     <motion.div
-      initial={{ opacity: 0, scale: 0.95 }}
-      animate={{ opacity: 1, scale: 1 }}
-      transition={{ duration: 0.5, delay: 0.15 }}
-      className="inline-flex flex-col items-center gap-3 rounded-3xl border border-gray-100 bg-white px-10 py-8 shadow-xl shadow-primary/10 mb-8"
+      {...rise(0)}
+      className="rounded-3xl bg-[#FFE1EC] px-6 py-7 sm:px-8 text-center shadow-[2px_2px_0_#2D2A3E] border-[1.5px] border-[#2D2A3E] mb-6"
     >
-      <span className="text-xs font-semibold uppercase tracking-widest text-gray-400">
-        {codeLabel}
+      <h1 className="text-3xl sm:text-4xl font-bold text-[#2D2A3E] mb-2 tracking-tight break-words">
+        {title}
+      </h1>
+      <p className="text-[#5B5670] mb-5 leading-relaxed">{t('subtitle')}</p>
+      <span className="block text-xs font-bold uppercase tracking-widest text-[#5B5670]">
+        {t('codeLabel')}
       </span>
       <span
-        aria-label={`${codeLabel}: ${code.split('').join(' ')}`}
-        className="text-5xl sm:text-6xl font-bold tracking-[0.3em] bg-gradient-to-br from-primary to-accent bg-clip-text text-transparent select-all"
+        aria-label={`${t('codeLabel')}: ${code.split('').join(' ')}`}
+        className="block text-5xl sm:text-6xl font-bold tracking-[0.3em] text-[#2D2A3E] select-all"
       >
         {code}
       </span>
@@ -111,57 +94,43 @@ function CodeCard({ pin, codeLabel, copyLabel, copiedLabel }) {
         type="button"
         onClick={handleCopy}
         aria-live="polite"
-        className="inline-flex items-center gap-2 min-h-[44px] px-5 py-2 rounded-full text-sm font-semibold text-primary hover:bg-primary/5 transition-colors duration-200"
+        style={{ color: APP_VIOLET }}
+        className="mt-2 inline-flex items-center gap-2 min-h-[44px] px-5 py-2 rounded-full text-sm font-semibold hover:bg-white/60 transition-colors duration-200 ease-out"
       >
-        <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
-        </svg>
-        {isCopied ? copiedLabel : copyLabel}
+        {isCopied ? t('copied') : t('copyCode')}
       </button>
     </motion.div>
   );
 }
 
-function OpenAppButton({ deepLink, label }) {
-  const handleOpenApp = useCallback(() => {
-    window.location.href = deepLink;
-  }, [deepLink]);
-
+/** Installe, ouvre, colle le code: what happens after the button. */
+function Steps({ t }) {
+  const steps = [t('step1'), t('step2'), t('step3')];
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 10 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.5, delay: 0.3 }}
-      className="mb-4"
-    >
-      <button
-        type="button"
-        onClick={handleOpenApp}
-        className="inline-flex items-center justify-center gap-2 min-h-[44px] px-7 py-3.5 rounded-full bg-gradient-to-r from-primary to-accent text-white font-semibold hover:shadow-xl hover:shadow-primary/25 hover:scale-[1.02] transition-all duration-200 shadow-lg shadow-primary/20"
-      >
-        <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
-        </svg>
-        {label}
-      </button>
-    </motion.div>
+    <motion.ol {...rise(0.15)} className="flex flex-col gap-2 text-left mb-6">
+      {steps.map((step, index) => (
+        <li key={step} className="flex items-center gap-3 text-[#2D2A3E]">
+          <span
+            style={{ backgroundColor: APP_VIOLET }}
+            className="shrink-0 w-7 h-7 rounded-full text-white text-sm font-bold inline-flex items-center justify-center"
+            aria-hidden="true"
+          >
+            {index + 1}
+          </span>
+          <span>{step}</span>
+        </li>
+      ))}
+    </motion.ol>
   );
 }
 
-function InviteHeading({ inviterName, t }) {
-  const title = inviterName ? t('titleWithInviter', { name: inviterName }) : t('title');
-
+/** On a computer there is no store to open: the badges, on the app's violet. */
+function ComputerInstall({ t }) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 10 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.5 }}
-    >
-      <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3 tracking-tight break-words">
-        {title}
-      </h1>
-      <p className="text-gray-500 mb-10 leading-relaxed">{t('subtitle')}</p>
-    </motion.div>
+    <div style={{ backgroundColor: APP_VIOLET }} className="rounded-3xl p-6 text-left">
+      <p className="text-white/90 mb-4 leading-relaxed">{t('computerHint')}</p>
+      <StoreBadges campaign={STORE_CAMPAIGNS.join} />
+    </div>
   );
 }
 
@@ -169,14 +138,25 @@ function ValidInvite({ pin, inviterName, deepLink, t }) {
   const platform = currentMobilePlatform();
 
   return (
-    <div className="text-center py-16 sm:py-24 max-w-lg mx-auto">
-      <InviteHeading inviterName={inviterName} t={t} />
-      <CodeCard pin={pin} codeLabel={t('codeLabel')} copyLabel={t('copyCode')} copiedLabel={t('copied')} />
-      <OpenAppButton deepLink={deepLink} label={t('openApp')} />
-      <p className="text-sm text-gray-400 mb-12">{t('openAppHint')}</p>
-      <DownloadPanel title={t('noAppTitle')} description={t('noAppDescription')}>
-        {platform && <CopyAndInstallButton pin={pin} platform={platform} label={t('copyAndInstall')} />}
-      </DownloadPanel>
+    <div className="max-w-md mx-auto">
+      <InviteCard pin={pin} inviterName={inviterName} t={t} />
+      <motion.div {...rise(0.1)} className="mb-6">
+        {platform ? (
+          <InstallAndJoinButton pin={pin} platform={platform} label={t('installAndJoin')} />
+        ) : (
+          <ComputerInstall t={t} />
+        )}
+      </motion.div>
+      <Steps t={t} />
+      <p className="text-center">
+        <a
+          href={deepLink}
+          style={{ color: APP_VIOLET }}
+          className="inline-flex items-center min-h-[44px] px-3 text-sm font-semibold underline underline-offset-4"
+        >
+          {t('haveApp')}
+        </a>
+      </p>
     </div>
   );
 }
@@ -188,16 +168,21 @@ function InvalidInvite({ t }) {
         {t('invalidTitle')}
       </h1>
       <p className="text-gray-500 mb-10 leading-relaxed">{t('invalidDescription')}</p>
-      <DownloadPanel title={t('noAppTitle')} description={t('noAppDescription')} />
+      <div className="rounded-3xl bg-gradient-to-br from-primary to-accent p-8 sm:p-10 text-left shadow-xl shadow-primary/20">
+        <h2 className="text-xl sm:text-2xl font-bold text-white mb-2">{t('noAppTitle')}</h2>
+        <p className="text-white/80 mb-6 leading-relaxed">{t('noAppDescription')}</p>
+        <StoreBadges campaign={STORE_CAMPAIGNS.join} />
+      </div>
     </div>
   );
 }
 
 /**
  * Web fallback of the invite link `whoisthemost.com/j/<code>?n=<host>`, for
- * people without the app. Reads the link as the app 3.5 does: a 2- or 3-digit
- * code (stored PIN: 3 digits), shown as players read it in the lobby, and the
- * inviter's name when the link carries one.
+ * people without the app (audit croissance-retour-01): someone who has it was
+ * taken to it by the link already, so the page leads with « Installer et
+ * rejoindre » and keeps « J'ai déjà l'app » as a small link. It never tries
+ * to open the app by itself: on an iPhone without it, Safari shows an error.
  */
 export default function JoinRoom() {
   const { pin: rawPin } = useParams();
@@ -207,17 +192,21 @@ export default function JoinRoom() {
   const pin = parseJoinPin(rawPin);
   const inviterName = parseInviterName(searchParams.get(JOIN_INVITER_PARAM));
   const deepLink = pin ? buildJoinDeepLink(pin, inviterName) : null;
-  useAutoOpenApp(deepLink);
 
   return (
-    <Section>
+    <Section className="bg-[#FBF6EE] !py-8 sm:!py-16">
       <SEO
         title={t('meta.title')}
         description={t('meta.description')}
         lang={i18n.language}
       />
       {pin ? (
-        <ValidInvite pin={pin} inviterName={inviterName} deepLink={deepLink} t={t} />
+        <ValidInvite
+          pin={pin}
+          inviterName={inviterName}
+          deepLink={deepLink}
+          t={t}
+        />
       ) : (
         <InvalidInvite t={t} />
       )}
