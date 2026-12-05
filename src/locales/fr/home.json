@@ -41,7 +41,7 @@
   "iconBoxes": {
     "createRooms": {
       "title": "Configuration rapide",
-      "description": "Créez une salle en quelques secondes et partagez un code PIN à 3 chiffres. Vos amis rejoignent instantanément !"
+      "description": "Créez une salle en quelques secondes et partagez un code à 2 chiffres. Vos amis rejoignent instantanément !"
     },
     "funQuiz": {
       "title": "Votez pour vos amis",
@@ -83,7 +83,7 @@
     "sectionTitle": "Découvrez l'app",
     "sectionDescription": "Faites défiler les captures d'écran et voyez comme c'est facile de jouer avec vos amis.",
     "screen1Alt": "Écran d'accueil QELP",
-    "screen2Alt": "Écran de création de salle",
+    "screen2Alt": "Le salon et son code à 2 chiffres",
     "screen3Alt": "Écran de vote",
     "previous": "Capture précédente",
     "next": "Capture suivante",
@@ -107,8 +107,8 @@
     "sectionSubtitleHighlight": "le gameplay",
     "feature1": {
       "title": "Créez ou rejoignez en quelques secondes",
-      "description": "Lancer une partie est super simple. Créez une salle et obtenez un code PIN unique à 3 caractères. Partagez-le par message, et vos amis sont dedans ! Pas d'inscription requise.",
-      "bullet1": "Codes PIN à 3 caractères pour rejoindre facilement",
+      "description": "Lancer une partie est super simple. Créez une salle et obtenez un code à 2 chiffres. Partagez-le par message, et vos amis sont dedans ! Pas d'inscription requise.",
+      "bullet1": "Un code à 2 chiffres pour rejoindre en un instant",
       "bullet2": "Minimum 2-3 joueurs pour commencer le fun",
       "bullet3": "Fonctionne sur iOS et Android"
     },
@@ -193,7 +193,7 @@
     "q4": "C'est quoi le Mode Collaboratif ?",
     "a4": "Le Mode Collaboratif permet à chaque joueur dans le lobby de soumettre ses propres questions avant le début de la partie. Elles sont mélangées aux questions de la catégorie pour une expérience de jeu totalement unique. Parfait pour les private jokes !",
     "q5": "Comment rejoindre une salle ?",
-    "a5": "L'hôte crée une salle et reçoit un code PIN à 3 caractères. Entrez simplement ce PIN sur l'écran de connexion et c'est parti ! Pas besoin de compte pour rejoindre en tant qu'invité.",
+    "a5": "L'hôte crée une salle et reçoit un code à 2 chiffres. Entrez simplement ce code sur l'écran de connexion et c'est parti ! Pas besoin de compte pour rejoindre en tant qu'invité.",
     "q6": "QELP est-il disponible dans ma langue ?",
     "a6": "QELP est actuellement disponible en anglais, français et allemand — avec plus de 800 questions entièrement traduites. D'autres langues arrivent bientôt selon les demandes de la communauté !",
     "q7": "WITM et QELP, c'est la même app ?",

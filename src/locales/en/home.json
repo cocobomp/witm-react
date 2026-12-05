@@ -41,7 +41,7 @@
   "iconBoxes": {
     "createRooms": {
       "title": "Quick Room Setup",
-      "description": "Create a room in seconds and share a 3-digit PIN. Friends join instantly - no accounts needed!"
+      "description": "Create a room in seconds and share a 2-digit code. Friends join instantly - no accounts needed!"
     },
     "funQuiz": {
       "title": "Vote on Friends",
@@ -83,7 +83,7 @@
     "sectionTitle": "See It in Action",
     "sectionDescription": "Swipe through the app and see how easy it is to play with friends.",
     "screen1Alt": "QELP home screen",
-    "screen2Alt": "Create room screen",
+    "screen2Alt": "The lobby and its 2-digit code",
     "screen3Alt": "Voting screen",
     "previous": "Previous screenshot",
     "next": "Next screenshot",
@@ -107,8 +107,8 @@
     "sectionSubtitleHighlight": "The Gameplay",
     "feature1": {
       "title": "Create or Join in Seconds",
-      "description": "Starting a game is effortless. Create a room and get a unique 3-character PIN code. Share it with friends via text, and they're in! No sign-up required for guests.",
-      "bullet1": "3-character PIN codes for easy joining",
+      "description": "Starting a game is effortless. Create a room and get a 2-digit code. Share it with friends via text, and they're in! No sign-up required for guests.",
+      "bullet1": "A 2-digit code to join in a moment",
       "bullet2": "Minimum 2-3 players to start the fun",
       "bullet3": "Works on iOS and Android"
     },
@@ -193,7 +193,7 @@
     "q4": "What is Collaborative Mode?",
     "a4": "Collaborative Mode lets every player in the lobby submit their own questions before the game begins. These are mixed with the category questions for a totally unique game experience. Perfect for inside jokes!",
     "q5": "How do I join a room?",
-    "a5": "The host creates a room and gets a 3-character PIN code. Just enter this PIN on the join screen and you're in! No account needed to join as a guest.",
+    "a5": "The host creates a room and gets a 2-digit code. Just enter this code on the join screen and you're in! No account needed to join as a guest.",
     "q6": "Is QELP available in my language?",
     "a6": "QELP is currently available in English, French, and German — with over 800 questions fully translated. More languages are coming soon based on community requests!",
     "q7": "Is QELP the same app as WITM?",

@@ -41,7 +41,7 @@
   "iconBoxes": {
     "createRooms": {
       "title": "Schneller Raumaufbau",
-      "description": "Erstelle einen Raum in Sekunden und teile einen 3-stelligen PIN. Freunde treten sofort bei - kein Konto nötig!"
+      "description": "Erstelle einen Raum in Sekunden und teile einen 2-stelligen Code. Freunde treten sofort bei - kein Konto nötig!"
     },
     "funQuiz": {
       "title": "Für Freunde Abstimmen",
@@ -83,7 +83,7 @@
     "sectionTitle": "Erlebe die App",
     "sectionDescription": "Wische durch die Screenshots und sieh, wie einfach es ist, mit Freunden zu spielen.",
     "screen1Alt": "QELP Startbildschirm",
-    "screen2Alt": "Raum erstellen Bildschirm",
+    "screen2Alt": "Die Lobby mit ihrem 2-stelligen Code",
     "screen3Alt": "Abstimmungsbildschirm",
     "previous": "Vorheriger Screenshot",
     "next": "Nächster Screenshot",
@@ -107,8 +107,8 @@
     "sectionSubtitleHighlight": "Das Gameplay",
     "feature1": {
       "title": "Erstellen oder Beitreten in Sekunden",
-      "description": "Ein Spiel zu starten ist mühelos. Erstelle einen Raum und erhalte einen einzigartigen 3-Zeichen-PIN-Code. Teile ihn per Nachricht, und deine Freunde sind dabei! Keine Anmeldung erforderlich.",
-      "bullet1": "3-Zeichen-PIN-Codes für einfaches Beitreten",
+      "description": "Ein Spiel zu starten ist mühelos. Erstelle einen Raum und erhalte einen 2-stelligen Code. Teile ihn per Nachricht, und deine Freunde sind dabei! Keine Anmeldung erforderlich.",
+      "bullet1": "Ein 2-stelliger Code, um sofort beizutreten",
       "bullet2": "Minimum 2-3 Spieler um den Spaß zu starten",
       "bullet3": "Funktioniert auf iOS und Android"
     },
@@ -193,7 +193,7 @@
     "q4": "Was ist der Kollaborative Modus?",
     "a4": "Im Kollaborativen Modus kann jeder Spieler in der Lobby eigene Fragen einreichen, bevor das Spiel beginnt. Diese werden mit den Kategorie-Fragen gemischt für ein völlig einzigartiges Spielerlebnis. Perfekt für Insider-Witze!",
     "q5": "Wie trete ich einem Raum bei?",
-    "a5": "Der Gastgeber erstellt einen Raum und bekommt einen 3-Zeichen-PIN-Code. Gib diesen PIN einfach auf dem Beitrittsbildschirm ein und du bist dabei! Kein Konto nötig, um als Gast beizutreten.",
+    "a5": "Der Gastgeber erstellt einen Raum und bekommt einen 2-stelligen Code. Gib diesen Code einfach auf dem Beitrittsbildschirm ein und du bist dabei! Kein Konto nötig, um als Gast beizutreten.",
     "q6": "Gibt es QELP in meiner Sprache?",
     "a6": "QELP ist derzeit auf Englisch, Französisch und Deutsch verfügbar — mit über 800 vollständig übersetzten Fragen. Weitere Sprachen folgen bald basierend auf den Wünschen der Community!",
     "q7": "Sind WITM und QELP dieselbe App?",
