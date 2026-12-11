@@ -17,8 +17,6 @@ export default function Footer() {
     { label: t('footer.privacy'), to: `${langPrefix}/privacy-policy` },
     { label: t('footer.terms'), to: `${langPrefix}/terms` },
     { label: t('footer.deleteAccount'), to: `${langPrefix}/delete-account` },
-    // Static page outside the SPA: a full page load, not a router change.
-    { label: t('footer.partyIdeas'), to: t('footer.partyIdeasHref'), isStatic: true },
   ];
 
   return (
@@ -105,7 +103,6 @@ export default function Footer() {
                 <li key={link.label}>
                   <Link
                     to={link.to}
-                    reloadDocument={link.isStatic}
                     className="text-gray-400 hover:text-white transition-colors duration-200 text-sm"
                   >
                     {link.label}
