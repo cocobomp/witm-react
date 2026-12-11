@@ -45,7 +45,7 @@
     },
     "funQuiz": {
       "title": "Für Freunde Abstimmen",
-      "description": "Lustige Fragen wie \"Wer ist am ehesten...\" erscheinen — und eure Gruppe kann eigene Fragen live einreichen. Alle stimmen geheim ab, wer am besten passt!"
+      "description": "Lustige Fragen wie \"Wer ist am ehesten...\" erscheinen — und eure Gruppe kann eigene Fragen live einreichen. Alle stimmen auf ihrem Handy ab, wer am besten passt!"
     },
     "dynamicVoting": {
       "title": "Enthüllung & Mutprobe",
@@ -114,13 +114,13 @@
     },
     "feature2": {
       "title": "Wer passt am besten zur Frage?",
-      "description": "Eine witzige Frage taucht auf und alle wählen heimlich den Freund, der am besten passt. Wer ist die größte Drama Queen? Wer würde auf einer einsamen Insel überleben? Eure Gruppe entscheidet!",
+      "description": "Eine witzige Frage taucht auf und alle wählen auf ihrem Handy den Freund, der am besten passt. Wer ist die größte Drama Queen? Wer würde auf einer einsamen Insel überleben? Eure Gruppe entscheidet!",
       "extra": "Jede Runde ist eine neue Debatte. Manche Antworten sind offensichtlich, andere werden euch schockieren. Das Beste? Zuzusehen, wie eure Freunde ihre Stimmen rechtfertigen. Ob versteckte Talente oder peinliche Angewohnheiten — die Gruppe weiß es immer."
     },
     "feature3": {
       "title": "Stimme für Wer am Besten Passt",
-      "description": "Jede Runde erscheint eine Frage: \"Wer ist am ehesten...?\" Alle stimmen geheim für den Freund ab, der am besten passt. Sei ehrlich... oder strategisch!",
-      "bullet1": "Geheime Abstimmung hält es spannend",
+      "description": "Jede Runde erscheint eine Frage: \"Wer ist am ehesten...?\" Alle stimmen auf ihrem Handy für den Freund ab, der am besten passt. Sei ehrlich... oder strategisch!",
+      "bullet1": "Die Spannung hält bis zur Auflösung",
       "bullet2": "Optionaler anonymer Modus verbirgt wer für wen gestimmt hat",
       "bullet3": "Selbst-Abstimmungs-Option für noch mehr Spaß"
     },

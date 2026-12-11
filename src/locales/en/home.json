@@ -45,7 +45,7 @@
     },
     "funQuiz": {
       "title": "Vote on Friends",
-      "description": "Fun questions like \"Who is the most likely to...\" appear — plus your group can submit custom questions on the spot. Everyone votes secretly for who fits best!"
+      "description": "Fun questions like \"Who is the most likely to...\" appear — plus your group can submit custom questions on the spot. Everyone votes on their own phone for who fits best!"
     },
     "dynamicVoting": {
       "title": "Reveal & Dare",
@@ -114,13 +114,13 @@
     },
     "feature2": {
       "title": "Who Fits the Question Best?",
-      "description": "A hilarious question pops up and everyone secretly picks the friend who fits it most. Who's the biggest drama queen? Who'd survive on a desert island? Your crew decides!",
+      "description": "A hilarious question pops up and everyone picks the friend who fits it most, right on their phone. Who's the biggest drama queen? Who'd survive on a desert island? Your crew decides!",
       "extra": "Every round is a new debate. Some answers are obvious, some will shock you. The best part? Watching your friends try to justify their votes. Whether it's about hidden talents or embarrassing habits, the group always knows."
     },
     "feature3": {
       "title": "Vote for Who Fits Best",
-      "description": "Each round, a question appears: \"Who is the most likely to...?\" Everyone votes secretly for the friend they think matches best. Be honest... or be strategic!",
-      "bullet1": "Secret voting keeps it exciting",
+      "description": "Each round, a question appears: \"Who is the most likely to...?\" Everyone votes on their own phone for the friend they think matches best. Be honest... or be strategic!",
+      "bullet1": "The suspense lasts until the reveal",
       "bullet2": "Optional anonymous mode hides who voted for whom",
       "bullet3": "Self-vote toggle for even more fun"
     },

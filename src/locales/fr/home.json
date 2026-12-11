@@ -45,7 +45,7 @@
     },
     "funQuiz": {
       "title": "Votez pour vos amis",
-      "description": "Des questions fun comme \"Qui est le plus susceptible de...\" apparaissent — et votre groupe peut proposer ses propres questions en direct. Tout le monde vote en secret !"
+      "description": "Des questions fun comme \"Qui est le plus susceptible de...\" apparaissent — et votre groupe peut proposer ses propres questions en direct. Chacun vote sur son téléphone !"
     },
     "dynamicVoting": {
       "title": "Résultats & défis",
@@ -114,13 +114,13 @@
     },
     "feature2": {
       "title": "Qui correspond le mieux ?",
-      "description": "Une question hilarante apparaît et tout le monde choisit en secret l'ami qui correspond le mieux. Qui est la plus grande drama queen ? Qui survivrait sur une île déserte ? C'est votre groupe qui décide !",
+      "description": "Une question hilarante apparaît et chacun choisit sur son téléphone l'ami qui correspond le mieux. Qui est la plus grande drama queen ? Qui survivrait sur une île déserte ? C'est votre groupe qui décide !",
       "extra": "Chaque manche est un nouveau débat. Certaines réponses sont évidentes, d'autres vont vous choquer. Le meilleur moment ? Regarder vos potes essayer de justifier leurs votes. Que ce soit sur les talents cachés ou les habitudes gênantes, le groupe sait toujours."
     },
     "feature3": {
       "title": "Votez pour qui correspond le mieux",
-      "description": "À chaque manche, une question apparaît : \"Qui est le plus susceptible de...?\" Tout le monde vote en secret pour l'ami qui correspond le mieux. Soyez honnête... ou stratégique !",
-      "bullet1": "Le vote secret garde l'excitation",
+      "description": "À chaque manche, une question apparaît : \"Qui est le plus susceptible de...?\" Chacun vote sur son téléphone pour l'ami qui correspond le mieux. Soyez honnête... ou stratégique !",
+      "bullet1": "Le suspense tient jusqu'à la révélation",
       "bullet2": "Mode anonyme optionnel cache qui a voté pour qui",
       "bullet3": "Option d'auto-vote pour encore plus de fun"
     },
