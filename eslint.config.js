@@ -33,4 +33,11 @@ export default defineConfig([
       globals: globals.node,
     },
   },
+  {
+    // Cloudflare Pages Functions run on Workers.
+    files: ['functions/**/*.js'],
+    languageOptions: {
+      globals: { ...globals.serviceworker, HTMLRewriter: 'readonly' },
+    },
+  },
 ])
