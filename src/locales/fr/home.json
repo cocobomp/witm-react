@@ -29,7 +29,7 @@
       },
       "justLaunched": {
         "label": "Mis à jour régulièrement",
-        "text": "Nouvelles fonctionnalités chaque mois"
+        "text": "De nouvelles fonctionnalités régulièrement"
       },
       "communityFirst": {
         "label": "Communauté d'abord",
@@ -98,7 +98,7 @@
     "communityFirst": "Communauté d'abord",
     "swissMadeDesc": "Conçu et développé avec précision et soin suisse à Fribourg. Une qualité de confiance.",
     "weListenDesc": "Une idée ? Nous lisons chaque suggestion. Vos retours façonnent directement nos fonctionnalités.",
-    "justLaunchedDesc": "Nous ajoutons de nouvelles fonctionnalités chaque mois — plus de questions, de catégories et de modes de jeu.",
+    "justLaunchedDesc": "Nous ajoutons régulièrement de nouvelles fonctionnalités : plus de questions, de catégories et de modes de jeu.",
     "communityFirstDesc": "Créé pour les groupes d'amis, façonné par des joueurs comme vous. Vous êtes au cœur de QELP."
   },
   "details": {
