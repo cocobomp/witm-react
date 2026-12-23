@@ -1,10 +1,6 @@
-import { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { doc, getDoc, setDoc, increment } from 'firebase/firestore';
-import { db } from '../../firebase';
+import { motion } from 'framer-motion';
+import { useTranslation } from 'react-i18next';
 import { useTheme } from '../../contexts/ThemeContext';
-
-const VOTE_STORAGE_KEY = 'witm-theme-vote';
 
 const themeIcons = {
   minimal: (
@@ -42,173 +38,29 @@ const themeLabels = {
   glass: 'Glass',
 };
 
+/** The round button that goes to the next look of the site. */
 export default function ThemeSwitcher() {
-  const { theme, cycleTheme, themes } = useTheme();
-  const [showVotes, setShowVotes] = useState(false);
-  const [votes, setVotes] = useState({});
-  const [userVote, setUserVote] = useState(() => {
-    try {
-      return localStorage.getItem(VOTE_STORAGE_KEY) || null;
-    } catch {
-      return null;
-    }
-  });
-  const [voting, setVoting] = useState(false);
-
-  // Fetch vote counts
-  useEffect(() => {
-    if (!showVotes) return;
-
-    async function fetchVotes() {
-      const counts = {};
-      for (const t of themes) {
-        try {
-          const snap = await getDoc(doc(db, 'theme_votes', t));
-          counts[t] = snap.exists() ? (snap.data().count || 0) : 0;
-        } catch {
-          counts[t] = 0;
-        }
-      }
-      setVotes(counts);
-    }
-
-    fetchVotes();
-  }, [showVotes, themes]);
-
-  const handleVote = async (themeId) => {
-    if (userVote || voting) return;
-
-    setVoting(true);
-    try {
-      const ref = doc(db, 'theme_votes', themeId);
-      const snap = await getDoc(ref);
-
-      if (snap.exists()) {
-        await setDoc(ref, { count: increment(1) }, { merge: true });
-      } else {
-        await setDoc(ref, { count: 1 });
-      }
-
-      setVotes((prev) => ({ ...prev, [themeId]: (prev[themeId] || 0) + 1 }));
-      setUserVote(themeId);
-      try {
-        localStorage.setItem(VOTE_STORAGE_KEY, themeId);
-      } catch {
-        // localStorage unavailable
-      }
-    } catch (err) {
-      console.error('Vote failed:', err);
-    } finally {
-      setVoting(false);
-    }
-  };
-
-  const totalVotes = Object.values(votes).reduce((a, b) => a + b, 0);
+  const { t } = useTranslation('common');
+  const { theme, cycleTheme } = useTheme();
 
   return (
-    <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
-      {/* Vote panel */}
-      <AnimatePresence>
-        {showVotes && (
-          <motion.div
-            initial={{ opacity: 0, y: 12, scale: 0.95 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 12, scale: 0.95 }}
-            transition={{ duration: 0.2 }}
-            className="theme-switcher-panel rounded-2xl p-4 min-w-[220px] shadow-xl"
-          >
-            <p className="text-xs font-semibold uppercase tracking-wider opacity-60 mb-3">
-              Vote for a theme
-            </p>
-            <div className="flex flex-col gap-2">
-              {themes.map((t) => {
-                const count = votes[t] || 0;
-                const pct = totalVotes > 0 ? Math.round((count / totalVotes) * 100) : 0;
-                const isVoted = userVote === t;
-
-                return (
-                  <button
-                    key={t}
-                    onClick={() => handleVote(t)}
-                    disabled={!!userVote || voting}
-                    className={`
-                      relative flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-medium
-                      transition-all duration-200 overflow-hidden
-                      ${isVoted
-                        ? 'theme-vote-active ring-2 ring-[var(--color-primary)]'
-                        : 'theme-vote-btn'
-                      }
-                      ${userVote && !isVoted ? 'opacity-60' : ''}
-                      ${!userVote ? 'hover:scale-[1.02] cursor-pointer' : 'cursor-default'}
-                    `}
-                  >
-                    {/* Background fill bar */}
-                    {totalVotes > 0 && (
-                      <div
-                        className="absolute inset-0 rounded-xl theme-vote-fill transition-all duration-500"
-                        style={{ width: `${pct}%` }}
-                      />
-                    )}
-                    <span className="relative z-10 flex items-center gap-2">
-                      {themeIcons[t]}
-                      {themeLabels[t]}
-                    </span>
-                    {totalVotes > 0 && (
-                      <span className="relative z-10 ml-auto text-xs opacity-70">
-                        {count} ({pct}%)
-                      </span>
-                    )}
-                  </button>
-                );
-              })}
-            </div>
-            {userVote && (
-              <p className="text-xs opacity-50 mt-2 text-center">
-                Thanks for voting!
-              </p>
-            )}
-          </motion.div>
-        )}
-      </AnimatePresence>
-
-      {/* Controls row */}
-      <div className="flex items-center gap-2">
-        {/* Vote toggle */}
-        <motion.button
-          whileHover={{ scale: 1.05 }}
-          whileTap={{ scale: 0.95 }}
-          onClick={() => setShowVotes((v) => !v)}
-          className="theme-switcher-btn rounded-full px-3 py-2 text-xs font-semibold shadow-lg backdrop-blur-md transition-colors"
-          aria-label={showVotes ? 'Hide theme votes' : 'Show theme votes'}
-        >
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="inline mr-1">
-            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-            <polyline points="15 3 21 3 21 9" />
-            <line x1="10" y1="14" x2="21" y2="3" />
-          </svg>
-          Vote
-        </motion.button>
-
-        {/* Theme cycle button */}
-        <motion.button
-          whileHover={{ scale: 1.08 }}
-          whileTap={{ scale: 0.92, rotate: 15 }}
-          onClick={cycleTheme}
-          className="theme-switcher-btn rounded-full w-12 h-12 flex items-center justify-center shadow-lg backdrop-blur-md transition-colors"
-          aria-label={`Switch theme (current: ${themeLabels[theme]})`}
-          title={themeLabels[theme]}
-        >
-          <motion.span
-            key={theme}
-            initial={{ rotate: -90, opacity: 0 }}
-            animate={{ rotate: 0, opacity: 1 }}
-            exit={{ rotate: 90, opacity: 0 }}
-            transition={{ duration: 0.2 }}
-          >
-            {themeIcons[theme]}
-          </motion.span>
-        </motion.button>
-      </div>
-    </div>
+    <motion.button
+      whileHover={{ scale: 1.08 }}
+      whileTap={{ scale: 0.92, rotate: 15 }}
+      onClick={cycleTheme}
+      className="theme-switcher-btn fixed bottom-6 right-6 z-50 rounded-full w-12 h-12 flex items-center justify-center shadow-lg backdrop-blur-md transition-colors"
+      aria-label={t('themeSwitcher', { theme: themeLabels[theme] })}
+      title={themeLabels[theme]}
+    >
+      <motion.span
+        key={theme}
+        initial={{ rotate: -90, opacity: 0 }}
+        animate={{ rotate: 0, opacity: 1 }}
+        exit={{ rotate: 90, opacity: 0 }}
+        transition={{ duration: 0.2 }}
+      >
+        {themeIcons[theme]}
+      </motion.span>
+    </motion.button>
   );
 }

@@ -23,12 +23,28 @@ export default defineConfig([
       },
     },
     rules: {
-      'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
+      'no-unused-vars': ['error', { varsIgnorePattern: '^([A-Z_]|motion$)', argsIgnorePattern: '^[A-Z]' }],
+    },
+  },
+  {
+    // A context and its hook live in one file; these effects follow an outside
+    // change (a save, a page change), with one extra render at most.
+    files: ['src/contexts/*.jsx', 'src/components/admin/SaveBar.jsx', 'src/components/layout/Header.jsx'],
+    rules: {
+      'react-refresh/only-export-components': 'off',
+      'react-hooks/set-state-in-effect': 'off',
     },
   },
   {
     // Serverless functions, their modules and their tests run on Node.
     files: ['api/**/*.js', 'server/**/*.js', 'test/**/*.js'],
+    languageOptions: {
+      globals: globals.node,
+    },
+  },
+  {
+    // One-off scripts run from a terminal.
+    files: ['scripts/**/*.js'],
     languageOptions: {
       globals: globals.node,
     },

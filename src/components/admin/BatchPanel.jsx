@@ -29,13 +29,11 @@ export default function BatchPanel({ categories }) {
   const [loadingResults, setLoadingResults] = useState(null);
   const pollIntervalRef = useRef(null);
 
+  const runningCount = batches.filter((b) => b.processingStatus === 'in_progress').length;
+
   // Poll for status updates on in_progress batches
   useEffect(() => {
-    const inProgressCount = batches.filter(
-      (b) => b.processingStatus === 'in_progress'
-    ).length;
-
-    if (inProgressCount === 0) {
+    if (runningCount === 0) {
       if (pollIntervalRef.current) clearInterval(pollIntervalRef.current);
       return;
     }
@@ -66,7 +64,9 @@ export default function BatchPanel({ categories }) {
     return () => {
       if (pollIntervalRef.current) clearInterval(pollIntervalRef.current);
     };
-  }, [batches.filter((b) => b.processingStatus === 'in_progress').length]);
+    // Only the number of batches still running restarts the polling: each poll
+    // replaces `batches`, and depending on it would poll without end.
+  }, [runningCount]);
 
   const handleFetchResults = useCallback(async (batchId) => {
     setLoadingResults(batchId);

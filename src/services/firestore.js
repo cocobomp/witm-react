@@ -3,10 +3,7 @@ import {
   getDocs,
   doc,
   writeBatch,
-  serverTimestamp,
-  query,
-  where,
-  addDoc
+  serverTimestamp
 } from 'firebase/firestore';
 import { db } from '../firebase';
 

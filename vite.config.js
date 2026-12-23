@@ -9,10 +9,11 @@ export default defineConfig({
     assetsDir: 'assets',
     rollupOptions: {
       output: {
+        // Firebase is left out: named here, its chunk also takes the code every
+        // page needs to load the others, and the home page downloads it all.
         manualChunks: {
           'vendor-react': ['react', 'react-dom', 'react-router-dom'],
           'vendor-motion': ['framer-motion'],
-          'vendor-firebase': ['firebase/app', 'firebase/auth', 'firebase/firestore'],
           'vendor-i18n': ['i18next', 'react-i18next', 'i18next-browser-languagedetector'],
         },
       },

@@ -178,7 +178,11 @@ export function QuestionsProvider({ children }) {
       const deletesToSave = Array.from(deleted);
 
       // Prepare creates
-      const createsToSave = Array.from(created.values()).map(({ id, ...rest }) => rest);
+      const createsToSave = Array.from(created.values()).map((question) => {
+        const fields = { ...question };
+        delete fields.id;
+        return fields;
+      });
 
       // Batch save to Firestore
       const result = await batchSave(updates, deletesToSave, createsToSave);
@@ -221,7 +225,7 @@ export function QuestionsProvider({ children }) {
     }
 
     // Add newly created questions
-    for (const [id, question] of created) {
+    for (const question of created.values()) {
       allQuestions.push({
         ...question,
         _status: 'new',
