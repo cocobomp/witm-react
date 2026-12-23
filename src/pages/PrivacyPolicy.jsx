@@ -7,7 +7,7 @@ import useLangPrefix from '../hooks/useLangPrefix';
 import { formatDate } from '../utils/formatDate';
 
 /** The day the text last changed. */
-const LAST_UPDATED = '2025-01-15';
+const LAST_UPDATED = '2026-12-24';
 
 const SECTIONS = [
   { id: 'info-collected', key: 'infoCollected' },
@@ -119,7 +119,7 @@ export default function PrivacyPolicy() {
                 {t('privacyPolicy.infoCollected.title')}
               </h2>
               <div className="space-y-5">
-                {['personalInfo', 'usageData', 'deviceInfo', 'locationData'].map(
+                {['personalInfo', 'usageData', 'deviceInfo', 'notCollected'].map(
                   (key) => (
                     <div key={key}>
                       <h3 className="font-medium text-gray-800 mb-1">
@@ -140,7 +140,7 @@ export default function PrivacyPolicy() {
                 {t('privacyPolicy.howUsed.title')}
               </h2>
               <ul className="space-y-3 text-gray-500">
-                {['item1', 'item2', 'item3', 'item4', 'item5'].map((key) => (
+                {['item1', 'item2', 'item3', 'item4'].map((key) => (
                   <li key={key} className="flex items-start gap-3">
                     <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" />
                     <span className="leading-relaxed">{t(`privacyPolicy.howUsed.${key}`)}</span>

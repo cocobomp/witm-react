@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { describe, it } from 'node:test';
 
 const LANGUAGES = ['en', 'fr', 'de'];
-const NAMESPACES = ['common', 'home'];
+const NAMESPACES = ['common', 'home', 'legal'];
 
 /** What the site used to promise and the app never had. */
 const NOT_IN_THE_APP = [
