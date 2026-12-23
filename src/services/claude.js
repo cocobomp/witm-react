@@ -1,6 +1,6 @@
 /**
  * AI API client service
- * Communicates with Vercel serverless function to access Groq API.
+ * Communicates with the site's own Pages Function (functions/api/claude.js) to access Groq API.
  * Every call except the health check carries the signed-in admin's Firebase
  * ID token; the function rejects anything else (401/403).
  */
