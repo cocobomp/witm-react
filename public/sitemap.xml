@@ -1,15 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-  <!-- Home -->
   <url>
     <loc>https://whoisthemost.com/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/" />
-    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
@@ -17,7 +14,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de" />
-    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/" />
     <priority>1.0</priority>
   </url>
   <url>
@@ -25,18 +22,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de" />
-    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/" />
     <priority>1.0</priority>
   </url>
-
-  <!-- Blog listing -->
   <url>
     <loc>https://whoisthemost.com/blog</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog" />
-    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
@@ -44,7 +38,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog" />
-    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog" />
     <priority>0.8</priority>
   </url>
   <url>
@@ -52,42 +46,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog" />
-    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog" />
     <priority>0.8</priority>
   </url>
-
-  <!-- Blog post: WITM is Live! -->
-  <url>
-    <loc>https://whoisthemost.com/blog/2026-02-03-witm-launch</loc>
-    <lastmod>2026-02-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Blog post: Website Update -->
-  <url>
-    <loc>https://whoisthemost.com/blog/2026-02-11-website-update</loc>
-    <lastmod>2026-02-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Blog post: 840 Questions -->
-  <url>
-    <loc>https://whoisthemost.com/blog/2026-02-12-840-questions</loc>
-    <lastmod>2026-02-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Privacy Policy -->
   <url>
     <loc>https://whoisthemost.com/privacy-policy</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/privacy-policy" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/privacy-policy" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/privacy-policy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/privacy-policy" />
-    <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
@@ -95,7 +62,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/privacy-policy" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/privacy-policy" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/privacy-policy" />
-    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/privacy-policy" />
     <priority>0.3</priority>
   </url>
   <url>
@@ -103,18 +70,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/privacy-policy" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/privacy-policy" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/privacy-policy" />
-    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/privacy-policy" />
     <priority>0.3</priority>
   </url>
-
-  <!-- Terms and Conditions -->
   <url>
     <loc>https://whoisthemost.com/terms</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/terms" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/terms" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/terms" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/terms" />
-    <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
@@ -122,7 +86,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/terms" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/terms" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/terms" />
-    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/terms" />
     <priority>0.3</priority>
   </url>
   <url>
@@ -130,18 +94,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/terms" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/terms" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/terms" />
-    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/terms" />
     <priority>0.3</priority>
   </url>
-
-  <!-- Delete Account -->
   <url>
     <loc>https://whoisthemost.com/delete-account</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/delete-account" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/delete-account" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/delete-account" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/delete-account" />
-    <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
@@ -149,7 +110,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/delete-account" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/delete-account" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/delete-account" />
-    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/delete-account" />
     <priority>0.2</priority>
   </url>
   <url>
@@ -157,92 +118,416 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/delete-account" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/delete-account" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/delete-account" />
-    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/delete-account" />
     <priority>0.2</priority>
   </url>
-
-  <!-- Blog post: Behind the Code -->
-  <url>
-    <loc>https://whoisthemost.com/blog/2026-02-17-behind-the-code</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-17-behind-the-code" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-17-behind-the-code" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-17-behind-the-code" />
-    <lastmod>2026-02-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Blog post: Your Voice Matters -->
-  <url>
-    <loc>https://whoisthemost.com/blog/2026-02-17-your-voice-matters</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-17-your-voice-matters" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-17-your-voice-matters" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-17-your-voice-matters" />
-    <lastmod>2026-02-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Blog post: Lobby Revamp -->
-  <url>
-    <loc>https://whoisthemost.com/blog/2026-02-18-lobby-revamp</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-18-lobby-revamp" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-18-lobby-revamp" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-18-lobby-revamp" />
-    <lastmod>2026-02-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Blog post: Security & Performance Update -->
-  <url>
-    <loc>https://whoisthemost.com/blog/2026-02-18-security-performance-update</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-18-security-performance-update" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-18-security-performance-update" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-18-security-performance-update" />
-    <lastmod>2026-02-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Blog post: Game Flow Update -->
-  <url>
-    <loc>https://whoisthemost.com/blog/2026-02-19-game-flow-update</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-19-game-flow-update" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-19-game-flow-update" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-19-game-flow-update" />
-    <lastmod>2026-02-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Download landing -->
   <url>
     <loc>https://whoisthemost.com/download</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.9</priority>
   </url>
-
-  <!-- Blog post: v3.0 — Top 1 Mode and Wedding Variants -->
-  <url>
-    <loc>https://whoisthemost.com/blog/2026-05-12-top1-and-wedding-variants</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-05-12-top1-and-wedding-variants" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-05-12-top1-and-wedding-variants" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-05-12-top1-and-wedding-variants" />
-    <lastmod>2026-05-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Blog post: v3.2 — No More Ads, Honest Ties, Two-Player Games -->
   <url>
     <loc>https://whoisthemost.com/blog/2026-08-06-no-more-ads</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-08-06-no-more-ads" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-08-06-no-more-ads" />
     <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-08-06-no-more-ads" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-08-06-no-more-ads" />
     <lastmod>2026-08-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
-
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-08-06-no-more-ads</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-08-06-no-more-ads" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-08-06-no-more-ads" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-08-06-no-more-ads" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-08-06-no-more-ads" />
+    <lastmod>2026-08-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-08-06-no-more-ads</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-08-06-no-more-ads" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-08-06-no-more-ads" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-08-06-no-more-ads" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-08-06-no-more-ads" />
+    <lastmod>2026-08-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/blog/2026-05-12-top1-and-wedding-variants</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-05-12-top1-and-wedding-variants" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-05-12-top1-and-wedding-variants" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-05-12-top1-and-wedding-variants" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-05-12-top1-and-wedding-variants" />
+    <lastmod>2026-05-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-05-12-top1-and-wedding-variants</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-05-12-top1-and-wedding-variants" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-05-12-top1-and-wedding-variants" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-05-12-top1-and-wedding-variants" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-05-12-top1-and-wedding-variants" />
+    <lastmod>2026-05-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-05-12-top1-and-wedding-variants</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-05-12-top1-and-wedding-variants" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-05-12-top1-and-wedding-variants" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-05-12-top1-and-wedding-variants" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-05-12-top1-and-wedding-variants" />
+    <lastmod>2026-05-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/blog/2026-04-26-spring-2026-update</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-04-26-spring-2026-update" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-04-26-spring-2026-update" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-04-26-spring-2026-update" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-04-26-spring-2026-update" />
+    <lastmod>2026-04-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-04-26-spring-2026-update</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-04-26-spring-2026-update" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-04-26-spring-2026-update" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-04-26-spring-2026-update" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-04-26-spring-2026-update" />
+    <lastmod>2026-04-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-04-26-spring-2026-update</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-04-26-spring-2026-update" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-04-26-spring-2026-update" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-04-26-spring-2026-update" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-04-26-spring-2026-update" />
+    <lastmod>2026-04-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/blog/2026-04-18-live-reactions-and-scoring</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-04-18-live-reactions-and-scoring" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-04-18-live-reactions-and-scoring" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-04-18-live-reactions-and-scoring" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-04-18-live-reactions-and-scoring" />
+    <lastmod>2026-04-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-04-18-live-reactions-and-scoring</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-04-18-live-reactions-and-scoring" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-04-18-live-reactions-and-scoring" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-04-18-live-reactions-and-scoring" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-04-18-live-reactions-and-scoring" />
+    <lastmod>2026-04-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-04-18-live-reactions-and-scoring</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-04-18-live-reactions-and-scoring" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-04-18-live-reactions-and-scoring" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-04-18-live-reactions-and-scoring" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-04-18-live-reactions-and-scoring" />
+    <lastmod>2026-04-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/blog/2026-04-18-end-of-game-awards</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-04-18-end-of-game-awards" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-04-18-end-of-game-awards" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-04-18-end-of-game-awards" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-04-18-end-of-game-awards" />
+    <lastmod>2026-04-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-04-18-end-of-game-awards</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-04-18-end-of-game-awards" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-04-18-end-of-game-awards" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-04-18-end-of-game-awards" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-04-18-end-of-game-awards" />
+    <lastmod>2026-04-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-04-18-end-of-game-awards</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-04-18-end-of-game-awards" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-04-18-end-of-game-awards" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-04-18-end-of-game-awards" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-04-18-end-of-game-awards" />
+    <lastmod>2026-04-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/blog/2026-03-12-duo-mode</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-03-12-duo-mode" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-03-12-duo-mode" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-03-12-duo-mode" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-03-12-duo-mode" />
+    <lastmod>2026-03-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-03-12-duo-mode</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-03-12-duo-mode" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-03-12-duo-mode" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-03-12-duo-mode" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-03-12-duo-mode" />
+    <lastmod>2026-03-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-03-12-duo-mode</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-03-12-duo-mode" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-03-12-duo-mode" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-03-12-duo-mode" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-03-12-duo-mode" />
+    <lastmod>2026-03-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/blog/2026-02-24-collaborative-questions</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-24-collaborative-questions" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-24-collaborative-questions" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-24-collaborative-questions" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-24-collaborative-questions" />
+    <lastmod>2026-02-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-02-24-collaborative-questions</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-24-collaborative-questions" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-24-collaborative-questions" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-24-collaborative-questions" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-24-collaborative-questions" />
+    <lastmod>2026-02-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-02-24-collaborative-questions</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-24-collaborative-questions" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-24-collaborative-questions" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-24-collaborative-questions" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-24-collaborative-questions" />
+    <lastmod>2026-02-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/blog/2026-02-19-game-flow-update</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-19-game-flow-update" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-19-game-flow-update" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-19-game-flow-update" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-19-game-flow-update" />
+    <lastmod>2026-02-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-02-19-game-flow-update</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-19-game-flow-update" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-19-game-flow-update" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-19-game-flow-update" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-19-game-flow-update" />
+    <lastmod>2026-02-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-02-19-game-flow-update</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-19-game-flow-update" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-19-game-flow-update" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-19-game-flow-update" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-19-game-flow-update" />
+    <lastmod>2026-02-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/blog/2026-02-18-security-performance-update</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-18-security-performance-update" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-18-security-performance-update" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-18-security-performance-update" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-18-security-performance-update" />
+    <lastmod>2026-02-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-02-18-security-performance-update</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-18-security-performance-update" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-18-security-performance-update" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-18-security-performance-update" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-18-security-performance-update" />
+    <lastmod>2026-02-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-02-18-security-performance-update</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-18-security-performance-update" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-18-security-performance-update" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-18-security-performance-update" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-18-security-performance-update" />
+    <lastmod>2026-02-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/blog/2026-02-18-lobby-revamp</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-18-lobby-revamp" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-18-lobby-revamp" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-18-lobby-revamp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-18-lobby-revamp" />
+    <lastmod>2026-02-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-02-18-lobby-revamp</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-18-lobby-revamp" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-18-lobby-revamp" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-18-lobby-revamp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-18-lobby-revamp" />
+    <lastmod>2026-02-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-02-18-lobby-revamp</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-18-lobby-revamp" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-18-lobby-revamp" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-18-lobby-revamp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-18-lobby-revamp" />
+    <lastmod>2026-02-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/blog/2026-02-17-your-voice-matters</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-17-your-voice-matters" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-17-your-voice-matters" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-17-your-voice-matters" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-17-your-voice-matters" />
+    <lastmod>2026-02-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-02-17-your-voice-matters</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-17-your-voice-matters" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-17-your-voice-matters" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-17-your-voice-matters" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-17-your-voice-matters" />
+    <lastmod>2026-02-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-02-17-your-voice-matters</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-17-your-voice-matters" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-17-your-voice-matters" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-17-your-voice-matters" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-17-your-voice-matters" />
+    <lastmod>2026-02-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/blog/2026-02-17-behind-the-code</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-17-behind-the-code" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-17-behind-the-code" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-17-behind-the-code" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-17-behind-the-code" />
+    <lastmod>2026-02-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-02-17-behind-the-code</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-17-behind-the-code" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-17-behind-the-code" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-17-behind-the-code" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-17-behind-the-code" />
+    <lastmod>2026-02-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-02-17-behind-the-code</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-17-behind-the-code" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-17-behind-the-code" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-17-behind-the-code" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-17-behind-the-code" />
+    <lastmod>2026-02-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/blog/2026-02-12-840-questions</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-12-840-questions" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-12-840-questions" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-12-840-questions" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-12-840-questions" />
+    <lastmod>2026-02-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-02-12-840-questions</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-12-840-questions" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-12-840-questions" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-12-840-questions" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-12-840-questions" />
+    <lastmod>2026-02-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-02-12-840-questions</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-12-840-questions" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-12-840-questions" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-12-840-questions" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-12-840-questions" />
+    <lastmod>2026-02-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/blog/2026-02-11-website-update</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-11-website-update" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-11-website-update" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-11-website-update" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-11-website-update" />
+    <lastmod>2026-02-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-02-11-website-update</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-11-website-update" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-11-website-update" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-11-website-update" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-11-website-update" />
+    <lastmod>2026-02-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-02-11-website-update</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-11-website-update" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-11-website-update" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-11-website-update" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-11-website-update" />
+    <lastmod>2026-02-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/blog/2026-02-03-witm-launch</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-03-witm-launch" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-03-witm-launch" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-03-witm-launch" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-03-witm-launch" />
+    <lastmod>2026-02-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/fr/blog/2026-02-03-witm-launch</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-03-witm-launch" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-03-witm-launch" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-03-witm-launch" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-03-witm-launch" />
+    <lastmod>2026-02-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://whoisthemost.com/de/blog/2026-02-03-witm-launch</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://whoisthemost.com/blog/2026-02-03-witm-launch" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://whoisthemost.com/fr/blog/2026-02-03-witm-launch" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://whoisthemost.com/de/blog/2026-02-03-witm-launch" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://whoisthemost.com/blog/2026-02-03-witm-launch" />
+    <lastmod>2026-02-03</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>
