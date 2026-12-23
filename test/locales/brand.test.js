@@ -43,8 +43,8 @@ describe('brand in the translations', () => {
     }
   });
 
-  it('have the same keys in every language for the renamed pages', () => {
-    for (const namespace of ['common', 'home']) {
+  it('have the same keys in every language of the public pages', () => {
+    for (const namespace of NAMESPACES) {
       const englishKeys = entriesOf(load('en', namespace)).map(([key]) => key).sort();
       for (const language of LANGUAGES) {
         const keys = entriesOf(load(language, namespace)).map(([key]) => key).sort();

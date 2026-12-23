@@ -10,49 +10,31 @@
     "pages": "Pages",
     "home": "Accueil",
     "about": "À propos",
-    "services": "Services",
     "terms": "Conditions d'utilisation",
     "privacy": "Politique de confidentialité",
     "deleteAccount": "Supprimer le compte",
-    "address": "Avenue de Beauregard 14",
-    "city": "1700 Fribourg, Suisse",
-    "emailLabel": "Email :",
+    "address": "Bompard Digital",
+    "city": "1630 Bulle, Suisse",
+    "emailLabel": "Email :",
     "email": "info@whoisthemost.com",
-    "copyright": "Copyright",
     "allRightsReserved": "Tous droits réservés",
-    "brandTagline": "Qui est le plus ? Le jeu de vote entre amis qui rapproche. Anciennement WITM.",
+    "brandTagline": "Qui est le plus ? Le jeu de vote entre amis qui rapproche. Anciennement WITM.",
     "downloadTitle": "Télécharger l'app",
-    "downloadDescription": "Disponible sur iOS et Android. Jouez avec vos amis partout !",
+    "downloadDescription": "Disponible sur iOS et Android. Joue avec tes amis partout !",
     "madeBy": "Développé par"
   },
   "notFound": {
     "title": "Page introuvable",
-    "description": "La page que vous recherchez n'existe pas ou a été déplacée. Laissez-nous vous aider.",
+    "description": "La page que tu cherches n'existe pas ou a été déplacée.",
     "backToHome": "Retour à l'accueil",
     "blog": "Blog",
     "privacy": "Confidentialité",
     "contact": "Contact"
   },
-  "buttons": {
-    "download": "Télécharger",
-    "downloadIos": "Télécharger sur l'App Store",
-    "downloadAndroid": "Disponible sur Google Play",
-    "joinCommunity": "Rejoindre la communauté",
-    "shareIdeas": "Partagez vos idées",
-    "readMore": "Lire la suite",
-    "backToHome": "Retour à l'accueil",
-    "cancel": "Annuler",
-    "confirm": "Confirmer",
-    "submit": "Envoyer"
-  },
-  "languages": {
-    "en": "Anglais",
-    "fr": "Français",
-    "de": "Allemand"
-  },
   "meta": {
-    "siteTitle": "QELP – Qui est le plus ? (anciennement WITM)",
-    "siteDescription": "QELP (anciennement WITM), le jeu de soirée qui révèle ce que vos amis pensent vraiment ! Votez sur des questions « Qui est le plus… ? » et lancez des défis aux gagnants. Gratuit sur iOS et Android.",
+    "siteTitle": "QELP – Qui est le plus ? (anciennement WITM)",
+    "siteDescription": "QELP (anciennement WITM), le jeu de soirée qui révèle ce que tes amis pensent vraiment ! Votez sur des questions « Qui est le plus… ? », chacun sur son téléphone. Gratuit sur iOS et Android.",
     "siteKeywords": "QELP, WITM, qui est le plus, qui est le plus susceptible de, jeu de soirée, jeu entre amis, jeu de vote, party game, Suisse"
-  }
+  },
+  "themeSwitcher": "Changer l'apparence du site (actuelle : {{theme}})"
 }

@@ -3,62 +3,61 @@
     "pageTitle": "Privacy Policy",
     "metaTitle": "Privacy Policy",
     "breadcrumb": "Privacy Policy",
-    "intro": "At QELP (formerly WITM), we value your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, and share your information when you use our app.",
+    "intro": "QELP (formerly WITM) is published by Bompard Digital, Corentin Bompard, 1630 Bulle, Switzerland, who is responsible for processing your data. This page explains what the app keeps, why, and how to erase it all.",
     "infoCollected": {
-      "title": "Information We Collect",
+      "title": "What We Keep",
       "personalInfo": {
-        "label": "Personal Information:",
-        "text": "We may collect information such as your name, email address, and profile picture during account creation or when you update your profile. This helps us uniquely identify you and provide a personalized experience."
+        "label": "Your profile:",
+        "text": "Your nickname and your avatar or photo, which other players can see. Your email address, only if you sign in with Apple or Google; it is not shown to other players."
       },
       "usageData": {
-        "label": "App Usage Data:",
-        "text": "This includes information about how you interact with the app, such as gameplay statistics, voting activity, challenges completed, leaderboard rankings, and other in-app interactions. We may also collect logs of app crashes or performance data to improve functionality."
+        "label": "Your games:",
+        "text": "Your game statistics, your question lists, the questions you suggest and your Premium access. The games themselves, with their votes, are erased automatically: about an hour after they end, or within the day if they are abandoned."
       },
       "deviceInfo": {
-        "label": "Device Information:",
-        "text": "We may gather details such as your device type, operating system, app version, and unique device identifiers to ensure compatibility and improve app performance."
+        "label": "Your device:",
+        "text": "The type of device, the operating system, the app version, usage and speed measurements, crash reports and, if you accept notifications, the identifier needed to send them to you."
       },
-      "locationData": {
-        "label": "Location Data:",
-        "text": "If you grant permission, we may collect location information to enhance app features, such as localized challenges or friend recommendations. This data is optional and controlled by your device settings."
+      "notCollected": {
+        "label": "What we do not ask for:",
+        "text": "No location, no contacts, and no advertising in the app."
       }
     },
     "howUsed": {
-      "title": "How We Use Your Information",
-      "item1": "To provide, maintain, and improve the app experience by understanding user behavior and optimizing app performance.",
-      "item2": "To personalize content and features, such as tailoring challenges or voting options to your preferences and interactions.",
-      "item3": "To communicate with you about updates, special offers, or important information related to the app.",
-      "item4": "To ensure app security and prevent fraudulent or unauthorized activities.",
-      "item5": "To analyze app usage trends and generate insights that help us improve our services."
+      "title": "What We Use It For",
+      "item1": "To run the game: show the players, count the votes, keep your statistics and your lists.",
+      "item2": "To manage your Premium subscription or pass.",
+      "item3": "To send you the notifications you accepted; you can turn them off at any time.",
+      "item4": "To fix faults, improve the app, handle reports and prevent abuse."
     },
     "dataSharing": {
-      "title": "Data Sharing",
-      "intro": "We are committed to safeguarding your privacy and do not sell your data to third parties. However, we may share your information in the following circumstances:",
-      "item1": "With trusted service providers who assist us in maintaining and improving the app, such as hosting services, analytics platforms, or customer support tools.",
-      "item2": "When required by law or to comply with legal processes, such as responding to valid court orders or regulatory inquiries.",
-      "item3": "To protect the rights, property, or safety of our users, our company, or the public when there is reasonable belief of harm or fraudulent activity."
+      "title": "Our Service Providers",
+      "intro": "We do not sell your data. It is processed by the providers that run the app, some of which are outside Switzerland, notably in the United States:",
+      "item1": "Google (Firebase): sign-in, database, notifications, usage measurements, crash reports and speed measurements.",
+      "item2": "RevenueCat, with Apple or Google: management of Premium purchases. On iPhone, Apple may also tell us whether the install came from one of our App Store ads. We never see your payment details.",
+      "item3": "The authorities, only if the law requires it."
     },
     "rights": {
       "title": "Your Rights",
       "intro": "We respect your rights to access, manage, and control your personal information. You can:",
-      "item1": "Access and update your personal details directly within the app settings.",
-      "item2": "Request data deletion or account deactivation by contacting our support team.",
-      "item3": "Revoke permissions such as location access or notifications through your device settings.",
-      "retention": "We may retain certain data as required by law or for legitimate business purposes, such as resolving disputes or maintaining security records."
+      "item1": "Change your nickname, your avatar and your settings in the app.",
+      "item2": "Delete your account in the app settings or on the \"Delete account\" page of this site: your profile, your statistics and your lists are erased.",
+      "item3": "Ask for a copy, a correction or the erasure of your data by writing to us, and withdraw access to photos or notifications in your device settings.",
+      "retention": "Your data is kept as long as your account exists. After it is deleted, a report you sent may remain, without your identifier, until it has been handled."
     },
     "security": {
-      "title": "Security Measures",
-      "text": "We implement robust security measures to protect your data from unauthorized access, alteration, or loss. These include encryption, secure servers, and periodic security audits. However, no method of electronic transmission or storage is completely secure, so we cannot guarantee absolute security."
+      "title": "Security",
+      "text": "Exchanges between the app and the servers are encrypted, and access rules limit what each account can read and change. No system is completely secure, however."
     },
     "changes": {
-      "title": "Changes to the Privacy Policy",
-      "text": "We may update this Privacy Policy to reflect changes in our practices or legal requirements. Significant updates will be communicated through the app or via email, and the updated policy will always be available on our website."
+      "title": "Changes to This Page",
+      "text": "We update this page when the app changes. The date at the top of the page shows the latest version."
     },
     "contact": {
       "title": "Contact Us",
-      "text": "If you have any questions or concerns regarding this Privacy Policy or how we handle your data, please feel free to contact us:",
+      "text": "A question about your data? Write to us:",
       "email": "info@whoisthemost.com",
-      "closing": "We are committed to addressing your concerns promptly and transparently."
+      "closing": "We reply as soon as we can."
     }
   },
   "terms": {
@@ -114,27 +113,43 @@
     "pageTitle": "Account Deletion",
     "metaTitle": "Delete Account",
     "breadcrumb": "Delete account",
-    "intro": "Deleting your account is a permanent and irreversible action. By proceeding with account deletion, you agree to the following",
-    "permanentTitle": "Your account will be deleted permanently",
+    "intro": "Deleting your account is permanent: it cannot be undone. Here is what happens.",
+    "permanentTitle": "What is erased",
     "permanentItems": {
-      "item1": "All your personal data, including account information, transaction history, communication logs, preferences, and saved content, will be permanently erased from our systems.",
-      "item2": "You will lose access to any features or services associated with your account, and this cannot be restored under any circumstances.",
-      "item3": "Any active subscriptions or ongoing transactions will be automatically canceled, and no further access will be provided."
+      "item1": "Your profile, your email address, your statistics and your question lists are erased from our servers.",
+      "item2": "Any Premium access you were given is lost with the account.",
+      "item3": "Your subscription is not cancelled: Apple or Google manages it, and you keep being charged until you stop it."
     },
-    "instructionsTitle": "Important Instructions Before Deleting Your Account",
-    "instructionsIntro": "To avoid losing important information, we recommend the following steps before proceeding:",
+    "instructionsTitle": "Before you delete your account",
+    "instructionsIntro": "Two things to check:",
     "instructionsItems": {
-      "item1": "Download and save a copy of any important data, such as transaction history or personal files associated with your account.",
-      "item2": "Ensure all ongoing transactions are completed and resolved. Once deleted, you will not be able to access related details.",
-      "item3": "Cancel any active subscriptions to avoid future charges."
+      "item1": "If you have a subscription, cancel it first: in your Apple Account settings, or in Google Play under Subscriptions.",
+      "item2": "This page works for accounts signed in with Google. With Apple, or if you play without an account, delete your account in the app (Settings), or write to info@whoisthemost.com."
     },
-    "howToTitle": "How to Delete Your Account",
-    "howToText": "You can delete your account by navigating to the account settings page and selecting the \"Delete Account\" option. Alternatively, you can request account deletion by contacting our support team at",
-    "supportEmail": "support@whoisthemost.com",
-    "confirmationText": "By confirming account deletion, you acknowledge and accept that all associated data will be permanently removed, and this action cannot be undone.",
-    "cardTitle": "Delete Account",
-    "cardDescription": "Are you sure you want to permanently delete your account and all associated data? This action cannot be undone.",
-    "confirmButton": "Yes, Delete My Account",
-    "cancelButton": "Cancel"
+    "cardTitle": "Delete account",
+    "cardDescription": "Sign in with Google to confirm that this account is yours.",
+    "confirmButton": "Yes, delete my account",
+    "cancelButton": "Cancel",
+    "steps": {
+      "signIn": "Sign in",
+      "confirm": "Confirm",
+      "deleted": "Done"
+    },
+    "signInButton": "Sign in with Google",
+    "signingIn": "Signing in…",
+    "signedInAs": "Signed in as",
+    "deleting": "Deleting…",
+    "successTitle": "Your account is deleted.",
+    "successText": "Your data is being erased from our servers.",
+    "backToHome": "Back to home",
+    "errorPopupBlocked": "The sign-in window was blocked. Allow pop-ups for this site, then try again.",
+    "errorNetwork": "No internet connection. Check your network, then try again.",
+    "errorWrongAccount": "That is not the same Google account. Choose the one you signed in with.",
+    "errorGeneric": "Something went wrong. Try again, or write to info@whoisthemost.com."
+  },
+  "page": {
+    "home": "Home",
+    "onThisPage": "On this page",
+    "lastUpdated": "Last updated: {{date}}"
   }
 }

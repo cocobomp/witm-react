@@ -33,7 +33,7 @@ describe('join page translations', () => {
     const i18n = i18next.createInstance();
     await i18n.init({ resources, lng: 'en', interpolation: { escapeValue: false } });
 
-    assert.equal(i18n.t('join:titleWithInviter', { lng: 'fr', name: 'Léa' }), "Léa t'invite !");
+    assert.equal(i18n.t('join:titleWithInviter', { lng: 'fr', name: 'Léa' }), "Léa t'invite\u00a0!");
     assert.equal(i18n.t('join:titleWithInviter', { lng: 'en', name: 'Léa' }), 'Léa invites you!');
     assert.equal(i18n.t('join:titleWithInviter', { lng: 'de', name: 'Léa' }), 'Léa lädt dich ein!');
   });

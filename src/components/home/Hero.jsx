@@ -27,7 +27,7 @@ export default function Hero() {
       setCurrentImage((prev) => (prev + 1) % screenshots.length);
     }, 4000);
     return () => clearInterval(interval);
-  }, []);
+  }, [screenshots.length]);
 
   return (
     <section

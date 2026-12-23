@@ -3,10 +3,10 @@
     "title": "QELP",
     "subtitle": "Qui est le plus...?",
     "formerly": "Anciennement WITM",
-    "description": "Le jeu de soirée où tu votes pour tes potes — et ils votent pour toi. Qui va relever le défi ce soir ?",
+    "description": "Le jeu de soirée où tu votes pour tes potes, et où ils votent pour toi. Qui va se faire élire ce soir ?",
     "ctaJoin": "Rejoindre la communauté",
     "ctaDownload": "Télécharger",
-    "scrollHint": "Défilez pour explorer",
+    "scrollHint": "Fais défiler pour explorer",
     "stats": {
       "questions": "Plus de 800 questions",
       "categories": "7 catégories",
@@ -17,7 +17,7 @@
     "sectionLabel": "À propos",
     "title": "Une petite équipe suisse, de grandes idées",
     "description": "Nous sommes une équipe passionnée de Fribourg, en Suisse, dédiée à rapprocher les amis à travers des moments fun et inoubliables.",
-    "story": "QELP, pour «\u00a0Qui Est Le Plus\u00a0», est né d'une question simple : \"Qui parmi nous est le plus susceptible de...?\" Maintenant vous pouvez trancher le débat ! Créez une salle, invitez vos amis avec un code PIN et votez sur des questions hilarantes. Celui qui a le plus de votes ? Il reçoit un défi ! Et avec les Questions Collaboratives, votre groupe peut créer et proposer ses propres questions en temps réel.",
+    "story": "QELP, pour « Qui Est Le Plus », est né d'une question simple : « Qui de nous est le plus susceptible de… ? » Maintenant, tu peux trancher le débat ! Crée une partie, invite tes amis avec un code à 2 chiffres et votez sur des questions hilarantes. Et avec les questions collaboratives, ta bande peut écrire ses propres questions dans le salon.",
     "pillars": {
       "swissQuality": {
         "label": "Qualité suisse",
@@ -25,7 +25,7 @@
       },
       "weListen": {
         "label": "À votre écoute",
-        "text": "Vos retours façonnent notre app"
+        "text": "Tes retours façonnent notre app"
       },
       "justLaunched": {
         "label": "Mis à jour régulièrement",
@@ -33,55 +33,55 @@
       },
       "communityFirst": {
         "label": "Communauté d'abord",
-        "text": "Nous grandissons avec vous"
+        "text": "Nous grandissons avec toi"
       }
     },
-    "cta": "Partagez vos idées"
+    "cta": "Partage tes idées"
   },
   "iconBoxes": {
     "createRooms": {
       "title": "Configuration rapide",
-      "description": "Créez une salle en quelques secondes et partagez un code à 2 chiffres. Vos amis rejoignent instantanément !"
+      "description": "Crée une partie en quelques secondes et partage un code à 2 chiffres. Tes amis te rejoignent tout de suite, sans créer de compte !"
     },
     "funQuiz": {
-      "title": "Votez pour vos amis",
-      "description": "Des questions fun comme \"Qui est le plus susceptible de...\" apparaissent — et votre groupe peut proposer ses propres questions en direct. Chacun vote sur son téléphone !"
+      "title": "Votez entre amis",
+      "description": "Une question tombe, « Qui est le plus… ? », et chacun vote sur son téléphone. Ta bande peut aussi écrire ses propres questions dans le salon."
     },
     "dynamicVoting": {
-      "title": "Résultats & défis",
-      "description": "Découvrez qui a eu le plus de votes ! Le gagnant reçoit un défi amusant du groupe."
+      "title": "Le verdict tombe",
+      "description": "Tous les votes se dévoilent d'un coup. Celles et ceux qui ont lu la table marquent des points."
     },
     "leaderboard": {
-      "title": "Classement final",
-      "description": "À la fin, découvrez qui a été voté \"Le Plus\" tout au long du jeu. Droits de se vanter inclus !"
+      "title": "Récompenses et podium",
+      "description": "À la fin, l'hôte dévoile les récompenses une à une, puis place au podium. Le droit de se vanter est inclus !"
     }
   },
   "features": {
     "sectionTitle": "Catégories de questions",
-    "sectionDescription": "Choisissez votre ambiance ! Chaque catégorie apporte une saveur différente à votre soirée.",
-    "wtf": "WTF!?",
+    "sectionDescription": "Choisis ton ambiance ! Chaque catégorie donne un autre goût à ta soirée.",
     "friends": "Amis",
     "family": "Famille",
     "job": "Boulot",
     "hot": "Hot",
     "problemes": "Problèmes",
-    "normal": "Normal"
+    "classic": "Classique",
+    "icebreaker": "Brise-glace"
   },
   "examples": {
     "sectionTitle": "Exemples de questions",
-    "sectionDescription": "Voici un aperçu de ce sur quoi vous allez voter :",
-    "q1": "Qui est le plus susceptible d'organiser une fête surprise ?",
-    "q2": "Qui est le plus susceptible de dépenser beaucoup trop d'argent en café ?",
-    "q3": "Qui est le plus susceptible de s'enfuir pour rejoindre le cirque ?",
-    "q4": "Qui est le plus susceptible d'être le plus désordonné à la maison ?",
-    "q5": "Qui est le plus susceptible de démissionner de façon théâtrale ?",
-    "q6": "Qui est le plus susceptible de s'infiltrer dans la Zone 51 juste pour voir ce qu'il y a dedans ?",
-    "q7": "Qui est le plus susceptible d'envoyer un message à la mauvaise personne par accident ?",
-    "q8": "Qui est le plus susceptible de survivre à une apocalypse zombie ?"
+    "sectionDescription": "Voici un aperçu de ce sur quoi vous allez voter :",
+    "q1": "Qui est le plus susceptible d'organiser une fête surprise ?",
+    "q2": "Qui est le plus susceptible de dépenser beaucoup trop d'argent en café ?",
+    "q3": "Qui est le plus susceptible de s'enfuir pour rejoindre le cirque ?",
+    "q4": "Qui est le plus susceptible d'être le plus désordonné à la maison ?",
+    "q5": "Qui est le plus susceptible de démissionner de façon théâtrale ?",
+    "q6": "Qui est le plus susceptible de s'infiltrer dans la Zone 51 juste pour voir ce qu'il y a dedans ?",
+    "q7": "Qui est le plus susceptible d'envoyer un message à la mauvaise personne par accident ?",
+    "q8": "Qui est le plus susceptible de survivre à une apocalypse zombie ?"
   },
   "carousel": {
-    "sectionTitle": "Découvrez l'app",
-    "sectionDescription": "Faites défiler les captures d'écran et voyez comme c'est facile de jouer avec vos amis.",
+    "sectionTitle": "Découvre l'app",
+    "sectionDescription": "Fais défiler les captures d'écran et vois comme c'est facile de jouer avec tes amis.",
     "screen1Alt": "Écran d'accueil QELP",
     "screen2Alt": "Le salon et son code à 2 chiffres",
     "screen3Alt": "Écran de vote",
@@ -90,59 +90,43 @@
     "goToSlide": "Aller à la diapositive {{number}}"
   },
   "whyChoose": {
-    "title": "Pourquoi choisir QELP ?",
+    "title": "Pourquoi choisir QELP ?",
     "subtitle": "Le jeu de soirée fait pour les vraies amitiés",
     "swissMade": "Fait en Suisse",
     "weListen": "À votre écoute",
     "justLaunched": "Mis à jour régulièrement",
     "communityFirst": "Communauté d'abord",
     "swissMadeDesc": "Conçu et développé avec précision et soin suisse à Fribourg. Une qualité de confiance.",
-    "weListenDesc": "Une idée ? Nous lisons chaque suggestion. Vos retours façonnent directement nos fonctionnalités.",
-    "justLaunchedDesc": "Nous ajoutons régulièrement de nouvelles fonctionnalités : plus de questions, de catégories et de modes de jeu.",
-    "communityFirstDesc": "Créé pour les groupes d'amis, façonné par des joueurs comme vous. Vous êtes au cœur de QELP."
+    "weListenDesc": "Une idée ? Nous lisons chaque suggestion. Tes retours façonnent directement l'app.",
+    "justLaunchedDesc": "Nous ajoutons régulièrement de nouvelles fonctionnalités : plus de questions, de catégories et de modes de jeu.",
+    "communityFirstDesc": "Créé pour les groupes d'amis, façonné par des joueurs comme toi. Tu es au cœur de QELP."
   },
   "details": {
-    "sectionTitle": "Comment QELP fonctionne",
-    "sectionSubtitlePrefix": "Découvrez",
+    "sectionSubtitlePrefix": "Découvre",
     "sectionSubtitleHighlight": "le gameplay",
     "feature1": {
-      "title": "Créez ou rejoignez en quelques secondes",
-      "description": "Lancer une partie est super simple. Créez une salle et obtenez un code à 2 chiffres. Partagez-le par message, et vos amis sont dedans ! Pas d'inscription requise.",
-      "bullet1": "Un code à 2 chiffres pour rejoindre en un instant",
-      "bullet2": "Minimum 2-3 joueurs pour commencer le fun",
+      "title": "Crée ou rejoins une partie en quelques secondes",
+      "description": "Lancer une partie est super simple. Tu crées une partie, tu reçois un code à 2 chiffres, tu le partages, et tes amis sont dedans ! Pas de compte à créer : un pseudo suffit.",
+      "bullet1": "Un code à 2 chiffres, un lien ou un QR code pour rejoindre",
+      "bullet2": "Dès 3 joueurs, ou à 2 si l'hôte autorise le vote pour soi",
       "bullet3": "Fonctionne sur iOS et Android"
-    },
-    "feature2": {
-      "title": "Qui correspond le mieux ?",
-      "description": "Une question hilarante apparaît et chacun choisit sur son téléphone l'ami qui correspond le mieux. Qui est la plus grande drama queen ? Qui survivrait sur une île déserte ? C'est votre groupe qui décide !",
-      "extra": "Chaque manche est un nouveau débat. Certaines réponses sont évidentes, d'autres vont vous choquer. Le meilleur moment ? Regarder vos potes essayer de justifier leurs votes. Que ce soit sur les talents cachés ou les habitudes gênantes, le groupe sait toujours."
     },
     "feature3": {
       "title": "Votez pour qui correspond le mieux",
-      "description": "À chaque manche, une question apparaît : \"Qui est le plus susceptible de...?\" Chacun vote sur son téléphone pour l'ami qui correspond le mieux. Soyez honnête... ou stratégique !",
+      "description": "À chaque manche, une question apparaît : « Qui est le plus… ? » Chacun vote sur son téléphone pour la personne qui colle le mieux. Sois honnête… ou stratégique !",
       "bullet1": "Le suspense tient jusqu'à la révélation",
-      "bullet2": "Mode anonyme optionnel cache qui a voté pour qui",
-      "bullet3": "Option d'auto-vote pour encore plus de fun"
-    },
-    "feature4": {
-      "title": "Résultats en direct, vraies réactions",
-      "description": "Regardez les votes arriver en direct ! Découvrez qui se fait élire et profitez des réactions en temps réel quand le gagnant est révélé. La tension monte à chaque vote.",
-      "extra": "Les votes se mettent à jour en temps réel pour que tout le monde ressente le suspense. Quand le résultat final tombe, attendez-vous à des cris, des fous rires et beaucoup de doigts pointés. C'est là que le vrai fun commence."
+      "bullet2": "Avec Premium, personne ne voit qui a voté pour qui",
+      "bullet3": "Le vote pour soi, si l'hôte l'autorise"
     },
     "feature5": {
-      "title": "Résultats & défis",
-      "description": "Après le vote, les résultats sont révélés ! La personne avec le plus de votes est couronnée \"Le Plus\" pour cette manche et reçoit un défi amusant du groupe.",
-      "extra": "Le jeu avance automatiquement après chaque manche. Configurez de 5 à 20 questions par partie, avec des minuteries de 5 à 30 secondes. Chaque paramètre est personnalisable !"
-    },
-    "feature6": {
-      "title": "Partagez les fous rires",
-      "description": "Capturez vos résultats les plus drôles et partagez-les avec le monde. Montrez à tout le monde qui a été élu 'Le plus susceptible de devenir mamie à chats' — ils ne s'en remettront jamais.",
-      "extra": "Les meilleurs moments QELP méritent un public. Partagez vos résultats sur les réseaux, défiez d'autres groupes d'amis de jouer et comparez qui a reçu les votes les plus fous. Chaque partie crée des histoires qui valent la peine d'être racontées."
+      "title": "Le verdict et les points",
+      "description": "Après le vote, les résultats sont révélés ! La personne qui a reçu le plus de votes est élue pour cette manche, et celles et ceux qui avaient vu juste marquent des points.",
+      "extra": "L'hôte passe à la question suivante quand la table est prête. Choisis 5, 10, 15 ou 20 questions par partie, sans limite de temps ou avec un chrono de 10, 20 ou 30 secondes."
     },
     "feature7": {
-      "title": "Classement final",
-      "description": "À la fin, découvrez le classement complet montrant qui a été voté \"Le Plus\" sur toutes les manches. Parfait pour trancher les débats amicaux et gagner des droits de fanfaronner !",
-      "extra": "Les joueurs Premium peuvent créer des questions personnalisées, accéder à toutes les catégories et personnaliser chaque paramètre. Faites de QELP le vôtre !"
+      "title": "Récompenses et podium",
+      "description": "À la fin, les récompenses tombent une à une sur tous les téléphones, puis le podium montre qui a le mieux lu la table. Au vainqueur de choisir un gage, si vous en voulez un !",
+      "extra": "Avec QELP Premium, un seul abonnement suffit pour toute la table : la catégorie Hot, Les Mariés, Top 1, Duo Intimité et tes propres listes de questions."
     }
   },
   "gameFeatures": {
@@ -154,58 +138,58 @@
     },
     "awards": {
       "title": "Récompenses de fin de partie",
-      "description": "10 titres délirants remis à la fin — Le Mouton, Le Rebelle et plus."
+      "description": "Jusqu'à 7 récompenses à la fin : Le Devin, Le Rebelle, La Vedette…"
     },
     "scoring": {
       "title": "Score au consensus",
       "description": "Marque des points en votant avec la majorité. Les dernières manches comptent double."
     },
     "coupleMode": {
-      "title": "Mode Couple",
-      "description": "Un quiz de compatibilité à deux, avec des conseils personnalisés."
+      "title": "Mode Duo",
+      "description": "Date, Couple ou Intimité : des questions à deux pour voir si vous êtes sur la même longueur d'onde."
     },
     "collabMode": {
-      "title": "Mode Collaboratif",
+      "title": "Questions collaboratives",
       "description": "Chacun écrit ses propres questions avant le début de la partie."
     },
     "toneFilter": {
-      "title": "Ange ou Démon",
-      "description": "L'hôte choisit l'ambiance : questions gentilles, mixtes ou épicées."
-    },
-    "leaderboard": {
-      "title": "Classement mondial",
-      "description": "Grimpe dans le classement mondial, soirée après soirée."
+      "title": "Gentille, Mixte ou Méchante",
+      "description": "L'hôte choisit l'ambiance : l'élu·e est couronné·e, ou ça pique un peu."
     },
     "languages": {
       "title": "3 langues",
-      "description": "Anglais, français et allemand — traduction complète du jeu."
+      "description": "Français, anglais et allemand : tout le jeu est traduit."
+    },
+    "stats": {
+      "title": "Mes stats",
+      "description": "Ton titre le plus fréquent, ton fan numéro 1, ton record de points : ton portrait se remplit à chaque partie."
     }
   },
   "faq": {
     "sectionTitle": "Questions fréquentes",
-    "sectionDescription": "Tout ce que vous devez savoir sur QELP",
-    "q1": "Combien de joueurs peuvent jouer ?",
-    "a1": "Il faut au minimum 2 joueurs pour lancer une partie. Pas de limite maximum — plus on est de fous, plus on rit ! Partagez simplement le code PIN et tout le monde peut rejoindre en un instant.",
-    "q2": "Est-ce que QELP est gratuit ?",
-    "a2": "Oui ! QELP est entièrement gratuit à télécharger et à jouer. Nous proposons un abonnement premium optionnel pour les questions personnalisées, les catégories supplémentaires et plus de réglages.",
-    "q3": "Puis-je créer mes propres questions ?",
-    "a3": "Bien sûr ! Les utilisateurs premium peuvent créer des listes de questions personnalisées. Et grâce au Mode Collaboratif, tous les joueurs dans le lobby peuvent proposer des questions avant le début de la partie — sans premium !",
-    "q4": "C'est quoi le Mode Collaboratif ?",
-    "a4": "Le Mode Collaboratif permet à chaque joueur dans le lobby de soumettre ses propres questions avant le début de la partie. Elles sont mélangées aux questions de la catégorie pour une expérience de jeu totalement unique. Parfait pour les private jokes !",
-    "q5": "Comment rejoindre une salle ?",
-    "a5": "L'hôte crée une salle et reçoit un code à 2 chiffres. Entrez simplement ce code sur l'écran de connexion et c'est parti ! Pas besoin de compte pour rejoindre en tant qu'invité.",
-    "q6": "QELP est-il disponible dans ma langue ?",
-    "a6": "QELP est actuellement disponible en anglais, français et allemand — avec plus de 800 questions entièrement traduites. D'autres langues arrivent bientôt selon les demandes de la communauté !",
-    "q7": "WITM et QELP, c'est la même app ?",
-    "a7": "Oui ! WITM s'appelle désormais QELP, pour «\u00a0Qui Est Le Plus\u00a0». Même jeu, mêmes questions, même compte : si vous avez déjà WITM, il suffit de mettre l'app à jour, rien à refaire."
+    "sectionDescription": "Tout ce qu'il faut savoir sur QELP",
+    "q1": "Combien de joueurs peuvent jouer ?",
+    "a1": "Il faut au moins 3 joueurs, ou 2 si l'hôte autorise le vote pour soi. Pas de limite maximum : plus on est de fous, plus on rit ! Partage simplement le code et tout le monde rejoint en un instant. À deux, essaie aussi le mode Duo.",
+    "q2": "Est-ce que QELP est gratuit ?",
+    "a2": "Oui ! QELP est gratuit à télécharger et à jouer, sans publicité. Un abonnement Premium facultatif ajoute la catégorie Hot, Les Mariés, Top 1, Duo Intimité et tes propres listes de questions. Un seul abonnement suffit pour toute la table. Pour une seule soirée, il existe aussi un pass de 24 heures, sans abonnement.",
+    "q3": "Puis-je créer mes propres questions ?",
+    "a3": "Bien sûr ! Avec les questions collaboratives, tous les joueurs du salon peuvent écrire des questions avant le début de la partie, gratuitement. Avec Premium, tu peux aussi garder tes propres listes de questions.",
+    "q4": "C'est quoi, les questions collaboratives ?",
+    "a4": "Chaque joueur du salon peut écrire ses propres questions avant le début de la partie. Elles se mélangent à celles de la catégorie choisie. Parfait pour les private jokes !",
+    "q5": "Comment rejoindre une partie ?",
+    "a5": "L'hôte crée une partie et reçoit un code à 2 chiffres. Saisis ce code dans l'app, ou ouvre le lien d'invitation, et c'est parti ! Pas besoin de compte.",
+    "q6": "QELP existe-t-il dans ma langue ?",
+    "a6": "QELP est disponible en français, en anglais et en allemand, avec plus de 800 questions traduites. Une autre langue te ferait plaisir ? Écris-nous !",
+    "q7": "WITM et QELP, c'est la même app ?",
+    "a7": "Oui ! WITM s'appelle désormais QELP, pour « Qui Est Le Plus ». Même jeu, mêmes questions, même compte : si tu as déjà WITM, il suffit de mettre l'app à jour, rien à refaire."
   },
   "download": {
-    "title": "Prêt à jouer ?",
-    "description": "Votre prochaine soirée jeux commence ici. Rejoignez des milliers de groupes d'amis qui jouent déjà — téléchargez QELP gratuitement sur iOS et Android !"
+    "title": "Prêt à jouer ?",
+    "description": "Ta prochaine soirée commence ici. Télécharge QELP gratuitement sur iOS et Android, et rassemble ta bande !"
   },
   "team": {
     "sectionTitle": "Équipe",
-    "sectionSubtitlePrefix": "Rencontrez notre",
+    "sectionSubtitlePrefix": "Rencontre notre",
     "sectionSubtitleHighlight": "équipe",
     "members": {
       "corentin": {
@@ -231,8 +215,8 @@
     }
   },
   "feedback": {
-    "title": "Des idées ? On vous écoute !",
-    "description": "Une question de génie en tête ? Envie d'une nouvelle catégorie ? Ou juste envie de nous chambrer ? Écrivez-nous — on lit chaque message et on adore avoir de vos nouvelles.",
+    "title": "Des idées ? On vous écoute !",
+    "description": "Une question de génie en tête ? Envie d'une nouvelle catégorie ? Ou juste envie de nous chambrer ? Écris-nous : on lit chaque message et on adore avoir de tes nouvelles.",
     "email": "quiestlepluss@gmail.com"
   }
 }

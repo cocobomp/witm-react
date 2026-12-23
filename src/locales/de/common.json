@@ -10,49 +10,31 @@
     "pages": "Seiten",
     "home": "Startseite",
     "about": "Über uns",
-    "services": "Dienste",
     "terms": "Nutzungsbedingungen",
     "privacy": "Datenschutz",
     "deleteAccount": "Konto löschen",
-    "address": "Avenue de Beauregard 14",
-    "city": "1700 Freiburg, Schweiz",
+    "address": "Bompard Digital",
+    "city": "1630 Bulle, Schweiz",
     "emailLabel": "E-Mail:",
     "email": "info@whoisthemost.com",
-    "copyright": "Copyright",
     "allRightsReserved": "Alle Rechte vorbehalten",
     "brandTagline": "Wer ist am meisten? Das Abstimmungsspiel, das Freunde zusammenbringt. Früher WITM.",
     "downloadTitle": "App herunterladen",
-    "downloadDescription": "Verfügbar auf iOS und Android. Spielt mit Freunden überall!",
+    "downloadDescription": "Für iOS und Android. Spielt überall mit euren Freunden!",
     "madeBy": "Entwickelt von"
   },
   "notFound": {
     "title": "Seite nicht gefunden",
-    "description": "Die Seite, die Sie suchen, existiert nicht oder wurde verschoben. Lassen Sie uns Ihnen helfen.",
+    "description": "Die Seite, die du suchst, existiert nicht oder wurde verschoben.",
     "backToHome": "Zurück zur Startseite",
     "blog": "Blog",
     "privacy": "Datenschutz",
     "contact": "Kontakt"
   },
-  "buttons": {
-    "download": "Herunterladen",
-    "downloadIos": "Im App Store laden",
-    "downloadAndroid": "Bei Google Play laden",
-    "joinCommunity": "Community beitreten",
-    "shareIdeas": "Teile Deine Ideen",
-    "readMore": "Weiterlesen",
-    "backToHome": "Zurück zur Startseite",
-    "cancel": "Abbrechen",
-    "confirm": "Bestätigen",
-    "submit": "Absenden"
-  },
-  "languages": {
-    "en": "Englisch",
-    "fr": "Französisch",
-    "de": "Deutsch"
-  },
   "meta": {
     "siteTitle": "QELP – Wer ist am meisten? (früher WITM)",
-    "siteDescription": "QELP (früher WITM) ist das Partyspiel, das zeigt, was deine Freunde wirklich denken! Stimme bei lustigen „Wer ist am meisten…?“-Fragen ab und fordere die Gewinner heraus. Kostenlos auf iOS und Android.",
+    "siteDescription": "QELP (früher WITM) ist das Partyspiel, das zeigt, was deine Freunde wirklich denken! Stimmt über lustige „Wer ist am meisten…?“-Fragen ab, alle auf dem eigenen Handy. Kostenlos auf iOS und Android.",
     "siteKeywords": "QELP, WITM, wer ist am meisten, wer würde am ehesten, Partyspiel, Spieleabend, Abstimmungsspiel, Spiel mit Freunden, Schweiz"
-  }
+  },
+  "themeSwitcher": "Aussehen der Website ändern (aktuell: {{theme}})"
 }

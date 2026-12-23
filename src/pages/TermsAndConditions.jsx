@@ -4,6 +4,10 @@ import { Link } from 'react-router-dom';
 import SEO from '../components/seo/SEO';
 import Section from '../components/ui/Section';
 import useLangPrefix from '../hooks/useLangPrefix';
+import { formatDate } from '../utils/formatDate';
+
+/** The day the text last changed. */
+const LAST_UPDATED = '2026-10-03';
 
 const SECTION_DEFS = [
   { id: 'acceptance', key: 'acceptance' },
@@ -101,14 +105,14 @@ export default function TermsAndConditions() {
         title={t('terms.metaTitle')}
         description={t('terms.intro')}
         lang={i18n.language}
-        canonical="https://whoisthemost.com/terms"
+        canonical={`https://whoisthemost.com${langPrefix}/terms`}
       />
 
       <Section>
         {/* Breadcrumbs */}
         <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm text-gray-400 mb-8">
           <Link to={langPrefix || '/'} className="hover:text-primary transition-colors">
-            Home
+            {t('page.home')}
           </Link>
           <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -122,7 +126,7 @@ export default function TermsAndConditions() {
             {t('terms.pageTitle')}
           </h1>
           <p className="text-sm text-gray-400 mb-5">
-            Last updated: October 3, 2026
+            {t('page.lastUpdated', { date: formatDate(LAST_UPDATED, i18n.language) })}
           </p>
           <p className="text-gray-500 leading-relaxed text-lg">
             {t('terms.intro')}
@@ -134,7 +138,7 @@ export default function TermsAndConditions() {
           <aside className="hidden lg:block w-56 shrink-0">
             <nav className="sticky top-24">
               <p className="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-4">
-                On this page
+                {t('page.onThisPage')}
               </p>
               <ul className="space-y-1 border-l border-gray-200">
                 {SECTION_DEFS.map(({ id, key }) => (

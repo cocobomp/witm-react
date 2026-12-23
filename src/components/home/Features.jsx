@@ -4,13 +4,13 @@ import Section from '../ui/Section';
 
 // Real categories from the QELP game
 const categories = [
-  { key: 'wtf', emoji: '🎲' },
+  { key: 'classic', emoji: '🎲' },
+  { key: 'icebreaker', emoji: '🧊' },
   { key: 'friends', emoji: '👬' },
   { key: 'family', emoji: '👨‍👩‍👧' },
   { key: 'job', emoji: '💼' },
   { key: 'hot', emoji: '🥵' },
   { key: 'problemes', emoji: '🥊' },
-  { key: 'normal', emoji: '❔' },
 ];
 
 export default function Features() {

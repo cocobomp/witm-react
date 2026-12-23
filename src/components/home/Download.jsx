@@ -6,7 +6,8 @@ import { STORE_CAMPAIGNS } from '../../constants/links';
 import StoreBadges from '../ui/StoreBadges';
 
 export default function Download() {
-  const { t } = useTranslation('home');
+  const { t, i18n } = useTranslation('home');
+  const lang = ['fr', 'de'].includes(i18n.language) ? i18n.language : 'en';
 
   return (
     <Section
@@ -79,7 +80,7 @@ export default function Download() {
               <div className="w-52 h-[420px] rounded-[2.5rem] bg-gradient-to-b from-gray-800 to-gray-900 shadow-2xl shadow-black/40 p-2">
                 <div className="w-full h-full rounded-[2rem] overflow-hidden bg-white">
                   <img
-                    src="/img/screens.png"
+                    src={`/img/screenshots/${lang}/screen-1.png`}
                     alt={`${BRAND_NAME} App`}
                     className="w-full h-full object-cover"
                     loading="lazy"

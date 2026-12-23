@@ -14,7 +14,7 @@ const gameFeatures = [
   { key: 'coupleMode', emoji: '💑' },
   { key: 'collabMode', emoji: '✍️' },
   { key: 'toneFilter', emoji: '😇😈' },
-  { key: 'leaderboard', emoji: '🌍' },
+  { key: 'stats', emoji: '📊' },
   { key: 'languages', emoji: '🇨🇭' },
 ];
 

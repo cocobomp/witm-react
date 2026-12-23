@@ -3,69 +3,68 @@
     "pageTitle": "Politique de Confidentialité",
     "metaTitle": "Politique de confidentialité",
     "breadcrumb": "Politique de Confidentialité",
-    "intro": "Chez QELP (anciennement WITM), nous valorisons votre vie privée et nous nous engageons à protéger vos informations personnelles. Cette politique de confidentialité explique comment nous collectons, utilisons et partageons vos informations lorsque vous utilisez notre application.",
+    "intro": "QELP (anciennement WITM) est édité par Bompard Digital, Corentin Bompard, 1630 Bulle, Suisse, responsable du traitement de vos données. Cette page explique ce que l'application garde, pourquoi, et comment tout effacer.",
     "infoCollected": {
-      "title": "Informations que Nous Collectons",
+      "title": "Ce que nous gardons",
       "personalInfo": {
-        "label": "Informations Personnelles :",
-        "text": "Nous pouvons collecter des informations telles que votre nom, adresse e-mail et photo de profil lors de la création de compte ou de la mise à jour de votre profil. Cela nous aide à vous identifier de manière unique et à vous offrir une expérience personnalisée."
+        "label": "Votre profil :",
+        "text": "Votre pseudo et votre avatar ou votre photo, visibles par les autres joueurs. Votre adresse e-mail, seulement si vous vous connectez avec Apple ou Google ; elle n'est pas montrée aux autres joueurs."
       },
       "usageData": {
-        "label": "Données d'Utilisation de l'App :",
-        "text": "Cela inclut des informations sur la façon dont vous interagissez avec l'application, telles que les statistiques de jeu, l'activité de vote, les défis complétés, les classements et autres interactions dans l'app. Nous pouvons également collecter des journaux de plantages ou des données de performance pour améliorer les fonctionnalités."
+        "label": "Vos parties :",
+        "text": "Vos statistiques de jeu, vos listes de questions, les questions que vous proposez et votre accès Premium. Les parties elles-mêmes, avec leurs votes, sont effacées automatiquement : environ une heure après la fin, ou au plus tard dans la journée si elles sont abandonnées."
       },
       "deviceInfo": {
-        "label": "Informations sur l'Appareil :",
-        "text": "Nous pouvons collecter des détails tels que le type d'appareil, le système d'exploitation, la version de l'app et les identifiants uniques de l'appareil pour assurer la compatibilité et améliorer les performances de l'app."
+        "label": "Votre appareil :",
+        "text": "Le type d'appareil, le système, la version de l'application, des mesures d'usage et de vitesse, les rapports de plantage et, si vous acceptez les notifications, l'identifiant qui permet de vous les envoyer."
       },
-      "locationData": {
-        "label": "Données de Localisation :",
-        "text": "Si vous accordez la permission, nous pouvons collecter des informations de localisation pour améliorer les fonctionnalités de l'app, telles que les défis localisés ou les recommandations d'amis. Ces données sont optionnelles et contrôlées par les paramètres de votre appareil."
+      "notCollected": {
+        "label": "Ce que nous ne demandons pas :",
+        "text": "Pas de localisation, pas de contacts, et aucune publicité dans l'application."
       }
     },
     "howUsed": {
-      "title": "Comment Nous Utilisons Vos Informations",
-      "item1": "Pour fournir, maintenir et améliorer l'expérience de l'application en comprenant le comportement des utilisateurs et en optimisant les performances.",
-      "item2": "Pour personnaliser le contenu et les fonctionnalités, comme adapter les défis ou les options de vote à vos préférences et interactions.",
-      "item3": "Pour communiquer avec vous concernant les mises à jour, les offres spéciales ou les informations importantes liées à l'app.",
-      "item4": "Pour assurer la sécurité de l'app et prévenir les activités frauduleuses ou non autorisées.",
-      "item5": "Pour analyser les tendances d'utilisation de l'app et générer des insights qui nous aident à améliorer nos services."
+      "title": "À quoi servent ces données",
+      "item1": "Faire fonctionner le jeu : afficher les joueurs, compter les votes, garder vos statistiques et vos listes.",
+      "item2": "Gérer votre abonnement ou votre pass Premium.",
+      "item3": "Vous envoyer les notifications que vous avez acceptées ; vous pouvez les couper à tout moment.",
+      "item4": "Corriger les pannes, améliorer l'application, traiter les signalements et empêcher les abus."
     },
     "dataSharing": {
-      "title": "Partage des Données",
-      "intro": "Nous nous engageons à protéger votre vie privée et ne vendons pas vos données à des tiers. Cependant, nous pouvons partager vos informations dans les circonstances suivantes :",
-      "item1": "Avec des prestataires de services de confiance qui nous aident à maintenir et améliorer l'application, tels que les services d'hébergement, les plateformes d'analyse ou les outils de support client.",
-      "item2": "Lorsque requis par la loi ou pour se conformer à des procédures légales, comme répondre à des ordonnances judiciaires valides ou des demandes réglementaires.",
-      "item3": "Pour protéger les droits, la propriété ou la sécurité de nos utilisateurs, de notre entreprise ou du public lorsqu'il y a une croyance raisonnable de préjudice ou d'activité frauduleuse."
+      "title": "Nos prestataires",
+      "intro": "Nous ne vendons pas vos données. Elles sont traitées par les prestataires qui font fonctionner l'application, dont certains se trouvent hors de Suisse, notamment aux États-Unis :",
+      "item1": "Google (Firebase) : connexion, base de données, notifications, mesures d'usage, rapports de plantage et mesures de vitesse.",
+      "item2": "RevenueCat, avec Apple ou Google : gestion des achats Premium. Sur iPhone, Apple peut aussi nous dire si l'installation vient d'une de nos annonces sur l'App Store. Nous ne voyons jamais vos données de paiement.",
+      "item3": "Les autorités, uniquement si la loi nous y oblige."
     },
     "rights": {
       "title": "Vos Droits",
-      "intro": "Nous respectons vos droits d'accès, de gestion et de contrôle de vos informations personnelles. Vous pouvez :",
-      "item1": "Accéder et mettre à jour vos données personnelles directement dans les paramètres de l'app.",
-      "item2": "Demander la suppression de données ou la désactivation de compte en contactant notre équipe support.",
-      "item3": "Révoquer les permissions telles que l'accès à la localisation ou les notifications via les paramètres de votre appareil.",
-      "retention": "Nous pouvons conserver certaines données comme requis par la loi ou à des fins commerciales légitimes, telles que la résolution de litiges ou la tenue de registres de sécurité."
+      "intro": "Nous respectons vos droits d'accès, de gestion et de contrôle de vos informations personnelles. Vous pouvez :",
+      "item1": "Modifier votre pseudo, votre avatar et vos réglages dans l'application.",
+      "item2": "Supprimer votre compte dans les réglages de l'application ou sur la page « Supprimer le compte » de ce site : votre profil, vos statistiques et vos listes sont effacés.",
+      "item3": "Demander une copie, une correction ou l'effacement de vos données en nous écrivant, et retirer l'accès aux photos ou aux notifications dans les réglages de votre appareil.",
+      "retention": "Vos données sont gardées tant que votre compte existe. Après sa suppression, un signalement que vous avez envoyé peut rester, sans votre identifiant, le temps d'être traité."
     },
     "security": {
-      "title": "Mesures de Sécurité",
-      "text": "Nous mettons en œuvre des mesures de sécurité robustes pour protéger vos données contre l'accès non autorisé, la modification ou la perte. Celles-ci incluent le chiffrement, des serveurs sécurisés et des audits de sécurité périodiques. Cependant, aucune méthode de transmission électronique ou de stockage n'est complètement sécurisée, et nous ne pouvons garantir une sécurité absolue."
+      "title": "Sécurité",
+      "text": "Les échanges entre l'application et les serveurs sont chiffrés, et des règles d'accès limitent ce que chaque compte peut lire et modifier. Aucun système n'est toutefois totalement sûr."
     },
     "changes": {
-      "title": "Modifications de la Politique de Confidentialité",
-      "text": "Nous pouvons mettre à jour cette politique de confidentialité pour refléter les changements dans nos pratiques ou les exigences légales. Les mises à jour significatives seront communiquées via l'app ou par e-mail, et la politique mise à jour sera toujours disponible sur notre site web."
+      "title": "Modifications de cette page",
+      "text": "Nous mettons cette page à jour quand l'application change. La date en haut de la page indique la dernière version."
     },
     "contact": {
       "title": "Nous Contacter",
-      "text": "Si vous avez des questions ou des préoccupations concernant cette politique de confidentialité ou la façon dont nous traitons vos données, n'hésitez pas à nous contacter :",
+      "text": "Une question sur vos données ? Écrivez-nous :",
       "email": "info@whoisthemost.com",
-      "closing": "Nous nous engageons à répondre à vos préoccupations rapidement et de manière transparente."
+      "closing": "Nous vous répondons dès que possible."
     }
   },
   "terms": {
     "pageTitle": "Conditions d'Utilisation",
     "metaTitle": "Conditions d'utilisation",
     "breadcrumb": "Conditions d'Utilisation",
-    "intro": "Bienvenue sur QELP (anciennement WITM) ! En utilisant notre application, vous acceptez de vous conformer aux conditions d'utilisation suivantes. Veuillez lire attentivement ces conditions avant d'accéder à nos services.",
+    "intro": "Bienvenue sur QELP (anciennement WITM) ! En utilisant notre application, vous acceptez de vous conformer aux conditions d'utilisation suivantes. Veuillez lire attentivement ces conditions avant d'accéder à nos services.",
     "acceptance": {
       "title": "1. Acceptation des Conditions",
       "text": "En créant un compte ou en utilisant notre application, vous acceptez ces conditions d'utilisation dans leur intégralité. Si vous n'êtes pas d'accord avec ces conditions, vous ne devez pas utiliser notre application."
@@ -77,11 +76,11 @@
     },
     "userContent": {
       "title": "3. Contenu des utilisateurs",
-      "intro": "L'application permet de créer des questions (listes personnelles, questions collaboratives dans un salon), des réponses libres et un pseudo, visibles par les autres joueurs du salon. En publiant ce contenu, vous acceptez les règles suivantes :",
-      "responsibility": "Responsabilité du contenu : les questions, réponses et pseudos créés par les joueurs sont publiés sous la seule responsabilité de leur auteur. QELP n'en est pas l'auteur, ne les vérifie pas avant leur affichage et n'est pas responsable de leur contenu. QELP retire tout contenu signalé qui enfreint ces règles, dans les 24 heures.",
-      "item1": "Tolérance zéro : tout contenu haineux, harcelant, sexuellement explicite envers une personne, discriminatoire, illégal ou visant à nuire à un joueur est interdit, de même que tout comportement abusif.",
+      "intro": "L'application permet de créer des questions (listes personnelles, questions collaboratives dans un salon), des réponses libres et un pseudo, visibles par les autres joueurs du salon. En publiant ce contenu, vous acceptez les règles suivantes :",
+      "responsibility": "Responsabilité du contenu : les questions, réponses et pseudos créés par les joueurs sont publiés sous la seule responsabilité de leur auteur. QELP n'en est pas l'auteur, ne les vérifie pas avant leur affichage et n'est pas responsable de leur contenu. QELP retire tout contenu signalé qui enfreint ces règles, dans les 24 heures.",
+      "item1": "Tolérance zéro : tout contenu haineux, harcelant, sexuellement explicite envers une personne, discriminatoire, illégal ou visant à nuire à un joueur est interdit, de même que tout comportement abusif.",
       "item2": "Chaque joueur peut signaler un contenu ou un joueur depuis l'application, et bloquer un joueur. L'hôte d'un salon peut supprimer immédiatement une question et exclure un joueur.",
-      "item3": "Nous traitons chaque signalement sous 24 heures : le contenu concerné est retiré et le compte à l'origine d'un contenu abusif est exclu du service.",
+      "item3": "Nous traitons chaque signalement sous 24 heures : le contenu concerné est retiré et le compte à l'origine d'un contenu abusif est exclu du service.",
       "item4": "Pour signaler un abus ou une activité inappropriée, écrivez-nous à info@whoisthemost.com — l'adresse figure aussi dans les réglages de l'application."
     },
     "ip": {
@@ -106,7 +105,7 @@
     },
     "contact": {
       "title": "9. Nous Contacter",
-      "text": "Si vous avez des questions ou des préoccupations concernant ces conditions, n'hésitez pas à nous contacter :",
+      "text": "Si vous avez des questions ou des préoccupations concernant ces conditions, n'hésitez pas à nous contacter :",
       "email": "info@whoisthemost.com"
     }
   },
@@ -114,27 +113,43 @@
     "pageTitle": "Suppression de Compte",
     "metaTitle": "Supprimer le compte",
     "breadcrumb": "Supprimer le compte",
-    "intro": "La suppression de votre compte est une action permanente et irréversible. En procédant à la suppression du compte, vous acceptez ce qui suit",
-    "permanentTitle": "Votre compte sera supprimé définitivement",
+    "intro": "La suppression de votre compte est définitive : elle ne peut pas être annulée. Voici ce qui se passe.",
+    "permanentTitle": "Ce qui est effacé",
     "permanentItems": {
-      "item1": "Toutes vos données personnelles, y compris les informations de compte, l'historique des transactions, les journaux de communication, les préférences et le contenu enregistré, seront définitivement effacées de nos systèmes.",
-      "item2": "Vous perdrez l'accès à toutes les fonctionnalités ou services associés à votre compte, et cela ne peut être restauré en aucune circonstance.",
-      "item3": "Tous les abonnements actifs ou transactions en cours seront automatiquement annulés, et aucun accès supplémentaire ne sera fourni."
+      "item1": "Votre profil, votre adresse e-mail, vos statistiques et vos listes de questions sont effacés de nos serveurs.",
+      "item2": "Un accès Premium offert est perdu avec le compte.",
+      "item3": "Votre abonnement n'est pas annulé : il est géré par Apple ou Google, et continue d'être facturé tant que vous ne l'arrêtez pas."
     },
-    "instructionsTitle": "Instructions Importantes Avant de Supprimer Votre Compte",
-    "instructionsIntro": "Pour éviter de perdre des informations importantes, nous recommandons les étapes suivantes avant de procéder :",
+    "instructionsTitle": "Avant de supprimer votre compte",
+    "instructionsIntro": "Deux choses à vérifier :",
     "instructionsItems": {
-      "item1": "Téléchargez et enregistrez une copie de toutes les données importantes, telles que l'historique des transactions ou les fichiers personnels associés à votre compte.",
-      "item2": "Assurez-vous que toutes les transactions en cours sont terminées et résolues. Une fois supprimé, vous ne pourrez plus accéder aux détails associés.",
-      "item3": "Annulez tous les abonnements actifs pour éviter les frais futurs."
+      "item1": "Si vous avez un abonnement, annulez-le d'abord : dans les réglages de votre compte Apple, ou dans Google Play, rubrique Abonnements.",
+      "item2": "Cette page fonctionne pour les comptes connectés avec Google. Avec Apple, ou si vous jouez sans compte, supprimez votre compte dans l'application (Paramètres), ou écrivez à info@whoisthemost.com."
     },
-    "howToTitle": "Comment Supprimer Votre Compte",
-    "howToText": "Vous pouvez supprimer votre compte en accédant à la page des paramètres du compte et en sélectionnant l'option \"Supprimer le compte\". Vous pouvez également demander la suppression du compte en contactant notre équipe support à",
-    "supportEmail": "support@whoisthemost.com",
-    "confirmationText": "En confirmant la suppression du compte, vous reconnaissez et acceptez que toutes les données associées seront définitivement supprimées, et cette action ne peut être annulée.",
-    "cardTitle": "Supprimer le Compte",
-    "cardDescription": "Êtes-vous sûr de vouloir supprimer définitivement votre compte et toutes les données associées ? Cette action ne peut pas être annulée.",
-    "confirmButton": "Oui, Supprimer Mon Compte",
-    "cancelButton": "Annuler"
+    "cardTitle": "Supprimer le compte",
+    "cardDescription": "Connectez-vous avec Google pour confirmer que ce compte est bien le vôtre.",
+    "confirmButton": "Oui, supprimer mon compte",
+    "cancelButton": "Annuler",
+    "steps": {
+      "signIn": "Connexion",
+      "confirm": "Confirmation",
+      "deleted": "Terminé"
+    },
+    "signInButton": "Se connecter avec Google",
+    "signingIn": "Connexion…",
+    "signedInAs": "Connecté avec",
+    "deleting": "Suppression…",
+    "successTitle": "Votre compte est supprimé.",
+    "successText": "Vos données sont en cours d'effacement sur nos serveurs.",
+    "backToHome": "Retour à l'accueil",
+    "errorPopupBlocked": "La fenêtre de connexion a été bloquée. Autorisez les fenêtres surgissantes pour ce site, puis réessayez.",
+    "errorNetwork": "Pas de connexion à Internet. Vérifiez votre réseau, puis réessayez.",
+    "errorWrongAccount": "Ce n'est pas le même compte Google. Choisissez celui avec lequel vous vous êtes connecté.",
+    "errorGeneric": "Quelque chose n'a pas marché. Réessayez, ou écrivez à info@whoisthemost.com."
+  },
+  "page": {
+    "home": "Accueil",
+    "onThisPage": "Sur cette page",
+    "lastUpdated": "Dernière mise à jour : {{date}}"
   }
 }

@@ -48,7 +48,7 @@ export default function WhyChoose() {
                 />
                 <span className="relative text-5xl sm:text-6xl block">{item.emoji}</span>
               </div>
-              <h3 className="text-xl font-semibold mb-3 text-white">
+              <h3 className="text-xl font-semibold mb-3 text-gray-900">
                 {t(`whyChoose.${item.key}`)}
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">

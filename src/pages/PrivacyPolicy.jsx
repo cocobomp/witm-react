@@ -4,6 +4,10 @@ import { Link } from 'react-router-dom';
 import SEO from '../components/seo/SEO';
 import Section from '../components/ui/Section';
 import useLangPrefix from '../hooks/useLangPrefix';
+import { formatDate } from '../utils/formatDate';
+
+/** The day the text last changed. */
+const LAST_UPDATED = '2026-12-24';
 
 const SECTIONS = [
   { id: 'info-collected', key: 'infoCollected' },
@@ -53,14 +57,14 @@ export default function PrivacyPolicy() {
         title={t('privacyPolicy.metaTitle')}
         description={t('privacyPolicy.intro')}
         lang={i18n.language}
-        canonical="https://whoisthemost.com/privacy-policy"
+        canonical={`https://whoisthemost.com${langPrefix}/privacy-policy`}
       />
 
       <Section>
         {/* Breadcrumbs */}
         <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm text-gray-400 mb-8">
           <Link to={langPrefix || '/'} className="hover:text-primary transition-colors">
-            Home
+            {t('page.home')}
           </Link>
           <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -74,7 +78,7 @@ export default function PrivacyPolicy() {
             {t('privacyPolicy.pageTitle')}
           </h1>
           <p className="text-sm text-gray-400 mb-5">
-            Last updated: January 15, 2025
+            {t('page.lastUpdated', { date: formatDate(LAST_UPDATED, i18n.language) })}
           </p>
           <p className="text-gray-500 leading-relaxed text-lg">
             {t('privacyPolicy.intro')}
@@ -86,7 +90,7 @@ export default function PrivacyPolicy() {
           <aside className="hidden lg:block w-56 shrink-0">
             <nav className="sticky top-24">
               <p className="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-4">
-                On this page
+                {t('page.onThisPage')}
               </p>
               <ul className="space-y-1 border-l border-gray-200">
                 {SECTIONS.map(({ id, key }) => (
@@ -115,7 +119,7 @@ export default function PrivacyPolicy() {
                 {t('privacyPolicy.infoCollected.title')}
               </h2>
               <div className="space-y-5">
-                {['personalInfo', 'usageData', 'deviceInfo', 'locationData'].map(
+                {['personalInfo', 'usageData', 'deviceInfo', 'notCollected'].map(
                   (key) => (
                     <div key={key}>
                       <h3 className="font-medium text-gray-800 mb-1">
@@ -136,7 +140,7 @@ export default function PrivacyPolicy() {
                 {t('privacyPolicy.howUsed.title')}
               </h2>
               <ul className="space-y-3 text-gray-500">
-                {['item1', 'item2', 'item3', 'item4', 'item5'].map((key) => (
+                {['item1', 'item2', 'item3', 'item4'].map((key) => (
                   <li key={key} className="flex items-start gap-3">
                     <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" />
                     <span className="leading-relaxed">{t(`privacyPolicy.howUsed.${key}`)}</span>
