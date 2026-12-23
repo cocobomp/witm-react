@@ -1,7 +1,7 @@
 ---
 title: "Classement en direct, listes perso et revanche"
 date: 2026-02-19
-excerpt: "Suivez le score entre les manches, jouez avec vos propres questions et enchainez les parties — cette mise a jour change tout."
+excerpt: "Suivez le score entre les manches, jouez avec vos propres questions et enchaînez les parties — cette mise à jour change tout."
 tags: [update, gameplay, rankings, custom-lists, rematch]
 author: Corentin Bompard
 lang: fr
@@ -9,42 +9,42 @@ lang: fr
 
 # Classement en direct, listes perso et revanche
 
-C'est l'une de nos plus grosses mises a jour de gameplay. De nouvelles fonctionnalites qui rendent chaque partie plus competitive, plus personnelle et beaucoup plus rejouable. On vous explique tout !
+C'est l'une de nos plus grosses mises à jour de gameplay. De nouvelles fonctionnalités qui rendent chaque partie plus compétitive, plus personnelle et beaucoup plus rejouable. On vous explique tout !
 
 ## Classement en direct entre les manches
 
-Apres chaque manche, l'hote peut maintenant afficher l'ecran de **classement** — un leaderboard en direct qui suit les scores cumules tout au long de la partie. Vous verrez :
+Après chaque manche, l'hôte peut maintenant afficher l'écran de **classement** — un leaderboard en direct qui suit les scores cumulés tout au long de la partie. Vous verrez :
 
-- **Tous les joueurs classes** par score (3 pts pour le 1er, 2 pts pour le 2e, 1 pt pour le 3e)
-- **Des indicateurs de progression** montrant qui est monte ou descendu depuis la derniere manche
+- **Tous les joueurs classés** par score (3 pts pour le 1er, 2 pts pour le 2e, 1 pt pour le 3e)
+- **Des indicateurs de progression** montrant qui est monté ou descendu depuis la dernière manche
 - **Les avatars et noms** de chaque joueur
 
-L'hote controle quand passer a la suite en appuyant sur **Continuer**, ce qui laisse le temps de celebrer (ou de chambrer) avant la prochaine question.
+L'hôte contrôle quand passer à la suite en appuyant sur **Continuer**, ce qui laisse le temps de célébrer (ou de chambrer) avant la prochaine question.
 
-Envie de passer le classement ? Le bouton **Passer** envoie directement a la question suivante.
+Envie de passer le classement ? Le bouton **Passer** envoie directement à la question suivante.
 
 ## Jouez avec vos propres questions
 
-C'est LA fonctionnalite que vous attendiez. Vous pouvez maintenant creer des **listes de questions personnalisees** et les utiliser dans vos parties ! Choisissez la categorie "Liste perso" en creant une room, selectionnez vos listes, et jouez avec des questions que seul votre groupe comprendra.
+C'est LA fonctionnalité que vous attendiez. Vous pouvez maintenant créer des **listes de questions personnalisées** et les utiliser dans vos parties ! Choisissez la catégorie "Liste perso" en créant une room, sélectionnez vos listes, et jouez avec des questions que seul votre groupe comprendra.
 
-Private jokes, themes de niche, soirees a theme — les possibilites sont infinies.
+Private jokes, thèmes de niche, soirées à thème — les possibilités sont infinies.
 
-## Revanche instantanee
+## Revanche instantanée
 
-La partie est finie ? On continue ! L'hote peut appuyer sur **Rejouer** directement depuis le leaderboard pour creer une nouvelle room avec les memes parametres. Les autres joueurs voient un bouton **Rejoindre la revanche** et arrivent dans le nouveau lobby en un seul tap. Plus besoin de repartager le code PIN — ca marche tout seul.
+La partie est finie ? On continue ! L'hôte peut appuyer sur **Rejouer** directement depuis le leaderboard pour créer une nouvelle room avec les mêmes paramètres. Les autres joueurs voient un bouton **Rejoindre la revanche** et arrivent dans le nouveau lobby en un seul tap. Plus besoin de repartager le code PIN — ça marche tout seul.
 
-## Chrono mieux synchronise
+## Chrono mieux synchronisé
 
-On a reecrit le compte a rebours avec une **synchronisation a la milliseconde** entre tous les appareils. Tout le monde voit la meme seconde en meme temps — fini le "moi j'avais encore 3 secondes !".
+On a réécrit le compte à rebours avec une **synchronisation à la milliseconde** entre tous les appareils. Tout le monde voit la même seconde en même temps — fini le "moi j'avais encore 3 secondes !".
 
 ## Confettis pour les gagnants uniquement
 
-La celebration avec confettis ne se joue plus que **sur l'appareil du gagnant**. Si vous avez gagne la manche, vous le ressentirez — avec un retour haptique et une explosion de confettis. Les autres voient juste qui a gagne. Ca rend la victoire speciale.
+La célébration avec confettis ne se joue plus que **sur l'appareil du gagnant**. Si vous avez gagné la manche, vous le ressentirez — avec un retour haptique et une explosion de confettis. Les autres voient juste qui a gagné. Ça rend la victoire spéciale.
 
-## Rejoindre en un clin d'oeil
+## Rejoindre en un clin d'œil
 
-Rejoindre une room est encore plus rapide — tapez les 3 chiffres du code PIN et c'est parti. Plus besoin d'appuyer sur un bouton, ca se lance automatiquement apres le dernier chiffre.
+Rejoindre une room est encore plus rapide — tapez les 3 chiffres du code PIN et c'est parti. Plus besoin d'appuyer sur un bouton, ça se lance automatiquement après le dernier chiffre.
 
 ## La suite
 
-On ne fait que commencer. Plus de personnalisation, de nouvelles categories de questions et des fonctionnalites sociales sont au programme. Restez connectes !
+On ne fait que commencer. Plus de personnalisation, de nouvelles catégories de questions et des fonctionnalités sociales sont au programme. Restez connectés !

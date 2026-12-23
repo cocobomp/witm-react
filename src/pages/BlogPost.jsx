@@ -50,10 +50,9 @@ export default function BlogPost() {
   }
 
   const readingTime = estimateReadingTime(post.body);
-  const shareUrl = `https://whoisthemost.com/blog/${post.slug}`;
+  const shareUrl = `https://whoisthemost.com${langPrefix}/blog/${post.slug}`;
 
   const handleShare = async (platform) => {
-    const text = `${post.title} - ${shareUrl}`;
     switch (platform) {
       case 'twitter':
         window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(shareUrl)}`, '_blank');
