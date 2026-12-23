@@ -1,5 +1,5 @@
 /**
- * Vercel Serverless Function for AI question generation (Groq, Llama 3.3 70B):
+ * Vercel Serverless Function for AI question generation (Groq):
  * question generation, simulated batches and translation for the web admin.
  *
  * Every action except `health` requires `Authorization: Bearer <Firebase ID

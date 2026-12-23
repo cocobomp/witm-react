@@ -1,10 +1,13 @@
 import { HttpError } from './http-error.js';
 
 const GROQ_API_URL = 'https://api.groq.com/openai/v1/chat/completions';
-const GROQ_MODEL = 'llama-3.3-70b-versatile';
-const GENERATION_MAX_TOKENS = 2000;
+// Groq retired llama-3.3-70b-versatile in August 2026.
+const GROQ_MODEL = 'openai/gpt-oss-120b';
+// This model reasons before answering, and its reasoning counts in max_tokens.
+const GROQ_REASONING_EFFORT = 'low';
+const GENERATION_MAX_TOKENS = 4000;
 const GENERATION_TEMPERATURE = 0.8;
-const TRANSLATION_MAX_TOKENS = 500;
+const TRANSLATION_MAX_TOKENS = 1000;
 const TRANSLATION_TEMPERATURE = 0.3;
 const BATCH_ID_PREFIX = 'groq_batch_';
 const UPSTREAM_ERROR_STATUS = 502;
@@ -78,7 +81,13 @@ async function callGroq(context, messages, { maxTokens, temperature }) {
   const response = await context.fetchFn(GROQ_API_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${context.apiKey}` },
-    body: JSON.stringify({ model: GROQ_MODEL, messages, max_tokens: maxTokens, temperature }),
+    body: JSON.stringify({
+      model: GROQ_MODEL,
+      messages,
+      max_tokens: maxTokens,
+      temperature,
+      reasoning_effort: GROQ_REASONING_EFFORT,
+    }),
   });
 
   if (!response.ok) {
