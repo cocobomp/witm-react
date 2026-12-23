@@ -5,29 +5,36 @@ import {
   reauthenticateWithPopup,
 } from 'firebase/auth';
 import { doc, deleteDoc } from 'firebase/firestore';
+import { USERS_COLLECTION } from '../constants/collections';
 import { auth, db } from '../firebase';
+import { authErrorKey } from '../utils/authErrors';
 
 export default function useFirebaseAuth() {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(false);
+  /** A `deleteAccount.*` translation key, or null. */
   const [error, setError] = useState(null);
 
   const signInWithGoogle = async () => {
     setLoading(true);
     setError(null);
     try {
-      const provider = new GoogleAuthProvider();
-      const result = await signInWithPopup(auth, provider);
+      const result = await signInWithPopup(auth, new GoogleAuthProvider());
       setUser(result.user);
       return result.user;
     } catch (err) {
-      setError(err.message);
+      setError(authErrorKey(err));
       return null;
     } finally {
       setLoading(false);
     }
   };
 
+  /**
+   * Deletes the profile, then the account. The profile goes first: its rule
+   * needs the signed-in owner, and its deletion is what makes the server
+   * erase the private data, the statistics and the lists.
+   */
   const deleteAccount = async () => {
     setLoading(true);
     setError(null);
@@ -37,20 +44,13 @@ export default function useFirebaseAuth() {
         throw new Error('No user is currently signed in.');
       }
 
-      // Re-authenticate before deletion
-      const provider = new GoogleAuthProvider();
-      await reauthenticateWithPopup(currentUser, provider);
-
-      // Delete Firestore user document
-      const userDocRef = doc(db, 'users', currentUser.uid);
-      await deleteDoc(userDocRef);
-
-      // Delete Firebase Auth account
+      await reauthenticateWithPopup(currentUser, new GoogleAuthProvider());
+      await deleteDoc(doc(db, USERS_COLLECTION, currentUser.uid));
       await currentUser.delete();
       setUser(null);
       return true;
     } catch (err) {
-      setError(err.message);
+      setError(authErrorKey(err));
       return false;
     } finally {
       setLoading(false);
