@@ -7,12 +7,14 @@ import useLangPrefix from '../hooks/useLangPrefix';
 import { formatDate } from '../utils/formatDate';
 
 /** The day the text last changed. */
-const LAST_UPDATED = '2026-10-03';
+const LAST_UPDATED = '2026-12-24';
 
 const SECTION_DEFS = [
   { id: 'acceptance', key: 'acceptance' },
+  { id: 'age', key: 'age' },
   { id: 'responsibilities', key: 'responsibilities' },
   { id: 'user-content', key: 'userContent' },
+  { id: 'premium', key: 'premium' },
   { id: 'intellectual-property', key: 'ip' },
   { id: 'liability', key: 'liability' },
   { id: 'termination', key: 'termination' },
@@ -20,6 +22,12 @@ const SECTION_DEFS = [
   { id: 'changes', key: 'changes' },
   { id: 'contact', key: 'contact' },
 ];
+
+/** The articles that are a plain list, with their items. */
+const LISTS = {
+  responsibilities: ['item1', 'item2'],
+  premium: ['item1', 'item2', 'item3', 'item4', 'item5'],
+};
 
 export default function TermsAndConditions() {
   const { t, i18n } = useTranslation('legal');
@@ -56,12 +64,13 @@ export default function TermsAndConditions() {
   const renderSectionContent = (key) => {
     switch (key) {
       case 'responsibilities':
+      case 'premium':
         return (
           <ul className="space-y-3 text-gray-500">
-            {['item1', 'item2'].map((item) => (
+            {LISTS[key].map((item) => (
               <li key={item} className="flex items-start gap-3">
                 <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" />
-                <span className="leading-relaxed">{t(`terms.responsibilities.${item}`)}</span>
+                <span className="leading-relaxed">{t(`terms.${key}.${item}`)}</span>
               </li>
             ))}
           </ul>

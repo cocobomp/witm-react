@@ -69,13 +69,17 @@
       "title": "1. Acceptance of Terms",
       "text": "By creating an account or using our app, you accept these terms and conditions in full. If you do not agree to these terms, you must not use our app."
     },
+    "age": {
+      "title": "2. Minimum Age",
+      "text": "QELP is made for adults. By using the application, you confirm that you are 18 or older."
+    },
     "responsibilities": {
-      "title": "2. User Responsibilities",
-      "item1": "You agree to provide accurate and up-to-date information during account registration and maintain the security of your account credentials.",
+      "title": "3. User Responsibilities",
+      "item1": "You choose your nickname freely, as long as it hurts no one and does not pass you off as someone else. You keep your account credentials to yourself.",
       "item2": "You are responsible for all activities conducted under your account and agree not to engage in any behavior that is unlawful, harmful, or violates our policies."
     },
     "userContent": {
-      "title": "3. User Content",
+      "title": "4. User Content",
       "intro": "The app lets you create questions (personal lists, collaborative questions in a room), free-text answers and a nickname, which other players in the room can see. By posting such content you agree to the following:",
       "responsibility": "Responsibility for content: questions, answers and nicknames created by players are published under the sole responsibility of their author. QELP is not their author, does not review them before they are shown and is not responsible for their content. QELP removes any reported content that breaks these rules within 24 hours.",
       "item1": "Zero tolerance: hateful, harassing, sexually explicit content aimed at a person, discriminatory, illegal content or content meant to harm a player is prohibited, as is any abusive behaviour.",
@@ -83,28 +87,36 @@
       "item3": "We act on every report within 24 hours: the content is removed and the account behind abusive content is ejected from the service.",
       "item4": "To report abuse or inappropriate activity, email info@whoisthemost.com — the address is also in the app settings."
     },
+    "premium": {
+      "title": "5. Premium",
+      "item1": "QELP is free. Premium unlocks extra content and settings, shown in the application before you buy. One player's subscription covers everyone in the games they create.",
+      "item2": "The monthly or yearly subscription is charged by Apple or Google at the price shown before purchase. It renews automatically unless you cancel at least 24 hours before the end of the current period.",
+      "item3": "You can cancel at any time in the subscription settings of your Apple or Google account. Premium stays active until the end of the paid period. Deleting the application or your QELP account does not cancel the subscription.",
+      "item4": "The 24-hour pass is a one-time purchase: it ends by itself and does not renew.",
+      "item5": "Refunds are handled by Apple or Google, under their own rules and the applicable law."
+    },
     "ip": {
-      "title": "4. Intellectual Property",
+      "title": "6. Intellectual Property",
       "text": "All content, features, and functionality of the app, including text, images, videos, graphics, and trademarks, are owned by QELP or its licensors and are protected by intellectual property laws. You may not reproduce, distribute, or use any content without prior written consent."
     },
     "liability": {
-      "title": "5. Limitation of Liability",
+      "title": "7. Limitation of Liability",
       "text": "QELP is not responsible for any damages arising from the use of the app, including but not limited to direct, indirect, incidental, or consequential damages. Use the app at your own risk."
     },
     "termination": {
-      "title": "6. Termination",
+      "title": "8. Termination",
       "text": "We reserve the right to suspend or terminate your account if you violate these terms or engage in any unauthorized activities. We may also terminate services without prior notice if required for legal or operational reasons."
     },
     "governingLaw": {
-      "title": "7. Governing Law",
+      "title": "9. Governing Law",
       "text": "These terms are governed by and construed in accordance with the laws of Switzerland. Any disputes arising out of or related to these terms will be subject to the exclusive jurisdiction of the courts in Fribourg, Switzerland."
     },
     "changes": {
-      "title": "8. Changes to the Terms",
+      "title": "10. Changes to the Terms",
       "text": "We may update these terms from time to time to reflect changes in our policies or legal requirements. You will be notified of significant updates, and the updated terms will be effective immediately upon posting."
     },
     "contact": {
-      "title": "9. Contact Us",
+      "title": "11. Contact Us",
       "text": "If you have any questions or concerns about these terms, feel free to reach out to us:",
       "email": "info@whoisthemost.com"
     }

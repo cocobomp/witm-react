@@ -69,13 +69,17 @@
       "title": "1. Annahme der Bedingungen",
       "text": "Durch die Erstellung eines Kontos oder die Nutzung unserer App akzeptieren Sie diese Nutzungsbedingungen vollständig. Wenn Sie diesen Bedingungen nicht zustimmen, dürfen Sie unsere App nicht nutzen."
     },
+    "age": {
+      "title": "2. Mindestalter",
+      "text": "QELP richtet sich an Erwachsene. Mit der Nutzung der App bestätigen Sie, dass Sie 18 Jahre oder älter sind."
+    },
     "responsibilities": {
-      "title": "2. Nutzerverantwortung",
-      "item1": "Sie stimmen zu, bei der Kontoregistrierung genaue und aktuelle Informationen anzugeben und die Sicherheit Ihrer Kontodaten zu gewährleisten.",
+      "title": "3. Nutzerverantwortung",
+      "item1": "Sie wählen Ihren Spitznamen frei, solange er niemanden verletzt und Sie sich nicht als jemand anderes ausgeben. Ihre Kontodaten behalten Sie für sich.",
       "item2": "Sie sind für alle Aktivitäten unter Ihrem Konto verantwortlich und stimmen zu, sich nicht an rechtswidrigem, schädlichem oder gegen unsere Richtlinien verstoßendem Verhalten zu beteiligen."
     },
     "userContent": {
-      "title": "3. Nutzerinhalte",
+      "title": "4. Nutzerinhalte",
       "intro": "Die App erlaubt es, Fragen (persönliche Listen, gemeinsame Fragen in einem Raum), Freitext-Antworten und einen Spielernamen zu erstellen, die für die anderen Spieler im Raum sichtbar sind. Mit dem Veröffentlichen solcher Inhalte akzeptieren Sie Folgendes:",
       "responsibility": "Verantwortung für Inhalte: Fragen, Antworten und Spitznamen, die Spieler erstellen, werden unter der alleinigen Verantwortung ihrer Urheber veröffentlicht. QELP ist nicht deren Urheber, prüft sie vor der Anzeige nicht und ist für ihren Inhalt nicht verantwortlich. QELP entfernt gemeldete Inhalte, die gegen diese Regeln verstoßen, innerhalb von 24 Stunden.",
       "item1": "Null Toleranz: hasserfüllte, belästigende, gegen eine Person gerichtete sexuell explizite, diskriminierende, rechtswidrige oder auf Schädigung eines Spielers zielende Inhalte sind verboten, ebenso jedes missbräuchliche Verhalten.",
@@ -83,28 +87,36 @@
       "item3": "Wir bearbeiten jede Meldung innerhalb von 24 Stunden: der Inhalt wird entfernt und das Konto hinter missbräuchlichen Inhalten wird vom Dienst ausgeschlossen.",
       "item4": "Missbrauch oder unangemessenes Verhalten melden Sie an info@whoisthemost.com — die Adresse steht auch in den App-Einstellungen."
     },
+    "premium": {
+      "title": "5. Premium",
+      "item1": "QELP ist kostenlos. Premium schaltet zusätzliche Inhalte und Einstellungen frei, die vor dem Kauf in der App gezeigt werden. Das Abo einer einzigen Person gilt für alle in den Spielen, die sie erstellt.",
+      "item2": "Das Monats- oder Jahresabo wird von Apple oder Google zum vor dem Kauf angezeigten Preis abgerechnet. Es verlängert sich automatisch, wenn Sie es nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums kündigen.",
+      "item3": "Sie können jederzeit in den Abo-Einstellungen Ihres Apple- oder Google-Kontos kündigen. Premium bleibt bis zum Ende des bezahlten Zeitraums aktiv. Das Löschen der App oder Ihres QELP-Kontos kündigt das Abo nicht.",
+      "item4": "Der 24-Stunden-Pass ist ein einmaliger Kauf: Er endet von selbst und verlängert sich nicht.",
+      "item5": "Rückerstattungen werden von Apple oder Google nach deren eigenen Regeln und dem geltenden Recht bearbeitet."
+    },
     "ip": {
-      "title": "4. Geistiges Eigentum",
+      "title": "6. Geistiges Eigentum",
       "text": "Alle Inhalte, Funktionen und Funktionalitäten der App, einschließlich Text, Bilder, Videos, Grafiken und Marken, sind Eigentum von QELP oder seinen Lizenzgebern und durch Gesetze zum geistigen Eigentum geschützt. Sie dürfen keine Inhalte ohne vorherige schriftliche Zustimmung reproduzieren, verbreiten oder verwenden."
     },
     "liability": {
-      "title": "5. Haftungsbeschränkung",
+      "title": "7. Haftungsbeschränkung",
       "text": "QELP ist nicht verantwortlich für Schäden, die aus der Nutzung der App entstehen, einschließlich, aber nicht beschränkt auf direkte, indirekte, zufällige oder Folgeschäden. Die Nutzung der App erfolgt auf eigenes Risiko."
     },
     "termination": {
-      "title": "6. Kündigung",
+      "title": "8. Kündigung",
       "text": "Wir behalten uns das Recht vor, Ihr Konto zu sperren oder zu kündigen, wenn Sie gegen diese Bedingungen verstoßen oder sich an nicht autorisierten Aktivitäten beteiligen. Wir können Dienste auch ohne vorherige Ankündigung beenden, wenn dies aus rechtlichen oder betrieblichen Gründen erforderlich ist."
     },
     "governingLaw": {
-      "title": "7. Anwendbares Recht",
+      "title": "9. Anwendbares Recht",
       "text": "Diese Bedingungen unterliegen den Gesetzen der Schweiz und werden entsprechend ausgelegt. Alle Streitigkeiten, die sich aus diesen Bedingungen ergeben, unterliegen der ausschließlichen Zuständigkeit der Gerichte in Freiburg, Schweiz."
     },
     "changes": {
-      "title": "8. Änderungen der Bedingungen",
+      "title": "10. Änderungen der Bedingungen",
       "text": "Wir können diese Bedingungen von Zeit zu Zeit aktualisieren, um Änderungen in unseren Richtlinien oder rechtlichen Anforderungen widerzuspiegeln. Sie werden über wesentliche Aktualisierungen benachrichtigt, und die aktualisierten Bedingungen werden sofort nach Veröffentlichung wirksam."
     },
     "contact": {
-      "title": "9. Kontaktieren Sie Uns",
+      "title": "11. Kontaktieren Sie Uns",
       "text": "Wenn Sie Fragen oder Bedenken zu diesen Bedingungen haben, kontaktieren Sie uns gerne:",
       "email": "info@whoisthemost.com"
     }
