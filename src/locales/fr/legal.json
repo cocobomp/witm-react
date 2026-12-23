@@ -3,61 +3,62 @@
     "pageTitle": "Politique de Confidentialité",
     "metaTitle": "Politique de confidentialité",
     "breadcrumb": "Politique de Confidentialité",
-    "intro": "QELP (anciennement WITM) est édité par Bompard Digital, Corentin Bompard, 1630 Bulle, Suisse, responsable du traitement de vos données. Cette page explique ce que l'application garde, pourquoi, et comment tout effacer.",
+    "intro": "Chez QELP (anciennement WITM), nous valorisons votre vie privée et nous nous engageons à protéger vos informations personnelles. Cette politique de confidentialité explique comment nous collectons, utilisons et partageons vos informations lorsque vous utilisez notre application.",
     "infoCollected": {
-      "title": "Ce que nous gardons",
+      "title": "Informations que Nous Collectons",
       "personalInfo": {
-        "label": "Votre profil :",
-        "text": "Votre pseudo et votre avatar ou votre photo, visibles par les autres joueurs. Votre adresse e-mail, seulement si vous vous connectez avec Apple ou Google ; elle n'est pas montrée aux autres joueurs."
+        "label": "Informations Personnelles :",
+        "text": "Nous pouvons collecter des informations telles que votre nom, adresse e-mail et photo de profil lors de la création de compte ou de la mise à jour de votre profil. Cela nous aide à vous identifier de manière unique et à vous offrir une expérience personnalisée."
       },
       "usageData": {
-        "label": "Vos parties :",
-        "text": "Vos statistiques de jeu, vos listes de questions, les questions que vous proposez et votre accès Premium. Les parties elles-mêmes, avec leurs votes, sont effacées automatiquement : environ une heure après la fin, ou au plus tard dans la journée si elles sont abandonnées."
+        "label": "Données d'Utilisation de l'App :",
+        "text": "Cela inclut des informations sur la façon dont vous interagissez avec l'application, telles que les statistiques de jeu, l'activité de vote, les défis complétés, les classements et autres interactions dans l'app. Nous pouvons également collecter des journaux de plantages ou des données de performance pour améliorer les fonctionnalités."
       },
       "deviceInfo": {
-        "label": "Votre appareil :",
-        "text": "Le type d'appareil, le système, la version de l'application, des mesures d'usage et de vitesse, les rapports de plantage et, si vous acceptez les notifications, l'identifiant qui permet de vous les envoyer."
+        "label": "Informations sur l'Appareil :",
+        "text": "Nous pouvons collecter des détails tels que le type d'appareil, le système d'exploitation, la version de l'app et les identifiants uniques de l'appareil pour assurer la compatibilité et améliorer les performances de l'app."
       },
-      "notCollected": {
-        "label": "Ce que nous ne demandons pas :",
-        "text": "Pas de localisation, pas de contacts, et aucune publicité dans l'application."
+      "locationData": {
+        "label": "Données de Localisation :",
+        "text": "Si vous accordez la permission, nous pouvons collecter des informations de localisation pour améliorer les fonctionnalités de l'app, telles que les défis localisés ou les recommandations d'amis. Ces données sont optionnelles et contrôlées par les paramètres de votre appareil."
       }
     },
     "howUsed": {
-      "title": "À quoi servent ces données",
-      "item1": "Faire fonctionner le jeu : afficher les joueurs, compter les votes, garder vos statistiques et vos listes.",
-      "item2": "Gérer votre abonnement ou votre pass Premium.",
-      "item3": "Vous envoyer les notifications que vous avez acceptées ; vous pouvez les couper à tout moment.",
-      "item4": "Corriger les pannes, améliorer l'application, traiter les signalements et empêcher les abus."
+      "title": "Comment Nous Utilisons Vos Informations",
+      "item1": "Pour fournir, maintenir et améliorer l'expérience de l'application en comprenant le comportement des utilisateurs et en optimisant les performances.",
+      "item2": "Pour personnaliser le contenu et les fonctionnalités, comme adapter les défis ou les options de vote à vos préférences et interactions.",
+      "item3": "Pour communiquer avec vous concernant les mises à jour, les offres spéciales ou les informations importantes liées à l'app.",
+      "item4": "Pour assurer la sécurité de l'app et prévenir les activités frauduleuses ou non autorisées.",
+      "item5": "Pour analyser les tendances d'utilisation de l'app et générer des insights qui nous aident à améliorer nos services."
     },
     "dataSharing": {
-      "title": "Nos prestataires",
-      "intro": "Nous ne vendons pas vos données. Elles sont traitées par les prestataires qui font fonctionner l'application, dont certains se trouvent hors de Suisse, notamment aux États-Unis :",
-      "item1": "Google (Firebase) : connexion, base de données, notifications, mesures d'usage, rapports de plantage et mesures de vitesse.",
-      "item2": "RevenueCat, avec Apple ou Google : gestion des achats Premium. Sur iPhone, Apple peut aussi nous dire si l'installation vient d'une de nos annonces sur l'App Store. Nous ne voyons jamais vos données de paiement.",
-      "item3": "Les autorités, uniquement si la loi nous y oblige."
+      "title": "Partage des Données",
+      "intro": "Nous nous engageons à protéger votre vie privée et ne vendons pas vos données à des tiers. Cependant, nous pouvons partager vos informations dans les circonstances suivantes :",
+      "item1": "Avec des prestataires de services de confiance qui nous aident à maintenir et améliorer l'application, tels que les services d'hébergement, les plateformes d'analyse ou les outils de support client.",
+      "item2": "Lorsque requis par la loi ou pour se conformer à des procédures légales, comme répondre à des ordonnances judiciaires valides ou des demandes réglementaires.",
+      "item3": "Pour protéger les droits, la propriété ou la sécurité de nos utilisateurs, de notre entreprise ou du public lorsqu'il y a une croyance raisonnable de préjudice ou d'activité frauduleuse."
     },
     "rights": {
       "title": "Vos Droits",
-      "intro": "Nous respectons vos droits d'accès, de gestion et de contrôle de vos informations personnelles. Vous pouvez :",
-      "item1": "Modifier votre pseudo, votre avatar et vos réglages dans l'application.",
-      "item2": "Supprimer votre compte dans les réglages de l'application ou sur la page « Supprimer le compte » de ce site : votre profil, vos statistiques et vos listes sont effacés.",
-      "item3": "Demander une copie, une correction ou l'effacement de vos données en nous écrivant, et retirer l'accès aux photos ou aux notifications dans les réglages de votre appareil.",
-      "retention": "Vos données sont gardées tant que votre compte existe. Après sa suppression, un signalement que vous avez envoyé peut rester, sans votre identifiant, le temps d'être traité."
+      "intro": "Nous respectons vos droits d'accès, de gestion et de contrôle de vos informations personnelles. Vous pouvez :",
+      "item1": "Accéder et mettre à jour vos données personnelles directement dans les paramètres de l'app.",
+      "item2": "Demander la suppression de données ou la désactivation de compte en contactant notre équipe support.",
+      "item3": "Révoquer les permissions telles que l'accès à la localisation ou les notifications via les paramètres de votre appareil.",
+      "retention": "Nous pouvons conserver certaines données comme requis par la loi ou à des fins commerciales légitimes, telles que la résolution de litiges ou la tenue de registres de sécurité."
     },
     "security": {
-      "title": "Sécurité",
-      "text": "Les échanges entre l'application et les serveurs sont chiffrés, et des règles d'accès limitent ce que chaque compte peut lire et modifier. Aucun système n'est toutefois totalement sûr."
+      "title": "Mesures de Sécurité",
+      "text": "Nous mettons en œuvre des mesures de sécurité robustes pour protéger vos données contre l'accès non autorisé, la modification ou la perte. Celles-ci incluent le chiffrement, des serveurs sécurisés et des audits de sécurité périodiques. Cependant, aucune méthode de transmission électronique ou de stockage n'est complètement sécurisée, et nous ne pouvons garantir une sécurité absolue."
     },
     "changes": {
-      "title": "Modifications de cette page",
-      "text": "Nous mettons cette page à jour quand l'application change. La date en haut de la page indique la dernière version."
+      "title": "Modifications de la Politique de Confidentialité",
+      "text": "Nous pouvons mettre à jour cette politique de confidentialité pour refléter les changements dans nos pratiques ou les exigences légales. Les mises à jour significatives seront communiquées via l'app ou par e-mail, et la politique mise à jour sera toujours disponible sur notre site web."
     },
     "contact": {
       "title": "Nous Contacter",
-      "text": "Une question sur vos données ? Écrivez-nous :",
+      "text": "Si vous avez des questions ou des préoccupations concernant cette politique de confidentialité ou la façon dont nous traitons vos données, n'hésitez pas à nous contacter :",
       "email": "info@whoisthemost.com",
-      "closing": "Nous vous répondons dès que possible."
+      "closing": "Nous nous engageons à répondre à vos préoccupations rapidement et de manière transparente."
     }
   },
   "terms": {

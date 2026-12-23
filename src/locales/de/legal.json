@@ -3,61 +3,62 @@
     "pageTitle": "Datenschutzrichtlinie",
     "metaTitle": "Datenschutzrichtlinie",
     "breadcrumb": "Datenschutzrichtlinie",
-    "intro": "QELP (früher WITM) wird von Bompard Digital, Corentin Bompard, 1630 Bulle, Schweiz, herausgegeben, verantwortlich für die Bearbeitung Ihrer Daten. Diese Seite erklärt, was die App speichert, warum, und wie Sie alles löschen.",
+    "intro": "Bei QELP (früher WITM) schätzen wir Ihre Privatsphäre und sind bestrebt, Ihre persönlichen Daten zu schützen. Diese Datenschutzrichtlinie erklärt, wie wir Ihre Informationen sammeln, verwenden und teilen, wenn Sie unsere App nutzen.",
     "infoCollected": {
-      "title": "Was wir speichern",
+      "title": "Informationen, die Wir Sammeln",
       "personalInfo": {
-        "label": "Ihr Profil:",
-        "text": "Ihr Spitzname und Ihr Avatar oder Foto, sichtbar für andere Spieler. Ihre E-Mail-Adresse, nur wenn Sie sich mit Apple oder Google anmelden; andere Spieler sehen sie nicht."
+        "label": "Persönliche Informationen:",
+        "text": "Wir können Informationen wie Ihren Namen, Ihre E-Mail-Adresse und Ihr Profilbild bei der Kontoerstellung oder bei der Aktualisierung Ihres Profils sammeln. Dies hilft uns, Sie eindeutig zu identifizieren und Ihnen ein personalisiertes Erlebnis zu bieten."
       },
       "usageData": {
-        "label": "Ihre Spiele:",
-        "text": "Ihre Spielstatistiken, Ihre Fragenlisten, die von Ihnen vorgeschlagenen Fragen und Ihr Premium-Zugang. Die Spiele selbst werden samt Stimmen automatisch gelöscht: etwa eine Stunde nach dem Ende, oder innerhalb eines Tages, wenn sie abgebrochen werden."
+        "label": "App-Nutzungsdaten:",
+        "text": "Dies umfasst Informationen darüber, wie Sie mit der App interagieren, wie Spielstatistiken, Abstimmungsaktivitäten, abgeschlossene Herausforderungen, Ranglistenplatzierungen und andere In-App-Interaktionen. Wir können auch Absturzprotokolle oder Leistungsdaten sammeln, um die Funktionalität zu verbessern."
       },
       "deviceInfo": {
-        "label": "Ihr Gerät:",
-        "text": "Gerätetyp, Betriebssystem, App-Version, Nutzungs- und Geschwindigkeitsmessungen, Absturzberichte und, wenn Sie Mitteilungen erlauben, die Kennung, mit der wir sie Ihnen senden."
+        "label": "Geräteinformationen:",
+        "text": "Wir können Details wie Gerätetyp, Betriebssystem, App-Version und eindeutige Gerätekennungen sammeln, um die Kompatibilität sicherzustellen und die App-Leistung zu verbessern."
       },
-      "notCollected": {
-        "label": "Was wir nicht verlangen:",
-        "text": "Kein Standort, keine Kontakte und keine Werbung in der App."
+      "locationData": {
+        "label": "Standortdaten:",
+        "text": "Wenn Sie die Erlaubnis erteilen, können wir Standortinformationen sammeln, um App-Funktionen zu verbessern, wie lokalisierte Herausforderungen oder Freundesempfehlungen. Diese Daten sind optional und werden durch Ihre Geräteeinstellungen gesteuert."
       }
     },
     "howUsed": {
-      "title": "Wofür wir die Daten brauchen",
-      "item1": "Damit das Spiel funktioniert: Spieler anzeigen, Stimmen zählen, Ihre Statistiken und Listen speichern.",
-      "item2": "Um Ihr Premium-Abo oder Ihren Pass zu verwalten.",
-      "item3": "Um Ihnen die Mitteilungen zu senden, die Sie erlaubt haben; Sie können sie jederzeit ausschalten.",
-      "item4": "Um Fehler zu beheben, die App zu verbessern, Meldungen zu bearbeiten und Missbrauch zu verhindern."
+      "title": "Wie Wir Ihre Informationen Verwenden",
+      "item1": "Um die App-Erfahrung bereitzustellen, zu pflegen und zu verbessern, indem wir das Nutzerverhalten verstehen und die App-Leistung optimieren.",
+      "item2": "Um Inhalte und Funktionen zu personalisieren, wie das Anpassen von Herausforderungen oder Abstimmungsoptionen an Ihre Präferenzen und Interaktionen.",
+      "item3": "Um mit Ihnen über Updates, Sonderangebote oder wichtige Informationen im Zusammenhang mit der App zu kommunizieren.",
+      "item4": "Um die App-Sicherheit zu gewährleisten und betrügerische oder nicht autorisierte Aktivitäten zu verhindern.",
+      "item5": "Um App-Nutzungstrends zu analysieren und Erkenntnisse zu gewinnen, die uns helfen, unsere Dienste zu verbessern."
     },
     "dataSharing": {
-      "title": "Unsere Dienstleister",
-      "intro": "Wir verkaufen Ihre Daten nicht. Sie werden von den Dienstleistern bearbeitet, welche die App betreiben; einige davon befinden sich außerhalb der Schweiz, insbesondere in den USA:",
-      "item1": "Google (Firebase): Anmeldung, Datenbank, Mitteilungen, Nutzungsmessung, Absturzberichte und Geschwindigkeitsmessung.",
-      "item2": "RevenueCat, zusammen mit Apple oder Google: Verwaltung der Premium-Käufe. Auf dem iPhone kann uns Apple auch mitteilen, ob die Installation von einer unserer Anzeigen im App Store kommt. Ihre Zahlungsdaten sehen wir nie.",
-      "item3": "Die Behörden, nur wenn uns das Gesetz dazu verpflichtet."
+      "title": "Datenweitergabe",
+      "intro": "Wir sind bestrebt, Ihre Privatsphäre zu schützen und verkaufen Ihre Daten nicht an Dritte. Wir können Ihre Informationen jedoch unter folgenden Umständen teilen:",
+      "item1": "Mit vertrauenswürdigen Dienstleistern, die uns bei der Wartung und Verbesserung der App helfen, wie Hosting-Dienste, Analyseplattformen oder Kundensupport-Tools.",
+      "item2": "Wenn gesetzlich vorgeschrieben oder um rechtlichen Verfahren nachzukommen, wie die Beantwortung gültiger Gerichtsbeschlüsse oder behördlicher Anfragen.",
+      "item3": "Um die Rechte, das Eigentum oder die Sicherheit unserer Nutzer, unseres Unternehmens oder der Öffentlichkeit zu schützen, wenn ein berechtigter Grund zur Annahme von Schaden oder betrügerischer Aktivität besteht."
     },
     "rights": {
       "title": "Ihre Rechte",
       "intro": "Wir respektieren Ihre Rechte auf Zugang, Verwaltung und Kontrolle Ihrer persönlichen Daten. Sie können:",
-      "item1": "Spitznamen, Avatar und Einstellungen in der App ändern.",
-      "item2": "Ihr Konto in den Einstellungen der App oder auf der Seite „Konto löschen“ dieser Website löschen: Profil, Statistiken und Listen werden gelöscht.",
-      "item3": "Uns schreiben, um eine Kopie, eine Berichtigung oder die Löschung Ihrer Daten zu verlangen, und den Zugriff auf Fotos oder Mitteilungen in den Geräteeinstellungen entziehen.",
-      "retention": "Ihre Daten werden gespeichert, solange Ihr Konto besteht. Nach dessen Löschung kann eine von Ihnen gesendete Meldung ohne Ihre Kennung bestehen bleiben, bis sie bearbeitet ist."
+      "item1": "Ihre persönlichen Daten direkt in den App-Einstellungen einsehen und aktualisieren.",
+      "item2": "Datenlöschung oder Kontodeaktivierung anfordern, indem Sie unser Support-Team kontaktieren.",
+      "item3": "Berechtigungen wie Standortzugang oder Benachrichtigungen über Ihre Geräteeinstellungen widerrufen.",
+      "retention": "Wir können bestimmte Daten behalten, wie es gesetzlich vorgeschrieben ist oder für berechtigte Geschäftszwecke, wie die Beilegung von Streitigkeiten oder die Führung von Sicherheitsprotokollen."
     },
     "security": {
-      "title": "Sicherheit",
-      "text": "Die Übertragung zwischen App und Servern ist verschlüsselt, und Zugriffsregeln begrenzen, was jedes Konto lesen und ändern kann. Kein System ist jedoch vollkommen sicher."
+      "title": "Sicherheitsmaßnahmen",
+      "text": "Wir implementieren robuste Sicherheitsmaßnahmen, um Ihre Daten vor unbefugtem Zugriff, Änderung oder Verlust zu schützen. Dazu gehören Verschlüsselung, sichere Server und regelmäßige Sicherheitsüberprüfungen. Keine Methode der elektronischen Übertragung oder Speicherung ist jedoch vollständig sicher, sodass wir keine absolute Sicherheit garantieren können."
     },
     "changes": {
-      "title": "Änderungen dieser Seite",
-      "text": "Wir aktualisieren diese Seite, wenn sich die App ändert. Das Datum oben auf der Seite zeigt die neueste Fassung."
+      "title": "Änderungen der Datenschutzrichtlinie",
+      "text": "Wir können diese Datenschutzrichtlinie aktualisieren, um Änderungen in unseren Praktiken oder gesetzlichen Anforderungen widerzuspiegeln. Wesentliche Aktualisierungen werden über die App oder per E-Mail mitgeteilt, und die aktualisierte Richtlinie wird immer auf unserer Website verfügbar sein."
     },
     "contact": {
-      "title": "Kontakt",
-      "text": "Eine Frage zu Ihren Daten? Schreiben Sie uns:",
+      "title": "Kontaktieren Sie Uns",
+      "text": "Wenn Sie Fragen oder Bedenken bezüglich dieser Datenschutzrichtlinie oder der Art und Weise haben, wie wir Ihre Daten verarbeiten, kontaktieren Sie uns bitte:",
       "email": "info@whoisthemost.com",
-      "closing": "Wir antworten so bald wie möglich."
+      "closing": "Wir sind bestrebt, Ihre Anliegen zeitnah und transparent zu behandeln."
     }
   },
   "terms": {
